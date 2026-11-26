@@ -21,7 +21,7 @@
 <p align="center">
   <a href="ROADMAP.md"><img src="https://img.shields.io/badge/Status-Development%20Alpha-9D4EDD?style=for-the-badge" alt="Project status: development alpha"></a>
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-Component%20specific-7B2CBF?style=for-the-badge" alt="Licensing: component specific"></a>
-  <a href="https://github.com/NHMotorcycles/Infinity-Legacy-II-Reforged/issues/new/choose"><img src="https://img.shields.io/badge/Feedback-Issues-7B2CBF?style=for-the-badge" alt="Report a bug or suggest a feature"></a>
+  <a href="https://github.com/TheRealDoctorV/Infinity-Legacy-II-Reforged/issues/new/choose"><img src="https://img.shields.io/badge/Feedback-Issues-7B2CBF?style=for-the-badge" alt="Report a bug or suggest a feature"></a>
 </p>
 
 <p align="center">An independent, unofficial community project built on WesleyJBA's <a href="https://www.curseforge.com/minecraft/modpacks/infinity-legacy-2"><strong>Infinity Legacy II</strong></a>. Maintained by <strong>TheRealDoctorV</strong>.</p>
@@ -114,7 +114,7 @@ Compatibility and progression remain under development. See the [roadmap](ROADMA
 
 - [Roadmap](ROADMAP.md) — current work and release preparation.
 - [Changelog](CHANGELOG.md) — changes tracked from the source baseline.
-- [Issues](https://github.com/NHMotorcycles/Infinity-Legacy-II-Reforged/issues/new/choose) — report a bug or suggest a feature.
+- [Issues](https://github.com/TheRealDoctorV/Infinity-Legacy-II-Reforged/issues/new/choose) — report a bug or suggest a feature.
 - [Contributing](CONTRIBUTING.md) — proposing and validating changes.
 - [Source snapshot details](docs/source-snapshot.json) — imported scope and file inventory.
 

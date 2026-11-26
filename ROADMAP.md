@@ -25,4 +25,4 @@ This project is under development. The list describes current scope, not release
 - [ ] Publish installation, update, backup, and rollback instructions.
 - [ ] Publish an installable alpha after the packaging checks are complete.
 
-Use [issues](https://github.com/NHMotorcycles/Infinity-Legacy-II-Reforged/issues) for concrete bugs and proposals.
+Use [issues](https://github.com/TheRealDoctorV/Infinity-Legacy-II-Reforged/issues) for concrete bugs and proposals.
