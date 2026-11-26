@@ -1,6 +1,6 @@
 # Modular Builder
 
-Adds MultiBuilder Tool blueprints for selected Modular Machinery Reborn machines. Integrates their placement, material checks and storage access.
+This Reforged integration supplies six blueprints for Modular Machinery Reborn machines and integrates their placement, material checks and storage access. It extends [Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool), which provides the blueprint chooser and building tool.
 
 This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The development client uses **1.0.0** as `reforged-modular-builder-1.0.0.jar`.
 

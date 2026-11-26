@@ -51,11 +51,11 @@ Search the TaCZ workbench catalogue and check which materials you already have b
 
 [Workshop source and documentation](addons/workshop)
 
-### Modular Builder
+### Reforged Modular Builder integration
 
-Choose a Modular Machinery Reborn blueprint in MultiBuilder Tool. Reforged adds six machine templates, checks the required materials and controller, and handles placing the structure.
+Reforged supplies six blueprints for Modular Machinery Reborn and integrates their placement with controller and material checks. The chooser pictured below comes from [Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool).
 
-[![MultiBuilder Tool showing Reforged blueprints for Modular Machinery Reborn machines](docs/assets/showcase/modular-builder-catalogue.png)](docs/assets/showcase/modular-builder-catalogue.png)
+[![igentuman's Multi Builder Tool chooser displaying six blueprints supplied by Reforged](docs/assets/showcase/modular-builder-catalogue.png)](docs/assets/showcase/modular-builder-catalogue.png)
 
 [See the assembled Industrial Grade Assembler](docs/assets/showcase/modular-builder-assembled.png) · [Modular Builder source and documentation](addons/modular-builder)
 
