@@ -9,11 +9,17 @@
 <canvas width="480" height="480" aria-label="Infinity Legacy II: Reforged logo"></canvas>
 <script type="module">
   const canvas = document.querySelector('canvas');
-  const size = Number(new URLSearchParams(location.search).get('size') ?? 480);
-  canvas.width = canvas.height = size;
-  const context = canvas.getContext('2d', { alpha: false });
-  const background = new OffscreenCanvas(size, size);
-  const gl = background.getContext('webgl', { alpha: false });
+  const params = new URLSearchParams(location.search);
+  const layout = params.get('layout') ?? 'square';
+  const wide = layout !== 'square';
+  const transparent = layout === 'transparent';
+  const width = Number(params.get('size') ?? (wide ? 800 : 480));
+  const height = wide ? Math.round(width * 0.4) : width;
+  canvas.width = width;
+  canvas.height = height;
+  const context = canvas.getContext('2d', { alpha: transparent });
+  const background = new OffscreenCanvas(width, height);
+  const gl = background.getContext('webgl', { alpha: transparent, premultipliedAlpha: false });
   if (!gl) throw new Error('WebGL is required to render the galaxy');
 
   async function loadImage(name) {
@@ -39,6 +45,8 @@
       varying vec2 uv;
       uniform sampler2D galaxy;
       uniform float phase;
+      uniform bool wide;
+      uniform bool transparent;
 
       vec2 rotate(vec2 point, float angle) {
         float c = cos(angle);
@@ -50,15 +58,28 @@
         const vec2 center = vec2(0.5, 0.638);
         const vec2 ellipse = vec2(1.0, 0.43);
         const float tilt = -0.3141592654;
-        vec2 plane = rotate(uv - center, -tilt) / ellipse;
-        vec2 sampleUV = center + rotate(rotate(plane, -phase) * ellipse, tilt);
-
-        // Feather the outer arms into the stationary stars. The entire active
-        // ellipse fits within the texture at every rotation angle.
-        float weight = 1.0 - smoothstep(0.27, 0.49, length(plane));
-        vec3 original = texture2D(galaxy, uv).rgb;
+        vec2 artwork = wide ? center + (uv - vec2(0.52, 0.54)) * vec2(1.36, 0.69) : uv;
+        vec2 plane = rotate(artwork - center, -tilt) / ellipse;
+        vec2 turnedPlane = rotate(plane, -phase);
+        vec2 sampleUV = center + rotate(turnedPlane * ellipse, tilt);
         vec3 turning = texture2D(galaxy, sampleUV).rgb;
-        gl_FragColor = vec4(mix(original, turning, weight), 1.0);
+        // The source mask turns with the galaxy, including its outer arms.
+        // Fade the sampled artwork edges before they can be stretched by clamping.
+        vec2 sourceEdge = min(sampleUV, 1.0 - sampleUV);
+        float sourceFade = smoothstep(0.0, 0.04, min(sourceEdge.x, sourceEdge.y));
+        float armFade = 1.0 - smoothstep(0.51, 0.65, length(turnedPlane));
+        vec2 edge = min(uv, 1.0 - uv);
+        float fade = sourceFade * armFade * smoothstep(0.0, 0.075, min(edge.x, edge.y));
+        if (transparent) {
+          // Preserve the luminous arms while allowing the dark space between
+          // them to blend into the surface behind the banner.
+          float light = max(max(turning.r, turning.g), turning.b);
+          float opacity = smoothstep(0.07, 0.49, light);
+          gl_FragColor = vec4(turning / max(0.35, opacity), opacity * fade);
+        } else {
+          vec3 backdrop = wide ? vec3(0.041, 0.027, 0.072) : vec3(0.021, 0.008, 0.042);
+          gl_FragColor = vec4(mix(backdrop, turning, fade), 1.0);
+        }
       }
     `],
   ];
@@ -88,15 +109,38 @@
   gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, galaxy);
   gl.uniform1i(gl.getUniformLocation(program, 'galaxy'), 0);
-  gl.viewport(0, 0, size, size);
+  gl.uniform1i(gl.getUniformLocation(program, 'wide'), Number(wide));
+  gl.uniform1i(gl.getUniformLocation(program, 'transparent'), Number(transparent));
+  gl.viewport(0, 0, width, height);
   const phase = gl.getUniformLocation(program, 'phase');
 
+  const foreground = new OffscreenCanvas(width, height);
+  const letteringContext = foreground.getContext('2d');
+  letteringContext.imageSmoothingQuality = 'high';
+  if (wide) {
+    // Source rectangles in lettering.png and destination rectangles on the
+    // 800-pixel layout. Each wordmark keeps its original aspect ratio.
+    const scale = width / 800;
+    const place = (source, x, y, drawWidth) => {
+      const [, , sourceWidth, sourceHeight] = source;
+      letteringContext.drawImage(lettering, ...source, x * scale, y * scale,
+        drawWidth * scale, drawWidth * sourceHeight / sourceWidth * scale);
+    };
+    place([116, 0, 1024, 336], 55, 58, 446);
+    place([33, 980, 1195, 274], 100, 205, 356);
+    place([306, 336, 624, 591], 507, 46, 238);
+  } else {
+    letteringContext.drawImage(lettering, 0, 0, width, height);
+  }
+
   context.imageSmoothingQuality = 'high';
+  window.readLettering = () => letteringContext.getImageData(0, 0, width, height).data;
   window.renderFrame = (timeSeconds) => {
     gl.uniform1f(phase, (timeSeconds % 8) * (2 * Math.PI / 8));
     gl.drawArrays(gl.TRIANGLES, 0, 3);
+    if (transparent) context.clearRect(0, 0, width, height);
     context.drawImage(background, 0, 0);
-    context.drawImage(lettering, 0, 0, size, size);
+    context.drawImage(foreground, 0, 0);
   };
   window.renderFrame(0);
 </script>

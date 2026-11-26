@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/reforged.png">
-    <img src="docs/assets/reforged-animated.gif" width="320" alt="Infinity Legacy II: Reforged logo">
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/reforged-banner-still.png">
+    <img src="docs/assets/reforged-banner.webp" width="680" alt="Infinity Legacy II: Reforged banner with a rotating purple galaxy">
   </picture>
 </p>
 
@@ -10,6 +10,8 @@
 <p align="center"><em>Build your legacy. Rewrite the limits.</em></p>
 
 <p align="center"><strong>Technology · Magic · Exploration</strong></p>
+
+<p align="center"><a href="docs/assets/reforged-animated.gif">Square logo</a> · <a href="docs/assets/reforged-banner-transparent.webp">Transparent banner</a></p>
 
 <p align="center">
   <a href="https://www.minecraft.net/"><img src="https://img.shields.io/badge/Minecraft-1.21.1-7B2CBF?style=for-the-badge" alt="Minecraft 1.21.1"></a>
