@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/reforged-banner-still.png">
-    <img src="docs/assets/reforged-banner.webp" width="680" alt="Infinity Legacy II: Reforged banner with a rotating purple galaxy">
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/reforged-banner-transparent-still.png">
+    <img src="docs/assets/reforged-banner-transparent.webp" width="640" alt="Infinity Legacy II: Reforged banner with a rotating purple galaxy">
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
 
 <p align="center"><strong>Technology · Magic · Exploration</strong></p>
 
-<p align="center"><a href="docs/assets/reforged-animated.gif">Square logo</a> · <a href="docs/assets/reforged-banner-transparent.webp">Transparent banner</a></p>
+<p align="center"><a href="docs/assets/reforged-animated.gif">Square logo</a> · <a href="docs/assets/reforged-banner.webp">Dark banner</a></p>
 
 <p align="center">
   <a href="https://www.minecraft.net/"><img src="https://img.shields.io/badge/Minecraft-1.21.1-7B2CBF?style=for-the-badge" alt="Minecraft 1.21.1"></a>
@@ -33,6 +33,7 @@
 ## Table of contents
 
 - [Gameplay highlights](#gameplay-highlights)
+- [Reforged mods and addons](#reforged-mods-and-addons)
 - [What's in the source](#whats-in-the-source)
 - [Compatibility and status](#compatibility-and-status)
 - [Development](#development)
@@ -68,6 +69,19 @@ The quest source includes **Main Questline Part 1**, **Amateur Archaeologist**, 
 
 </details>
 
+## Reforged mods and addons
+
+The development client includes **26 Reforged modules**, from gameplay additions to building tools and compatibility fixes.
+
+| Area | Highlights |
+| --- | --- |
+| Tech and automation | **MFM Automation** adds the Foam Extractor and Amanita Infusion Controller. **Compact Mekanism Fix** restores configurable turbine steam input. |
+| Building and displays | **Multiblock Blueprints**, **Modular Builder**, and **Framed Building Gadget** extend building workflows. **Reforged Display** and **Display Scale** add display options. |
+| Workshop and gameplay | **Workshop** adds a searchable TaCZ workbench. **Field Salvage** recovers materials from spare equipment. **Backpack Ammo**, **Ragdoll Impact**, and **Reforged Arsenal** extend TaCZ, ragdolls, and Incoming respectively. |
+| Interface and compatibility | **JEI Cleanup** improves discovery of custom bees and seeds. **Unified Compatibility** covers mining, storage, AE2, and magic integrations. |
+
+See the [full addon inventory](docs/REFORGED-ADDONS.md) for versions checked against the development client. The [MFM Automation source](addons/mfm-automation) is available in this repository.
+
 ## What's in the source
 
 This first public development snapshot contains selected gameplay sources. Copying this repository into a vanilla instance will not produce a working pack.
@@ -90,7 +104,6 @@ The full dependency manifest, remaining configurations, resources, and addon sou
 | Minecraft | **1.21.1** |
 | NeoForge | **21.1.265** |
 | Minimum for Maximum | **4.0.0** |
-| Reforged MFM Automation | **1.0.1** |
 | Distribution | Development source snapshot; **not installable** |
 
 Compatibility and progression remain under development. See the [roadmap](ROADMAP.md) for packaging and testing work remaining.

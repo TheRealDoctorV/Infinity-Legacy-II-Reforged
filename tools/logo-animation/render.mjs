@@ -160,8 +160,8 @@ async function encodeAnimation(run) {
     throw new Error(`${bytes} bytes exceeds 6 MiB. Try --size 400 or --fps 16.`);
   }
   await rename(file, join(output, name));
-  if (layout === 'banner') {
-    await copyFile(join(run, 'frame-0000.png'), join(output, 'reforged-banner-still.png'));
+  if (layout !== 'square') {
+    await copyFile(join(run, 'frame-0000.png'), join(output, name.replace('.webp', '-still.png')));
   }
   console.log(`Wrote ${name} (${bytes} bytes).`);
 }
