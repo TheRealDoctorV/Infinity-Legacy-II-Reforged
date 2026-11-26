@@ -8,9 +8,9 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `mbtool` | `[1.1.31,1.1.32)` | Yes | Both |
-| `modular_machinery_reborn` | `[3.0.26,3.0.27)` | Yes | Both |
-| `ae2` | `[0,)` | Yes | Both |
+| [Multi Builder Tool](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool) | `[1.1.31,1.1.32)` | Yes | Both |
+| [Modular Machinery Reborn](https://www.curseforge.com/minecraft/mc-mods/modular-machinery-reborn) | `[3.0.26,3.0.27)` | Yes | Both |
+| [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2) | `[0,)` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

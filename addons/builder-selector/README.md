@@ -1,6 +1,6 @@
 # Builder Selector
 
-Adds the mod category chooser and preview controls to [Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool). Pick a category to filter the blueprint list by mod. The addon also adjusts world and menu previews, controller and port displays, and dismantle hints. [See the category chooser in game](../../docs/assets/showcase/builder-selector-categories.png).
+Adds a mod category chooser and preview controls to Multi Builder Tool. Pick a category to filter the blueprint list by mod. The addon also adjusts world and menu previews, controller and port displays, and dismantle hints. [See the Mekanism filter in game](../../docs/assets/showcase/builder-selector-mekanism.gif).
 
 This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The development client uses **1.0.0** as `reforged-builder-selector-1.0.0.jar`.
 
@@ -8,7 +8,7 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `mbtool` | `[1.1.31,1.1.32)` | Yes | Both |
+| [Multi Builder Tool](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool) | `[1.1.31,1.1.32)` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

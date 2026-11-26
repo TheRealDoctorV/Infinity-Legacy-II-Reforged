@@ -8,10 +8,12 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `shodscreatetacz` | `[1.1]` | Yes | Both |
-| `tacz` | `[1.2.0-hotfix]` | Yes | Both |
+| [Shod’s Create and TaCZ Bridge](https://www.curseforge.com/minecraft/mc-mods/shods-create-and-tacz-bridge) | `[1.1]` | Yes | Both |
+| [TaCZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) | `[1.2.0-hotfix]` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
+
+This integration also refers to [Create](https://www.curseforge.com/minecraft/mc-mods/create).
 
 ## Build
 

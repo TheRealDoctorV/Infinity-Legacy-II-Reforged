@@ -8,9 +8,9 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `tacz` | `[1.2.0-hotfix]` | Yes | Both |
-| `tacz_bandits` | `[1.3]` | Yes | Both |
-| `simpleenemymod` | `[1.21.1-0.1.6-hotfix.1]` | Yes | Both |
+| [TaCZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) | `[1.2.0-hotfix]` | Yes | Both |
+| [TaCZ Bandits](https://www.curseforge.com/minecraft/mc-mods/tacz-bandits) | `[1.3]` | Yes | Both |
+| [TaCZ Simple Enemy (unofficial port)](https://www.curseforge.com/minecraft/mc-mods/tacz-simple-enemy-unofficial-port) | `[1.21.1-0.1.6-hotfix.1]` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

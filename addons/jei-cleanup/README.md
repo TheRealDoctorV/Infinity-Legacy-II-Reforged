@@ -8,9 +8,9 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `productivebees` | `[1.21.1-13.14.0,1.21.1-14)` | Yes | Client |
-| `extendedcrafting` | `[7.0.9,8)` | Yes | Client |
-| `jei` | `[19,)` | Yes | Client |
+| [Productive Bees](https://www.curseforge.com/minecraft/mc-mods/productivebees) | `[1.21.1-13.14.0,1.21.1-14)` | Yes | Client |
+| [Extended Crafting](https://www.curseforge.com/minecraft/mc-mods/extended-crafting) | `[7.0.9,8)` | Yes | Client |
+| [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) | `[19,)` | Yes | Client |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

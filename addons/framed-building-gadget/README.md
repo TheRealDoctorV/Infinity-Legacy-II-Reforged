@@ -8,9 +8,9 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `buildinggadgets2` | `[21.1.1]` | Yes | Both |
-| `framedblocks` | `[10.6.3,10.7)` | Yes | Both |
-| `framedbg2support` | `[0.1.0]` | Yes | Both |
+| [Building Gadgets 2](https://www.curseforge.com/minecraft/mc-mods/building-gadgets) | `[21.1.1]` | Yes | Both |
+| [FramedBlocks](https://www.curseforge.com/minecraft/mc-mods/framedblocks) | `[10.6.3,10.7)` | Yes | Both |
+| [FramedBlocks Building Gadgets Support](https://www.curseforge.com/minecraft/mc-mods/framed-block-building-gadgets-implementation) | `[0.1.0]` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

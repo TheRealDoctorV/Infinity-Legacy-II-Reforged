@@ -8,9 +8,11 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `ars_nouveau` | `[5.13.5,5.14)` | Yes | Both |
+| [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) | `[5.13.5,5.14)` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
+
+This integration also refers to [Powah](https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected), [JEI](https://www.curseforge.com/minecraft/mc-mods/jei).
 
 ## Build
 

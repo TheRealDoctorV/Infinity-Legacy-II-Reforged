@@ -8,8 +8,8 @@ Source for **Reforged MFM Automation 1.0.1**, maintained by TheRealDoctorV. It a
 - Python 3.11 or newer
 - Minecraft 1.21.1
 - NeoForge 21.1.265
-- Minimum for Maximum 4.0.0
-- Thaumaturge 1.1.0 for NeoForge 1.21.1
+- [Minimum for Maximum](https://www.curseforge.com/minecraft/mc-mods/minimum-for-maximum) 4.0.0
+- [Thaumaturge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge) 1.1.0 for NeoForge 1.21.1
 
 The build script compiles against an existing launcher installation containing the NeoForge/Minecraft libraries. It does not download or redistribute them. Use a licensed Minecraft installation with these versions installed.
 

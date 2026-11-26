@@ -8,10 +8,10 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `ragdollified` | `[1.2.2,1.2.3)` | Yes | Both |
-| `tacz` | `[1.2.0,)` | Yes | Both |
-| `geckolib` | `[4.9.3,5)` | Yes | Client |
-| `ragdollifiedamp` | `[0.1.1-BETA]` | Yes | Both |
+| [Ragdollified](https://www.curseforge.com/minecraft/mc-mods/ragdollified) | `[1.2.2,1.2.3)` | Yes | Both |
+| [TaCZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) | `[1.2.0,)` | Yes | Both |
+| [GeckoLib](https://www.curseforge.com/minecraft/mc-mods/geckolib) | `[4.9.3,5)` | Yes | Client |
+| [Ragdollified Amputation](https://www.curseforge.com/minecraft/mc-mods/ragdollified-amputation) | `[0.1.1-BETA]` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

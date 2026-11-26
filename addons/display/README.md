@@ -8,7 +8,7 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `tacz_wall_display` | `[0.6.35]` | Yes | Client |
+| [TaCZ Wall Display](https://www.curseforge.com/minecraft/mc-mods/tacz-addonwall-displayed-guns-with-high-fps) | `[0.6.35]` | Yes | Client |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

@@ -8,8 +8,8 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `ragdollified` | `[1.2.2,1.2.3)` | Yes | Client |
-| `earthmobsmod` | `[1.21.1-19.3.0]` | Yes | Client |
+| [Ragdollified](https://www.curseforge.com/minecraft/mc-mods/ragdollified) | `[1.2.2,1.2.3)` | Yes | Client |
+| [Earth Mobs](https://www.curseforge.com/minecraft/mc-mods/earth-mobs) | `[1.21.1-19.3.0]` | Yes | Client |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

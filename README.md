@@ -41,27 +41,28 @@
 
 ## Custom addons
 
-The development client includes **26 Reforged modules**. These screenshots show two of them in Minecraft.
+The development client includes **26 Reforged modules**. Explore the [addon catalogue](docs/REFORGED-ADDONS.md) for what each one adds, its source code, and links to the original mods.
 
 ### Reforged Workshop
 
-Search the TaCZ workbench catalogue and check which materials you already have before crafting. The screenshot shows a filtered attachment search and the inventory counts beside each ingredient.
+Search the workbench catalogue, rotate and zoom the attachment in the 3D preview, and check what materials you need before crafting. [Original mod: TaCZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero)
 
-[![Workshop attachment catalogue with search, categories, and the Have / Need materials list](docs/assets/showcase/workshop-materials.png)](docs/assets/showcase/workshop-materials.png)
+[![Reforged Workshop attachment table with a full 3D scope preview and materials list](docs/assets/showcase/workshop-3d-preview.png)](docs/assets/showcase/workshop-3d-preview.png)
 
 [Workshop source and documentation](addons/workshop)
 
 ### Reforged Builder Selector
 
-Reforged’s **Builder Selector** adds the category screen shown below to [Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool). Pick a mod, such as Mekanism or Extreme Reactors, to see its blueprints.
+Reforged’s **Builder Selector** adds mod categories to the blueprint menu. Open the category chooser and select **Mekanism** to see the five matching blueprints. [Original mod: Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool)
 
-[![Reforged Builder Selector displaying mod categories in the Select Structure menu](docs/assets/showcase/builder-selector-categories.png)](docs/assets/showcase/builder-selector-categories.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/showcase/builder-selector-mekanism-still.png">
+  <img src="docs/assets/showcase/builder-selector-mekanism.gif" width="520" alt="Reforged Builder Selector opens the category menu, selects Mekanism, and shows five matching blueprints">
+</picture>
 
-[See the Mekanism filter in action](docs/assets/showcase/builder-selector-mekanism.png) · [Builder Selector source and documentation](addons/builder-selector)
+[View a still of the filtered list](docs/assets/showcase/builder-selector-mekanism-still.png) · [Builder Selector source and documentation](addons/builder-selector)
 
 The separate [Reforged Modular Builder addon](addons/modular-builder) adds [six blueprints for Modular Machinery Reborn](docs/assets/showcase/modular-builder-catalogue.png), including the [Industrial Grade Assembler](docs/assets/showcase/modular-builder-assembled.png).
-
-See the [full addon inventory](docs/REFORGED-ADDONS.md) for all 26 modules, their source code, dependencies, and build instructions.
 
 ## Gameplay highlights
 

@@ -8,7 +8,7 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `incoming` | `[3.13.0]` | Yes | Both |
+| [Incoming](https://www.curseforge.com/minecraft/mc-mods/incoming) | `[3.13.0]` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

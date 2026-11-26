@@ -8,8 +8,8 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `compactmekanismmachines` | `[0.2.0]` | Yes | Both |
-| `mekanism` | `[10.7.19,10.8)` | Yes | Both |
+| [Compact Mekanism Machines (Unofficial)](https://www.curseforge.com/minecraft/mc-mods/compact-mekanism-machines-unofficial-edition) | `[0.2.0]` | Yes | Both |
+| [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism) | `[10.7.19,10.8)` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

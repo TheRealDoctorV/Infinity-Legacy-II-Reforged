@@ -8,10 +8,10 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `mbtool` | `[1.1.31,1.1.32)` | Yes | Both |
-| `bigreactors` | `[1.21.1-2.4.28]` | Yes | Both |
-| `mekanismgenerators` | `[10.7,)` | Yes | Both |
-| `ae2` | `[19,)` | Yes | Both |
+| [Multi Builder Tool](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool) | `[1.1.31,1.1.32)` | Yes | Both |
+| [Extreme Reactors](https://www.curseforge.com/minecraft/mc-mods/extreme-reactors) | `[1.21.1-2.4.28]` | Yes | Both |
+| [Mekanism: Generators](https://www.curseforge.com/minecraft/mc-mods/mekanism-generators) | `[10.7,)` | Yes | Both |
+| [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2) | `[19,)` | Yes | Both |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 

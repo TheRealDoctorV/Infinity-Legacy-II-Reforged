@@ -18,4 +18,6 @@ The repository includes a mix of upstream pack content, modified upstream conten
 
 Every included or referenced Minecraft mod, library, gun pack, texture, and other third-party work remains subject to its own license and distribution rules. Integration recipes or tags referencing a mod do not imply ownership of that mod. No third-party mod JARs are distributed in this repository.
 
+The [Reforged addon catalogue](docs/REFORGED-ADDONS.md) credits and links to the original projects each addon extends. Each addon’s README lists its declared dependencies and versions.
+
 Minecraft belongs to Mojang/Microsoft. This project is not affiliated with or endorsed by Mojang, Microsoft, or Legacy Network.

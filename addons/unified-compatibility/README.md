@@ -8,12 +8,12 @@ This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The
 
 | Dependency | Version range | Required | Side |
 | --- | --- | --- | --- |
-| `ae2` | `[19.2.19,20)` | Yes | Both |
-| `thaumicenergistics_ce` | `[2.7.5.5,3)` | Yes | Both |
-| `jei` | `[19.70.0.469,20)` | No | Client |
-| `insaneae` | `[1.1.3,1.2)` | Yes | Both |
-| `appliedenhancements` | `[1.1.6,1.2)` | No | Client |
-| `incoming` | `[3.13.0,3.14)` | No | Client |
+| [Applied Energistics 2](https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2) | `[19.2.19,20)` | Yes | Both |
+| [Thaumic Energistics CE](https://www.curseforge.com/minecraft/mc-mods/thaumic-energistics-ce) | `[2.7.5.5,3)` | Yes | Both |
+| [JEI](https://www.curseforge.com/minecraft/mc-mods/jei) | `[19.70.0.469,20)` | No | Client |
+| [InsaneAE](https://www.curseforge.com/minecraft/mc-mods/insaneae) | `[1.1.3,1.2)` | Yes | Both |
+| [Applied Enhancements](https://www.curseforge.com/minecraft/mc-mods/applied-enhancements) | `[1.1.6,1.2)` | No | Client |
+| [Incoming](https://www.curseforge.com/minecraft/mc-mods/incoming) | `[3.13.0,3.14)` | No | Client |
 
 The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
 
