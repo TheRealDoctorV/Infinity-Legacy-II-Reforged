@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="docs/assets/reforged.png" width="260" alt="Infinity Legacy II: Reforged logo">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/reforged.png">
+    <img src="docs/assets/reforged-animated.gif" width="320" alt="Infinity Legacy II: Reforged logo">
+  </picture>
 </p>
 
 <h1 align="center">Infinity Legacy II: Reforged</h1>
