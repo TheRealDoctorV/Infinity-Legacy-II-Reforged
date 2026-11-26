@@ -51,13 +51,15 @@ Search the TaCZ workbench catalogue and check which materials you already have b
 
 [Workshop source and documentation](addons/workshop)
 
-### Reforged Modular Builder integration
+### Reforged Builder Selector
 
-Reforged supplies six blueprints for Modular Machinery Reborn and integrates their placement with controller and material checks. The chooser pictured below comes from [Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool).
+Reforged’s **Builder Selector** adds the category screen shown below to [Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool). Pick a mod, such as Mekanism or Extreme Reactors, to see its blueprints.
 
-[![igentuman's Multi Builder Tool chooser displaying six blueprints supplied by Reforged](docs/assets/showcase/modular-builder-catalogue.png)](docs/assets/showcase/modular-builder-catalogue.png)
+[![Reforged Builder Selector displaying mod categories in the Select Structure menu](docs/assets/showcase/builder-selector-categories.png)](docs/assets/showcase/builder-selector-categories.png)
 
-[See the assembled Industrial Grade Assembler](docs/assets/showcase/modular-builder-assembled.png) · [Modular Builder source and documentation](addons/modular-builder)
+[See the Mekanism filter in action](docs/assets/showcase/builder-selector-mekanism.png) · [Builder Selector source and documentation](addons/builder-selector)
+
+The separate [Reforged Modular Builder addon](addons/modular-builder) adds [six blueprints for Modular Machinery Reborn](docs/assets/showcase/modular-builder-catalogue.png), including the [Industrial Grade Assembler](docs/assets/showcase/modular-builder-assembled.png).
 
 See the [full addon inventory](docs/REFORGED-ADDONS.md) for all 26 modules, their source code, dependencies, and build instructions.
 

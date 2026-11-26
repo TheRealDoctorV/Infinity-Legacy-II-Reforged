@@ -1,6 +1,6 @@
 # Builder Selector
 
-Adds mod-based browsing and preview controls to MultiBuilder Tool. Includes world and menu preview adjustments, controller and port display, and dismantle hints.
+Adds the mod category chooser and preview controls to [Multi Builder Tool by igentuman](https://www.curseforge.com/minecraft/mc-mods/multi-builder-tool). Pick a category to filter the blueprint list by mod. The addon also adjusts world and menu previews, controller and port displays, and dismantle hints. [See the category chooser in game](../../docs/assets/showcase/builder-selector-categories.png).
 
 This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The development client uses **1.0.0** as `reforged-builder-selector-1.0.0.jar`.
 
