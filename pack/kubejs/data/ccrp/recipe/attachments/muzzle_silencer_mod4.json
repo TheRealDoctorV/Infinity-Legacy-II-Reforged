@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 22
+    },
+    {
+      "item": {
+        "tag": "c:ingots/gold"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "ccrp:muzzle_silencer_mod4"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

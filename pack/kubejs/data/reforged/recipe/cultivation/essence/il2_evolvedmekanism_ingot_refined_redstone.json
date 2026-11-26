@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_evolvedmekanism_ingot_refined_redstone_essence"
+    }
+  },
+  "result": {
+    "id": "evolvedmekanism:ingot_refined_redstone",
+    "count": 1
+  }
+}

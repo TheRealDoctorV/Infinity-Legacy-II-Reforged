@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 6
+    },
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "tag": "c:glass_blocks"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_infused"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "daffas_arsenal:scope_m2ampon2"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

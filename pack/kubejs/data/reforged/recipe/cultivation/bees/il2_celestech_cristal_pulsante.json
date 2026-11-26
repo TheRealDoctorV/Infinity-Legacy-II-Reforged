@@ -1,0 +1,98 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "celestech:cristal_pulsante"
+    },
+    {
+      "item": "reforged:stabilized_apiary_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_diamante_estelar"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    }
+  ],
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_cristal_pulsante"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ],
+  "processing_time": 800,
+  "heat_requirement": "superheated"
+}

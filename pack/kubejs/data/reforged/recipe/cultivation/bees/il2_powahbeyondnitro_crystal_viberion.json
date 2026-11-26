@@ -1,0 +1,41 @@
+{
+  "type": "powah:energizing",
+  "ingredients": [
+    {
+      "item": "powahbeyondnitro:viberion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:viberion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:viberion_crystal_block"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_powahbeyondnitro_crystal_aurion"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    }
+  ],
+  "energy": 16000000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_powahbeyondnitro_crystal_viberion"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

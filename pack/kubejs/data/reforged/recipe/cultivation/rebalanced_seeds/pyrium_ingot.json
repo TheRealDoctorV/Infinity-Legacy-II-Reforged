@@ -1,0 +1,25 @@
+{
+  "type": "extendedcrafting:shaped_table",
+  "pattern": [
+    "MMMMM",
+    "MLMLM",
+    "MMSMM",
+    "MLMLM",
+    "MMMMM"
+  ],
+  "key": {
+    "M": {
+      "item": "irons_spellbooks:pyrium_ingot"
+    },
+    "L": {
+      "item": "extendedcrafting:luminessence"
+    },
+    "S": {
+      "item": "mysticalagriculture:prosperity_seed_base"
+    }
+  },
+  "result": {
+    "id": "mysticalagriculture:pyrium_ingot_seeds",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+name: Feature request
+description: Propose an improvement to Reforged.
+title: "[Suggestion] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would this improve?
+      description: Explain the gameplay problem or missing capability.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Include any effect on progression, balance, compatibility, or performance.
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#41dce5",
+  "secondaryColor": "#e759dd",
+  "flowerItem": "celestech:materia_exotica",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_materia_exotica",
+  "tertiaryColor": "#e759dd",
+  "particleColor": "#41dce5",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_materia_exotica.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

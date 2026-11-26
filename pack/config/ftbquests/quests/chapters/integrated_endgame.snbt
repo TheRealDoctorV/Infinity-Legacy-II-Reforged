@@ -1,0 +1,1182 @@
+{
+	autofocus_id: "535D081E87724CB8"
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "integrated_endgame"
+	group: ""
+	icon: {
+		id: "kubejs:integrated_creative_core"
+	}
+	id: "294B10E1C8705057"
+	images: [
+		{
+			height: 18.655d
+			id: "7556A40692DD1028"
+			image: "#05070E"
+			order: -30
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.996d
+			x: 0.0d
+			y: 0.123d
+		}
+		{
+			height: 18.5593d
+			id: "7BB78E788DA9F6AC"
+			image: "#37434D"
+			order: -29
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.6133d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 18.1288d
+			id: "5A6155C4ED7F95FA"
+			image: "#101624"
+			order: -28
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.1828d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 17.6983d
+			id: "12335379E691D8F4"
+			image: "#0C101B"
+			order: -27
+			position_locked: 1b
+			rotation: 0.0d
+			width: 29.7045d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 0.0861d
+			id: "351510A7E93EFB2D"
+			image: "#297883"
+			order: -26
+			position_locked: 1b
+			rotation: 0.0d
+			width: 27.9347d
+			x: 0.0d
+			y: -7.339d
+		}
+		{
+			height: 0.1626d
+			id: "7CA35CCF72C88AB9"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: -11.07d
+			y: -7.339d
+		}
+		{
+			height: 0.1626d
+			id: "385F43A5E369595A"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: -10.578d
+			y: -7.339d
+		}
+		{
+			height: 0.1626d
+			id: "5C71D9772E4756D5"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: -10.086d
+			y: -7.339d
+		}
+		{
+			height: 0.1626d
+			id: "57D0BC808D4483A7"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: 10.086d
+			y: -7.339d
+		}
+		{
+			height: 0.1626d
+			id: "3031F0575A58ABE9"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: 10.578d
+			y: -7.339d
+		}
+		{
+			height: 0.1626d
+			id: "1A1A860D0A482D9B"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: 11.07d
+			y: -7.339d
+		}
+		{
+			height: 0.0861d
+			id: "363B3BE3DFEFB50F"
+			image: "#297883"
+			order: -26
+			position_locked: 1b
+			rotation: 0.0d
+			width: 27.9347d
+			x: 0.0d
+			y: 7.339d
+		}
+		{
+			height: 0.1626d
+			id: "13C48974D5B15234"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: -11.07d
+			y: 7.339d
+		}
+		{
+			height: 0.1626d
+			id: "36406174B1C01A34"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: -10.578d
+			y: 7.339d
+		}
+		{
+			height: 0.1626d
+			id: "44B0D0B4F9CEBF67"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: -10.086d
+			y: 7.339d
+		}
+		{
+			height: 0.1626d
+			id: "39DBB5FE91BB11FC"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: 10.086d
+			y: 7.339d
+		}
+		{
+			height: 0.1626d
+			id: "69F44CAEFA889233"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: 10.578d
+			y: 7.339d
+		}
+		{
+			height: 0.1626d
+			id: "2E68DE3028919244"
+			image: "#62DACF"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.287d
+			x: 11.07d
+			y: 7.339d
+		}
+		{
+			height: 1.025d
+			id: "598B6F66AA706A20"
+			image: "mekanism:block/dimensional_stabilizer/top_active"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.025d
+			x: -12.751d
+			y: -7.585d
+		}
+		{
+			height: 1.025d
+			id: "3D210B63EB4A852B"
+			image: "mekanism:block/dimensional_stabilizer/top_active"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.025d
+			x: -12.751d
+			y: 7.585d
+		}
+		{
+			height: 1.025d
+			id: "0B8F3E7C81DB7208"
+			image: "mekanism:block/dimensional_stabilizer/top_active"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.025d
+			x: 12.751d
+			y: -7.585d
+		}
+		{
+			height: 1.025d
+			id: "3213CF75DF79469E"
+			image: "mekanism:block/dimensional_stabilizer/top_active"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.025d
+			x: 12.751d
+			y: 7.585d
+		}
+		{
+			height: 0.2788d
+			id: "7D89740A049610B0"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 16.4d
+			x: 0.0d
+			y: -6.601d
+		}
+		{
+			height: 0.697d
+			id: "09CA1D1D8B84C57D"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 18.04d
+			x: 0.0d
+			y: -5.822d
+		}
+		{
+			height: 0.2952d
+			id: "2B65977241D670DE"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 19.68d
+			x: 0.0d
+			y: -5.043d
+		}
+		{
+			height: 1.2437d
+			id: "67FED39FD2D052E6"
+			image: "#172331"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 28.0303d
+			x: 0.0d
+			y: -4.059d
+		}
+		{
+			height: 0.3526d
+			id: "20A4CD97EF12BB5E"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.526d
+			x: -7.872d
+			y: -4.059d
+		}
+		{
+			height: 0.2788d
+			id: "106EF954228D0C46"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 14.76d
+			x: 3.69d
+			y: -4.059d
+		}
+		{
+			height: 6.0748d
+			id: "73E9A77BF7F6EFF1"
+			image: "kubejs:textures/gui/quests/endgame/industry.png"
+			order: -15
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.897d
+			x: -8.2d
+			y: -0.533d
+		}
+		{
+			height: 0.3936d
+			id: "330F8F1935FD222F"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.724d
+			x: -8.2d
+			y: -2.747d
+		}
+		{
+			height: 0.246d
+			id: "5FC1A9DD1EF23E43"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.56d
+			x: -8.2d
+			y: -2.337d
+		}
+		{
+			height: 6.0748d
+			id: "29D3FB8C1B630A52"
+			image: "kubejs:textures/gui/quests/endgame/neural.png"
+			order: -15
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.897d
+			x: 0.0d
+			y: -0.533d
+		}
+		{
+			height: 0.3936d
+			id: "4A7EC6F8A6C3CAE8"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.724d
+			x: 0.0d
+			y: -2.747d
+		}
+		{
+			height: 0.246d
+			id: "50DFC8A244F7471D"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.56d
+			x: 0.0d
+			y: -2.337d
+		}
+		{
+			height: 6.0748d
+			id: "0271E05E848FCDB2"
+			image: "kubejs:textures/gui/quests/endgame/compute.png"
+			order: -15
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.897d
+			x: 8.2d
+			y: -0.533d
+		}
+		{
+			height: 0.3936d
+			id: "4D270F01C090B59F"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.724d
+			x: 8.2d
+			y: -2.747d
+		}
+		{
+			height: 0.246d
+			id: "51322C714CA6C0B7"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.56d
+			x: 8.2d
+			y: -2.337d
+		}
+		{
+			height: 0.328d
+			id: "7BD89EBCB33E242B"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: -9.84d
+			y: -1.6728d
+		}
+		{
+			height: 0.328d
+			id: "3A9D7F3272ABE5C1"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: -6.56d
+			y: -1.6728d
+		}
+		{
+			height: 0.533d
+			id: "1705ECEC384C54D2"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: -8.2d
+			y: 1.6646d
+		}
+		{
+			height: 0.328d
+			id: "0789777BEB39B407"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: 0.0d
+			y: -1.6728d
+		}
+		{
+			height: 0.328d
+			id: "4A3D68BD7B90B5C9"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: -1.64d
+			y: 1.6646d
+		}
+		{
+			height: 0.328d
+			id: "72F41004EC4D5715"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: 1.64d
+			y: 1.6646d
+		}
+		{
+			height: 0.328d
+			id: "177DF0404904D68E"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: 6.56d
+			y: -1.6728d
+		}
+		{
+			height: 0.328d
+			id: "2CEC447BD12DB014"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: 9.84d
+			y: -1.6728d
+		}
+		{
+			height: 0.328d
+			id: "0407B845B4055F2B"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.034d
+			x: 8.2d
+			y: 1.6646d
+		}
+		{
+			height: 2.5352d
+			id: "528C37420900F827"
+			image: "kubejs:textures/gui/quests/endgame/core.png"
+			order: -15
+			position_locked: 1b
+			rotation: 0.0d
+			width: 13.8717d
+			x: -6.232d
+			y: 3.567d
+		}
+		{
+			height: 0.451d
+			id: "1E271C08F4724875"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 8.446d
+			x: -5.084d
+			y: 3.3456d
+		}
+		{
+			height: 0.2788d
+			id: "56BC76CA12DCC54C"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 8.446d
+			x: -5.084d
+			y: 3.895d
+		}
+		{
+			height: 2.5352d
+			id: "79C89B2AA16F40F5"
+			image: "kubejs:textures/gui/quests/endgame/heart.png"
+			order: -15
+			position_locked: 1b
+			rotation: 0.0d
+			width: 13.8717d
+			x: 6.232d
+			y: 3.567d
+		}
+		{
+			height: 0.451d
+			id: "26E312C819BAE4B8"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 8.446d
+			x: 7.38d
+			y: 3.3456d
+		}
+		{
+			height: 0.2788d
+			id: "56D2BE6E7749A76A"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 8.446d
+			x: 7.38d
+			y: 3.895d
+		}
+		{
+			height: 0.3444d
+			id: "5E7F736D3F251C32"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 20.5d
+			x: 0.0d
+			y: 5.207d
+		}
+		{
+			height: 1.6742d
+			id: "407B9AEE4757A60A"
+			image: "#1C2533"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.7445d
+			x: -9.348d
+			y: 6.314d
+		}
+		{
+			height: 0.3444d
+			id: "5EDC4E5D9DA2A508"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.69d
+			x: -8.815d
+			y: 6.314d
+		}
+		{
+			height: 1.6742d
+			id: "0357486718A906F0"
+			image: "#1C2533"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.7445d
+			x: -3.116d
+			y: 6.314d
+		}
+		{
+			height: 0.3444d
+			id: "4AB4B11339D033E7"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.69d
+			x: -2.583d
+			y: 6.314d
+		}
+		{
+			height: 1.6742d
+			id: "509F60ABA6C26EE6"
+			image: "#1C2533"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.7445d
+			x: 3.116d
+			y: 6.314d
+		}
+		{
+			height: 0.3444d
+			id: "0405CB1069296B42"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.69d
+			x: 3.649d
+			y: 6.314d
+		}
+		{
+			height: 1.6742d
+			id: "059F3A98E95F8D58"
+			image: "#1C2533"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.7445d
+			x: 9.348d
+			y: 6.314d
+		}
+		{
+			height: 0.3444d
+			id: "38CDF12DD2C8C9C0"
+			image: ""
+			order: 30
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.69d
+			x: 9.881d
+			y: 6.314d
+		}
+		{
+			height: 0.1558d
+			id: "084F7A41F9D75056"
+			image: "#A7E2DB"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -8.6674d
+			y: -6.2115d
+		}
+		{
+			height: 0.1558d
+			id: "045CE2049E88D5DE"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -7.7326d
+			y: -6.2115d
+		}
+		{
+			height: 0.1558d
+			id: "020C1DD87484B4FB"
+			image: "#A7E2DB"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -8.5116d
+			y: -6.0557d
+		}
+		{
+			height: 0.1558d
+			id: "0C25D020641873EE"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -7.8884d
+			y: -6.0557d
+		}
+		{
+			height: 0.1558d
+			id: "03447D331D75EC53"
+			image: "#A7E2DB"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -8.3558d
+			y: -5.8999d
+		}
+		{
+			height: 0.1558d
+			id: "0D4D3E38F08A738B"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -8.0442d
+			y: -5.8999d
+		}
+		{
+			height: 0.1558d
+			id: "0410BB4921435814"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -8.2d
+			y: -5.7441d
+		}
+		{
+			height: 0.1558d
+			id: "011958CBEAD26BB1"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1558d
+			x: -8.2d
+			y: -5.5883d
+		}
+		{
+			height: 0.1558d
+			id: "0A9C3E833BA0B1C7"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.4674d
+			x: -8.2d
+			y: -5.4325d
+		}
+		{
+			height: 1.0496d
+			id: "0E3EECA8DE698B2B"
+			image: "ae2:item/engineering_processor"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.0496d
+			x: 8.2d
+			y: -5.822d
+		}
+		{
+			height: 18.655d
+			id: "0C46858683961B0F"
+			image: "kubejs:textures/gui/reforged_journal/integrated_endgame.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.996d
+			x: 0.0d
+			y: 0.123d
+		}
+	
+		{ "height": 6.4d, "id": "2FBC165995D0C1C6", "image": "#05070E", "order": -30, "position_locked": true, "rotation": 0.0d, "width": 30.996d, "x": 0.0d, "y": 13.58d }
+		{ "height": 6.2d, "id": "5EB68AE6022F73E5", "image": "#37434D", "order": -29, "position_locked": true, "rotation": 0.0d, "width": 30.695999999999998d, "x": 0.0d, "y": 13.5d }
+		{ "height": 5.8500000000000005d, "id": "6331707F272A49A0", "image": "#101624", "order": -28, "position_locked": true, "rotation": 0.0d, "width": 30.346d, "x": 0.0d, "y": 13.5d }
+		{ "height": 5.5d, "id": "73CB0DC20E5AC903", "image": "#0C101B", "order": -27, "position_locked": true, "rotation": 0.0d, "width": 29.996d, "x": 0.0d, "y": 13.5d }
+		{ "height": 0.07d, "id": "25C93CCFFAFE3035", "image": "#62DACF", "order": -26, "position_locked": true, "rotation": 0.0d, "width": 28.496d, "x": 0.0d, "y": 11.0d }
+		{ "height": 0.07d, "id": "3864FC66B8BE5EB5", "image": "#62DACF", "order": -26, "position_locked": true, "rotation": 0.0d, "width": 28.496d, "x": 0.0d, "y": 16.099999999999998d }
+		{ "height": 0.48d, "id": "7F72E5C1055A4DB7", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 25.0d, "x": 0.0d, "y": 11.45d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.3d, "id": "57A7B94A5326F68C", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 26.0d, "x": 0.0d, "y": 12.2d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "59FBF0D53D4C9DE8", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 6.3d, "x": -10.25d, "y": 15.15d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "61D2966242DB6349", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 6.3d, "x": -3.4d, "y": 15.15d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "676C14B66C990BEA", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 6.3d, "x": 3.4d, "y": 15.15d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "5C722229CCE0F0CB", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 6.3d, "x": 10.25d, "y": 15.15d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.27d, "id": "1D840928F393FF5B", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 27.0d, "x": 0.0d, "y": 15.82d, "text_on_image": true, "text_shadow": true }
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:integrated_creative_core"
+			}
+			id: "535D081E87724CB8"
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "47B41FCADB63BE3D"
+				type: "checkmark"
+			}]
+			x: -10.66d
+			y: -4.059d
+		}
+		{
+			dependencies: ["535D081E87724CB8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:industrial_matrix_blank"
+			}
+			id: "517E90DE2F941EF5"
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				consume_items: false
+				id: "14C0DB5E27B42B6D"
+				item: { count: 1, id: "kubejs:industrial_matrix_blank" }
+				type: "item"
+			}]
+			x: -9.84d
+			y: -1.025d
+		}
+		{
+			dependencies: ["517E90DE2F941EF5"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kubejs:industrial_integration_matrix"
+			}
+			id: "722FE8F280446D42"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "109CA942DE480C08"
+				item: { count: 1, id: "kubejs:industrial_integration_matrix" }
+				type: "item"
+			}]
+			x: -6.56d
+			y: -1.025d
+		}
+		{
+			dependencies: ["722FE8F280446D42"]
+			hide_dependency_lines: false
+			icon: {
+				id: "kubejs:multi_quantum_processor"
+			}
+			id: "5381BFB87848FE87"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "159D9839F84E7252"
+				item: { count: 1, id: "kubejs:multi_quantum_processor" }
+				type: "item"
+			}]
+			x: -8.2d
+			y: 0.82d
+		}
+		{
+			dependencies: ["535D081E87724CB8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:neural_integration_matrix"
+			}
+			id: "1AD5A797CD888599"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "564A58DF84D02ABC"
+				item: { count: 1, id: "kubejs:neural_integration_matrix" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.025d
+		}
+		{
+			dependencies: ["1AD5A797CD888599"]
+			hide_dependency_lines: false
+			icon: {
+				id: "fragmentumneoforge:elixirof_life"
+			}
+			id: "6309AC11B790EF48"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "7D8CC5FEF7F59883"
+				item: { count: 1, id: "fragmentumneoforge:elixirof_life" }
+				type: "item"
+			}]
+			x: -1.64d
+			y: 0.82d
+		}
+		{
+			dependencies: ["535D081E87724CB8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:information_disk"
+			}
+			id: "406862B225F4333C"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "296DD96870DA861B"
+				item: { count: 1, id: "kubejs:information_disk" }
+				type: "item"
+			}]
+			x: 6.56d
+			y: -1.025d
+		}
+		{
+			dependencies: [
+				"406862B225F4333C"
+				"7F34CC166E710A73"
+			]
+			hide_dependency_lines: false
+			icon: {
+				id: "fragmentumneoforge:datacrystal"
+			}
+			id: "5D76FE0339C60D1E"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "264B565830259299"
+				item: { count: 1, id: "fragmentumneoforge:datacrystal" }
+				type: "item"
+			}]
+			x: 8.2d
+			y: 0.82d
+		}
+		{
+			dependencies: ["535D081E87724CB8"]
+			hide_dependency_lines: true
+			icon: {
+				id: "molecularmanipulator:transfinite_compute_nexus"
+			}
+			id: "7F34CC166E710A73"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "07DE062657FA9F3B"
+				item: { count: 1, id: "molecularmanipulator:transfinite_compute_nexus" }
+				type: "item"
+			}]
+			x: 9.84d
+			y: -1.025d
+		}
+		{
+			dependencies: [
+				"722FE8F280446D42"
+				"1AD5A797CD888599"
+				"406862B225F4333C"
+				"7F34CC166E710A73"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:integrated_creative_core"
+			}
+			id: "32E95EE8390A8E67"
+			shape: "octagon"
+			size: 1.8d
+			tasks: [{
+				consume_items: false
+				id: "44D7F411D669218D"
+				item: { count: 1, id: "kubejs:integrated_creative_core" }
+				type: "item"
+			}]
+			x: -10.25d
+			y: 3.567d
+		}
+		{
+			dependencies: ["32E95EE8390A8E67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mekanism:creative_bin"
+			}
+			id: "114CC8797981A1E9"
+			shape: "square"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "6EB41D5EC0BF405A"
+				item: { count: 1, id: "mekanism:creative_bin" }
+				type: "item"
+			}]
+			x: -11.316d
+			y: 6.314d
+		}
+		{
+			dependencies: [
+				"5381BFB87848FE87"
+				"6309AC11B790EF48"
+				"5D76FE0339C60D1E"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "fragmentumneoforge:heartofthevoid"
+			}
+			id: "4646746C5945A872"
+			shape: "octagon"
+			size: 1.8d
+			tasks: [{
+				consume_items: false
+				id: "324D5F9D3FCEFAA6"
+				item: { count: 1, id: "fragmentumneoforge:heartofthevoid" }
+				type: "item"
+			}]
+			x: 2.214d
+			y: 3.567d
+		}
+		{
+			dependencies: ["1AD5A797CD888599"]
+			hide_dependency_lines: false
+			icon: {
+				id: "mysticalagradditions:creative_essence"
+			}
+			id: "6634A67A98647ED8"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "6442C425791D678F"
+				item: { count: 1, id: "mysticalagradditions:creative_essence" }
+				type: "item"
+			}]
+			x: 1.64d
+			y: 0.82d
+		}
+		{
+			dependencies: ["32E95EE8390A8E67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "create:creative_crate"
+			}
+			id: "6A059D4B56D5466A"
+			shape: "square"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "67C1F127165F1BD2"
+				item: { count: 1, id: "create:creative_crate" }
+				type: "item"
+			}]
+			x: -5.084d
+			y: 6.314d
+		}
+		{
+			dependencies: ["32E95EE8390A8E67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "createaddition:creative_energy"
+			}
+			id: "6A7D1400BEBE10B3"
+			shape: "square"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "6BDED9FF1AF350A7"
+				item: { count: 1, id: "createaddition:creative_energy" }
+				type: "item"
+			}]
+			x: 1.148d
+			y: 6.314d
+		}
+		{
+			dependencies: ["32E95EE8390A8E67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powah:energy_cell_creative"
+			}
+			id: "61F3CCD46B568DD5"
+			shape: "square"
+			size: 1.2d
+			tasks: [{
+				consume_items: false
+				id: "61A104B253EEDF5B"
+				item: { count: 1, id: "powah:energy_cell_creative" }
+				type: "item"
+			}]
+			x: 7.38d
+			y: 6.314d
+		}
+		{ "dependencies": ["535D081E87724CB8", "2951FC93DD4BFB68"], "hide_dependency_lines": true, "icon": { "id": "fragmentumneoforge:coreindustrial" }, "id": "6AAA2AFB521CAD70", "rewards": [{ "id": "6E27333C85C3A8C5", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "5395BF28BC955878", "item": { "count": 1, "id": "celestech:neutronio" }, "only_from_crafting": false, "type": "item", "count": 4L }], "x": -10.25d, "y": 14.0d }
+		{ "dependencies": ["535D081E87724CB8", "7DD7DFAA338CAD54"], "hide_dependency_lines": true, "icon": { "id": "fragmentumneoforge:datacrystal" }, "id": "669CC50EBA66640D", "rewards": [{ "id": "34FB5F224356A5FA", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "5D9E694CBB36E27B", "item": { "count": 1, "id": "celestech:circuito_cuantico" }, "only_from_crafting": false, "type": "item", "count": 2L }], "x": -3.4d, "y": 14.0d }
+		{ "dependencies": ["535D081E87724CB8", "3FF185D50669C155"], "hide_dependency_lines": true, "icon": { "id": "fragmentumneoforge:draconicmatrix" }, "id": "538DAABB12A0BCAF", "rewards": [{ "id": "7FF97838239209E9", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "363CB1A6BF545326", "item": { "count": 1, "id": "celestech:materia_oscura" }, "only_from_crafting": false, "type": "item" }], "x": 3.4d, "y": 14.0d }
+		{ "dependencies": ["535D081E87724CB8", "71B4101E044FCF53"], "hide_dependency_lines": true, "icon": { "id": "fragmentumneoforge:draconicmatrix" }, "id": "135D3DA1E5EF6482", "rewards": [{ "id": "37E93676F15C59C6", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "7CA709577F30373D", "item": { "count": 1, "id": "celestech:materia_exotica" }, "only_from_crafting": false, "type": "item" }], "x": 10.25d, "y": 14.0d }
+	]
+}

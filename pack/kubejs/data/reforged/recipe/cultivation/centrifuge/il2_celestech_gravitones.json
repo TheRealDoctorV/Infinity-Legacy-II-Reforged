@@ -1,0 +1,22 @@
+{
+  "type": "productivebees:centrifuge",
+  "ingredient": {
+    "type": "productivebees:component",
+    "components": {
+      "productivebees:bee_type": "reforged:il2_celestech_gravitones"
+    },
+    "items": "productivebees:configurable_honeycomb"
+  },
+  "outputs": [
+    {
+      "item": {
+        "item": "celestech:gravitones"
+      }
+    },
+    {
+      "item": {
+        "item": "productivebees:wax"
+      }
+    }
+  ]
+}

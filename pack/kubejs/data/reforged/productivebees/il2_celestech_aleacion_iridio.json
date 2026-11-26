@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#acabd2",
+  "secondaryColor": "#e8edff",
+  "flowerItem": "celestech:aleacion_iridio",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_aleacion_iridio",
+  "tertiaryColor": "#e8edff",
+  "particleColor": "#acabd2",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_aleacion_iridio.geo.json"
+}

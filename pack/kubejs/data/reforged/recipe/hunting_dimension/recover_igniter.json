@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "hunting_dimension_reforged:hunting_dimesion_portal_ignitor" }
+  ],
+  "result": {
+    "id": "hunting_dimension_reforged:hunting_dimension",
+    "count": 1
+  }
+}

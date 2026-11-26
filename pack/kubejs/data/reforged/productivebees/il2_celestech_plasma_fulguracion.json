@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#ff4a24",
+  "secondaryColor": "#ffcf44",
+  "flowerItem": "celestech:plasma_fulguracion",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_plasma_fulguracion",
+  "tertiaryColor": "#ffcf44",
+  "particleColor": "#ff4a24",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_plasma_fulguracion.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

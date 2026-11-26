@@ -1,0 +1,51 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "tag": "c:gems/amethyst"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:dusts/glowstone"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 24
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "mekanism:elite_control_circuit"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "ccrp:scope_xm157"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#ec9cf6",
+  "secondaryColor": "#fff1ff",
+  "flowerItem": "mekanism_extras:alloy_shining",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_mekanism_extras_alloy_shining",
+  "tertiaryColor": "#fff1ff",
+  "particleColor": "#ec9cf6",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_mekanism_extras_alloy_shining.geo.json"
+}

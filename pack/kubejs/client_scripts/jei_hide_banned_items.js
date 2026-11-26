@@ -1,0 +1,11 @@
+RecipeViewerEvents.removeEntries('item', event => {
+  event.remove('avaritia_expand:blaze_totem')
+  event.remove('rftoolsbuilder:scanner')
+  event.remove('integrateddynamics:delay')
+  event.remove('pneumaticcraft:redstone_module')
+  event.remove('pneumaticcraft:thermostat_module')
+  event.remove('oritech:enchanter_block')
+  event.remove('oritech:enchantment_catalyst_block')
+  event.remove('oritech:machine_redstone_addon')
+  event.remove('oritech:tainted_refinery_block')
+})

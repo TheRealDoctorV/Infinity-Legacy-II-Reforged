@@ -1,0 +1,22 @@
+{
+  "type": "productivebees:centrifuge",
+  "ingredient": {
+    "type": "productivebees:component",
+    "components": {
+      "productivebees:bee_type": "reforged:il2_evolvedmekanism_noctis_rozuli"
+    },
+    "items": "productivebees:configurable_honeycomb"
+  },
+  "outputs": [
+    {
+      "item": {
+        "item": "evolvedmekanism:noctis_rozuli"
+      }
+    },
+    {
+      "item": {
+        "item": "productivebees:wax"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#d9a52e",
+  "secondaryColor": "#fff2ac",
+  "flowerItem": "celestech:cristal_pulsante",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_cristal_pulsante",
+  "tertiaryColor": "#fff2ac",
+  "particleColor": "#d9a52e",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_cristal_pulsante.geo.json"
+}

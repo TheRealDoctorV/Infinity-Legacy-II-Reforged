@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 128,
+  "duration": 200,
+  "item_inputs": [
+    {
+      "item": "allthecompressed:gold_block_2x",
+      "amount": 16
+    },
+    {
+      "item": "minformax:amanita_ingot",
+      "amount": 16
+    },
+    {
+      "item": "minformax:frozen_core",
+      "amount": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "minformax:heliodor_ingot",
+      "amount": 5
+    }
+  ]
+}

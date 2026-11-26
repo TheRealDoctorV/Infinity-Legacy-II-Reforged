@@ -1,0 +1,2675 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "extra_data_models"
+	group: "3A38937F6B10DB64"
+	icon: {
+		id: "hostilenetworks:deep_learner"
+	}
+	id: "59E7F7AB22D6E894"
+	images: [
+		{
+			height: 0.69d
+			id: "5EA6DEAEEF8EEFB3"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 18.4d
+			x: 13.064d
+			y: -1.84d
+		}
+		{
+			height: 0.368d
+			id: "7BB47EF702AA8CF6"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 21.16d
+			x: 13.064d
+			y: -0.828d
+		}
+		{
+			height: 0.3864d
+			id: "749516C3EB09C01F"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 0.0d
+			y: 1.6744d
+		}
+		{
+			height: 0.506d
+			id: "4A7E4EBF7B35DCF6"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 5.52d
+			y: 1.6744d
+		}
+		{
+			height: 0.506d
+			id: "75C56D30D3E32A3E"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 12.88d
+			y: 3.0544d
+		}
+		{
+			height: 0.506d
+			id: "554C342BC5AB5AA7"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 20.24d
+			y: 1.6744d
+		}
+		{
+			height: 0.506d
+			id: "2805242182A31BB6"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 4.6d
+			y: 3.68d
+		}
+		{
+			height: 0.506d
+			id: "3298E5C946AA7281"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 1.38d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "3DAD49DBA33AA33B"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 4.14d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "44946F615A6B701E"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 6.9d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "5E5A98035F9A8729"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 1.38d
+			y: 8.2064d
+		}
+		{
+			height: 0.506d
+			id: "19E69A10FFA9FA1C"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 4.14d
+			y: 8.2064d
+		}
+		{
+			height: 0.506d
+			id: "4C93BE9CEC7ADB40"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 14.26d
+			y: 3.68d
+		}
+		{
+			height: 0.506d
+			id: "761F2302DF6FF3B5"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 11.04d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "185049F04100DFA2"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 13.8d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "47581E495C744041"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 16.56d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "1996C9512CA6F3A7"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 23.92d
+			y: 3.68d
+		}
+		{
+			height: 0.506d
+			id: "12C212B0F9D218B9"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 20.7d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "621851E03A2DCD6F"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 23.46d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "5755223119DAC7F8"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 26.22d
+			y: 6.2744d
+		}
+		{
+			height: 0.506d
+			id: "547B3A9E79580958"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 4.6d
+			y: 9.844d
+		}
+		{
+			height: 0.506d
+			id: "499605EE51617155"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 1.38d
+			y: 12.4384d
+		}
+		{
+			height: 0.506d
+			id: "67156AB148CD3CAD"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 4.14d
+			y: 12.4384d
+		}
+		{
+			height: 0.506d
+			id: "0C8A414B80625FC5"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 6.9d
+			y: 12.4384d
+		}
+		{
+			height: 0.506d
+			id: "21A75306437E7F71"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 14.26d
+			y: 9.844d
+		}
+		{
+			height: 0.506d
+			id: "62B08FBBD96EE51A"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 11.04d
+			y: 12.4384d
+		}
+		{
+			height: 0.506d
+			id: "05C0689EC1FC0310"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 13.8d
+			y: 12.4384d
+		}
+		{
+			height: 0.506d
+			id: "52EA0B21DF86A201"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 16.56d
+			y: 12.4384d
+		}
+		{
+			height: 0.506d
+			id: "5404ED9ECAC923E5"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 11.04d
+			y: 14.3704d
+		}
+		{
+			height: 0.506d
+			id: "340600A521683C1B"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 13.8d
+			y: 14.3704d
+		}
+		{
+			height: 0.506d
+			id: "358A09426E4876F0"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 23.92d
+			y: 9.844d
+		}
+		{
+			height: 0.506d
+			id: "15C0DD84FE1DC462"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 20.7d
+			y: 12.4384d
+		}
+		{
+			height: 0.506d
+			id: "198C7A6234506D6E"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 4.6d
+			y: 16.008d
+		}
+		{
+			height: 0.506d
+			id: "05235945D1286DFA"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 1.38d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "26801EEC3C7D2AA4"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 4.14d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "17ABBAB393CAE816"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 6.9d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "24C0B1D13481C4C4"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 1.38d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "0C6126CFCE35E4C7"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 4.14d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "2FB607BDCB6EA201"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 6.9d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "540CDEF3F8FCEA1E"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 1.38d
+			y: 22.4664d
+		}
+		{
+			height: 0.506d
+			id: "716979DC69060679"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 4.14d
+			y: 22.4664d
+		}
+		{
+			height: 0.506d
+			id: "45DFC7B096DFD772"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 6.9d
+			y: 22.4664d
+		}
+		{
+			height: 0.506d
+			id: "72133EB19F936911"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.992d
+			x: 14.26d
+			y: 16.008d
+		}
+		{
+			height: 0.506d
+			id: "0C312CE7CC140E19"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 11.04d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "037B598CCC290047"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 13.8d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "2D181138AF78BE50"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 16.56d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "5FD29253BE4865FC"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 19.32d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "1062BFF1ED6F64CB"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 22.08d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "29EE9FC724CED998"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 24.84d
+			y: 18.6024d
+		}
+		{
+			height: 0.506d
+			id: "4ACF95B1451B5E0A"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 11.04d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "03D4FB85A381AC98"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 13.8d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "533CA4AC7FBEB20F"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 16.56d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "3ACE4E9F30FB9924"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 19.32d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "6899F79E276128E1"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 22.08d
+			y: 20.5344d
+		}
+		{
+			height: 0.506d
+			id: "5A1D33ACC9692DFA"
+			image: ""
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.576d
+			x: 24.84d
+			y: 20.5344d
+		}
+		{
+			height: 0.1748d
+			id: "0608B64F491B10BB"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.0488d
+			x: 4.6092d
+			y: -2.277d
+		}
+		{
+			height: 0.1748d
+			id: "07C8C2B5C5A87AD1"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 4.1722d
+			y: -2.1022d
+		}
+		{
+			height: 0.1748d
+			id: "011901C399CEBB55"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.3496d
+			x: 5.1336d
+			y: -2.1022d
+		}
+		{
+			height: 0.1748d
+			id: "010AC2AF9540FF1D"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 4.1722d
+			y: -1.9274d
+		}
+		{
+			height: 0.1748d
+			id: "020E691F516C6D0A"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.5244d
+			x: 4.6966d
+			y: -1.9274d
+		}
+		{
+			height: 0.1748d
+			id: "069D6BDF74A11789"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 5.221d
+			y: -1.9274d
+		}
+		{
+			height: 0.1748d
+			id: "05D0A8E0B4A9B545"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 4.1722d
+			y: -1.7526d
+		}
+		{
+			height: 0.1748d
+			id: "0319FDCDA52D5CA9"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 4.5218d
+			y: -1.7526d
+		}
+		{
+			height: 0.1748d
+			id: "0FEDA64690A2554C"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 5.221d
+			y: -1.7526d
+		}
+		{
+			height: 0.1748d
+			id: "04817270A6B992B9"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 4.1722d
+			y: -1.5778d
+		}
+		{
+			height: 0.1748d
+			id: "05A87A99F584ACE7"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.5244d
+			x: 4.6966d
+			y: -1.5778d
+		}
+		{
+			height: 0.1748d
+			id: "0EC3F7FCA970CFE6"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1748d
+			x: 5.221d
+			y: -1.5778d
+		}
+		{
+			height: 0.1748d
+			id: "0891829DDF5952CC"
+			image: "#ABDCA5"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.0488d
+			x: 4.6092d
+			y: -1.403d
+		}
+		{
+			height: 1.1776d
+			id: "0D8C33F6D24CE365"
+			image: "minecraft:item/feather"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.1776d
+			x: 21.344d
+			y: -1.84d
+		}
+		{
+			height: 32.169947d
+			id: "04BB46A3C9147147"
+			image: "kubejs:textures/gui/reforged_journal/extra_data_models.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 34.906667d
+			x: 13.26d
+			y: 10.0749d
+		}
+	]
+	order_index: 3
+	quest_links: [{
+		id: "6A9172954EBFD7A9"
+		linked_quest: "14B3542ECB59869C"
+		shape: "hexagon"
+		x: 0.0d
+		y: 0.92d
+	}]
+	quests: [
+		{
+			dependencies: ["14B3542ECB59869C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "hostilenetworks:deep_learner"
+			}
+			id: "7BE0E825F12799A9"
+			shape: "hexagon"
+			tasks: [{
+				id: "63F3B72FC60141DE"
+				type: "checkmark"
+			}]
+			x: 5.52d
+			y: 0.92d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "hostilenetworks:deep_learner"
+			}
+			id: "19F9B6EB3CE9C7ED"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "69320AFDC2E951F5"
+				type: "checkmark"
+			}]
+			x: 12.88d
+			y: 2.3d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "hostilenetworks:deep_learner"
+			}
+			id: "69A26576D37E0818"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "3801A446BA838076"
+				type: "checkmark"
+			}]
+			x: 20.24d
+			y: 0.92d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bee_spawn_egg"
+			}
+			id: "66FB0918332634D8"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "5EF920BC0D46FACD"
+				type: "checkmark"
+			}]
+			x: 0.46d
+			y: 3.68d
+		}
+		{
+			dependencies: [
+				"66FB0918332634D8"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:bee"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "37DCF3FC9A0D0D84"
+			optional: true
+			rewards: [{
+				id: "27A4089B3CE8FAB0"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "06EC6C2B15C0D79E"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:bee" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "01AE8BB9E35C8674"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:sniffer" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "14134FC9C2FB55BA"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:turtle" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 1.38d
+			y: 5.52d
+		}
+		{
+			dependencies: [
+				"66FB0918332634D8"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:horse"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "747E460C4E23E61F"
+			optional: true
+			rewards: [{
+				id: "3EFA668B4C81729A"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "2E30404858BD6029"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:horse" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "723630757D3DB6FB"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:llama" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 4.14d
+			y: 5.52d
+		}
+		{
+			dependencies: [
+				"66FB0918332634D8"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:skeleton_horse"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "3C963649E16B893C"
+			optional: true
+			rewards: [{
+				id: "64C316B09F30A4AD"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "1D87F3E5AC396314"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:skeleton_horse" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2FF1BA911957E37E"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:zombie_horse" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "097BEF84DB24010F"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:endermite" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 5.52d
+		}
+		{
+			dependencies: [
+				"66FB0918332634D8"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:salmon"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "64D0571324961578"
+			optional: true
+			rewards: [{
+				id: "3FA9DC90E029084D"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "22220E2D78E4DD6E"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:salmon" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3F1AF19C87263483"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:tropical_fish" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5A45B09B1D8F10C7"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:pufferfish" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 1.38d
+			y: 7.452d
+		}
+		{
+			dependencies: [
+				"66FB0918332634D8"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:pillager"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "4C589547B0A33DF1"
+			optional: true
+			rewards: [{
+				id: "0EFC0C38F37FE925"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "59C752624706F987"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:pillager" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0B2964F28DC0D166"
+					item: { components: { "hostilenetworks:data_model": "hostilenetworks:ravager" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 4.14d
+			y: 7.452d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ecologics:penguin_feather"
+			}
+			id: "6DD59121324EFECF"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "6D9A92F512DFD3ED"
+				type: "checkmark"
+			}]
+			x: 10.12d
+			y: 3.68d
+		}
+		{
+			dependencies: [
+				"6DD59121324EFECF"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:autumnity/snail"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "285D2FE0B60AE6B5"
+			optional: true
+			rewards: [{
+				id: "3087DACACABEC85D"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "18DB52E69B0A8612"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:autumnity/snail" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6BAB88DA32DEB374"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:autumnity/turkey" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 11.04d
+			y: 5.52d
+		}
+		{
+			dependencies: [
+				"6DD59121324EFECF"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:ecologics/coconut_crab"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "067F9574FBE4317E"
+			optional: true
+			rewards: [{
+				id: "162CEDF5FB85148B"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "2C4EB5A0E7121415"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:ecologics/coconut_crab" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0CB83D6A3295EC04"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:ecologics/penguin" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "66F4DE0C0352EAD6"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:ecologics/squirrel" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 13.8d
+			y: 5.52d
+		}
+		{
+			dependencies: [
+				"6DD59121324EFECF"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:biomes_weve_gone/man_o_war"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "2467B1C36F7FFE6E"
+			optional: true
+			rewards: [{
+				id: "02A9165FE295CEB8"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "49E2E6F6DC1C68D1"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:biomes_weve_gone/man_o_war" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3324AE20B0DCE598"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:biomes_weve_gone/oddion" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 16.56d
+			y: 5.52d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "upgrade_aquatic:thrasher_tooth"
+			}
+			id: "2A3741EC88E3DCD6"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "08C53516D2EAB28C"
+				type: "checkmark"
+			}]
+			x: 19.78d
+			y: 3.68d
+		}
+		{
+			dependencies: [
+				"2A3741EC88E3DCD6"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/perch"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "69D2848A22E59B5D"
+			optional: true
+			rewards: [{
+				id: "0D93C01CE0D7035B"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "7FB2315846F6B7F9"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/perch" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "583BA4E999D81769"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/pike" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5C5791B182A27856"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/lionfish" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 20.7d
+			y: 5.52d
+		}
+		{
+			dependencies: [
+				"2A3741EC88E3DCD6"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/goose"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "2AC8377594DF681C"
+			optional: true
+			rewards: [{
+				id: "3F9D30218D419900"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "34F2FE78AD581F51"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/goose" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "51B4F3F8E33AAF16"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/jellyfish" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1B69A0AC83287984"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/nautilus" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 23.46d
+			y: 5.52d
+		}
+		{
+			dependencies: [
+				"2A3741EC88E3DCD6"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/thrasher"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "607A2FABD7760F45"
+			optional: true
+			rewards: [{
+				id: "50233D01B0D0F5D3"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "26FEEBB71D68F388"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/thrasher" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "59A9998F72CC720D"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:upgrade_aquatic/great_thrasher" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 26.22d
+			y: 5.52d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ars_nouveau:drygmy_charm"
+			}
+			id: "242909E0EB59458B"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "758BB2DAAD2D948D"
+				type: "checkmark"
+			}]
+			x: 0.46d
+			y: 9.844d
+		}
+		{
+			dependencies: [
+				"242909E0EB59458B"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:ars_nouveau/drygmy"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "35BA69238949CFC0"
+			optional: true
+			rewards: [{
+				id: "686E2F2BF5889EB6"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "42A99D043ACACCA2"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:ars_nouveau/drygmy" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1244E6E2EF301EE2"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:ars_nouveau/starbuncle" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1169D719E49E159F"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:ars_nouveau/whirlisprig" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 1.38d
+			y: 11.684d
+		}
+		{
+			dependencies: [
+				"242909E0EB59458B"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:ars_nouveau/wilden_chimera"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "5BC92E81B6221E5D"
+			optional: true
+			rewards: [{
+				id: "568175885D09A099"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1A6F99B7CEDD0191"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:ars_nouveau/wilden_chimera" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.14d
+			y: 11.684d
+		}
+		{
+			dependencies: [
+				"242909E0EB59458B"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:occultism/afrit"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "5A315B69584BFF15"
+			optional: true
+			rewards: [{
+				id: "194217E8A240C3A9"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "5DFA1B1C181E3A5D"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:occultism/afrit" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 6.9d
+			y: 11.684d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+			}
+			id: "48E1F0FA07CACD9E"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "3C5862EEE44FD50F"
+				type: "checkmark"
+			}]
+			x: 10.12d
+			y: 9.844d
+		}
+		{
+			dependencies: [
+				"48E1F0FA07CACD9E"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:irons_spellbooks/archevoker"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "2EB2C1409482110E"
+			optional: true
+			rewards: [{
+				id: "496BDD11D1C1FEB9"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "1FD1B30ADFCE11F7"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/archevoker" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "21224B5A52F06ED0"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/cryomancer" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5F3B7BFDC70124F0"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/necromancer" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4DBFD2981FF1E6AC"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/pyromancer" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 11.04d
+			y: 11.684d
+		}
+		{
+			dependencies: [
+				"48E1F0FA07CACD9E"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:irons_spellbooks/apothecarist"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "29D7FD15160EF291"
+			optional: true
+			rewards: [{
+				id: "3CB9047AFC77C3D7"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "1C2AD1D021E501A2"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/apothecarist" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "77D6B6DA18EDA4F5"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/priest" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 13.8d
+			y: 11.684d
+		}
+		{
+			dependencies: [
+				"48E1F0FA07CACD9E"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:irons_spellbooks/ice_spider"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "74C163A2E80DCF00"
+			optional: true
+			rewards: [{
+				id: "2267C11902929F08"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7AC59DEE38E1B50E"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/ice_spider" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 16.56d
+			y: 11.684d
+		}
+		{
+			dependencies: [
+				"48E1F0FA07CACD9E"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:irons_spellbooks/ancient_knight"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "08811CCF3300F727"
+			optional: true
+			rewards: [{
+				id: "41B5B1E5D51EA5B5"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "26D8E2134EBD801B"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/ancient_knight" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 11.04d
+			y: 13.616d
+		}
+		{
+			dependencies: [
+				"48E1F0FA07CACD9E"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:irons_spellbooks/dead_king"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "56028658249C2DE9"
+			optional: true
+			rewards: [{
+				id: "5FDD83B5F9EE83D6"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "6029A828CF91E373"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:irons_spellbooks/dead_king" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 13.8d
+			y: 13.616d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "iceandfire:dragonbone"
+			}
+			id: "6EA3F30008807ADA"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "40B453AA94482459"
+				type: "checkmark"
+			}]
+			x: 0.46d
+			y: 16.008d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/fire_dragon"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "125E71644828F1E7"
+			optional: true
+			rewards: [{
+				id: "792ED3294383DF60"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "5CA1BE1F208FAB69"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/fire_dragon" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.38d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/ice_dragon"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "1D494CC7B69D15C5"
+			optional: true
+			rewards: [{
+				id: "348A2C6D67CFC3AC"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "2331B590011031A8"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/ice_dragon" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.14d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/lightning_dragon"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "5B18AE9319570571"
+			optional: true
+			rewards: [{
+				id: "38FD394449ADFA4E"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "0C33E5F6C43FE5D6"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/lightning_dragon" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 6.9d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/dread_ghoul"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "359D8659F09B0E4D"
+			optional: true
+			rewards: [{
+				id: "07E1F174EFD4123C"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "747526EF30BD47C9"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/dread_ghoul" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7C5186D8BCA0F878"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/dread_knight" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "042D1CAC9094BB0D"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/dread_thrall" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 1.38d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/dread_beast"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "30D74F68F5469504"
+			optional: true
+			rewards: [{
+				id: "5276B58890F98933"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "62B75C4D45D89427"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/dread_beast" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "22E90723507072F8"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/dread_lich" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4C5CB099FA5EABA7"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/dread_scuttler" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 4.14d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/amphithere"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "53F493D737B14C9B"
+			optional: true
+			rewards: [{
+				id: "05423554CF845733"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "265286A572C05B79"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/amphithere" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "069AAF30874F461F"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/hippogryph" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1D6DC4E794D5963C"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/cockatrice" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/hippocampus"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "6A4EB01DAD076346"
+			optional: true
+			rewards: [{
+				id: "5FE4053DD29CE0E3"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "1E9D24769891C778"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/hippocampus" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "55F955DF42EB13D2"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/siren" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0776E609C53B4662"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/sea_serpent" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 1.38d
+			y: 21.712d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/pixie"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "380DD95A65126932"
+			optional: true
+			rewards: [{
+				id: "0EAB43808FE71C34"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "17435C2F29C52B6B"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/pixie" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5B5B79F79BA7553D"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/ghost" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3F14A4CCD44EB921"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/stymphalian_bird" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 4.14d
+			y: 21.712d
+		}
+		{
+			dependencies: [
+				"6EA3F30008807ADA"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:iceandfire/cyclops"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "173723A159316735"
+			optional: true
+			rewards: [{
+				id: "67E9D6D2F5729085"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "1290E6F351C8D119"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/cyclops" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7E587B934E2D23FC"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/death_worm" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "66F3382517CE80F0"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/hydra" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6BCB5F925282341C"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:iceandfire/troll" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 6.9d
+			y: 21.712d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "0D6D2F52D801F310"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "087957BB46CFC98B"
+				type: "checkmark"
+			}]
+			x: 10.12d
+			y: 16.008d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/draugr"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "01E8434F6460697D"
+			optional: true
+			rewards: [{
+				id: "331BD6444CC700E9"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "707E61904A114A69"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/draugr" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0B8F1CF737C9B335"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/elite_draugr" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "676230B5922106C1"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/royal_draugr" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "315A4709AFE81A6E"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/aptrgangr" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 11.04d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/koboleton"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "78FFA2C6CAE65FE9"
+			optional: true
+			rewards: [{
+				id: "43CB1AF772DFF6A6"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "28D887864B8565DB"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/koboleton" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "195FE1C756559A91"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/kobolediator" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7D0C9BE93A6793E0"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/wadjet" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 13.8d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/coral_golem"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "5F2C715C124EA2C6"
+			optional: true
+			rewards: [{
+				id: "3D195D410A52B817"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "18892C4AAC9B983C"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/coral_golem" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "49AAE7D6B65B03AB"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/coralssus" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "53B82EFA4846C292"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/deepling" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "66B28390643C4B28"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/lionfish" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 16.56d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/cindaria"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "3C7D2536050FE171"
+			optional: true
+			rewards: [{
+				id: "6A884949DECD3815"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "0C562E947EA4AF24"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/cindaria" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0DE26D8DABC95DC8"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/clawdian" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0C640199BD6FB9B1"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/hippocamtus" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0CDCF05EC389EBC9"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/urchinkin" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 19.32d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/drowned_host"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "49E106DBCF3E9F36"
+			optional: true
+			rewards: [{
+				id: "2A85B0E490521AC7"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "4635398428B97D2B"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/drowned_host" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2394A60551FFC471"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/symbiocto" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "22177CB6005148D2"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/amethyst_crab" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "47DA87A634885961"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/endermaptera" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 22.08d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/ignited_berserker"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "42CCAC7CCA220D56"
+			optional: true
+			rewards: [{
+				id: "3A060AD62619D749"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "153578573CD1CE37"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/ignited_berserker" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2F91A70082F6FBC3"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/ignited_revenant" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "139A2D6A117D1645"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/the_prowler" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "16404C6C234B3BA3"
+					item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/the_watcher" }, count: 1, id: "hostilenetworks:prediction" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 24.84d
+			y: 17.848d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/ancient_remnant"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "069C03CC10E441F9"
+			optional: true
+			rewards: [{
+				id: "7CDA1A40F160446E"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "4AAD6D2254DDD6DD"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/ancient_remnant" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 11.04d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/ignis"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "7B606EF2AB61EF2E"
+			optional: true
+			rewards: [{
+				id: "0EFD08D7C20BFC64"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "206CD3513023EA72"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/ignis" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 13.8d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/maledictus"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "3FA34FE3F1EBB263"
+			optional: true
+			rewards: [{
+				id: "15D66D4E506C0A88"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "38E015EE3528C896"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/maledictus" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 16.56d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/netherite_monstrosity"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "271FECC7DF9C74F5"
+			optional: true
+			rewards: [{
+				id: "4B822485CE682A83"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "37D3C380F72F9DCE"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/netherite_monstrosity" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 19.32d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/scylla"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "1ADFABEB0BF50CC2"
+			optional: true
+			rewards: [{
+				id: "1ED0A99AE3942B02"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "4A9E14503148CBCA"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/scylla" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 22.08d
+			y: 19.78d
+		}
+		{
+			dependencies: [
+				"0D6D2F52D801F310"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:enders_cataclysm/the_harbinger"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "7C750F29194512CD"
+			optional: true
+			rewards: [{
+				id: "0E0B214759092913"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "71986451C5964D9B"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:enders_cataclysm/the_harbinger" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 24.84d
+			y: 19.78d
+		}
+		{
+			dependencies: ["7BE0E825F12799A9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "draconicevolution:small_chaos_frag"
+			}
+			id: "7E9121E1CF05FB1C"
+			optional: true
+			shape: "hexagon"
+			tasks: [{
+				id: "45C50E825CBC9C76"
+				type: "checkmark"
+			}]
+			x: 19.78d
+			y: 9.844d
+		}
+		{
+			dependencies: [
+				"7E9121E1CF05FB1C"
+				"19F9B6EB3CE9C7ED"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"hostilenetworks:data_model": "extradatamodels:draconic_evolution/chaos_guardian"
+				}
+				id: "hostilenetworks:data_model"
+			}
+			id: "0EC3A47CE035414D"
+			optional: true
+			rewards: [{
+				id: "6A4BF3FECD01BC49"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "6E93EAAA986C14B1"
+				item: { components: { "hostilenetworks:data_model": "extradatamodels:draconic_evolution/chaos_guardian" }, count: 1, id: "hostilenetworks:prediction" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 20.7d
+			y: 11.684d
+		}
+	]
+}

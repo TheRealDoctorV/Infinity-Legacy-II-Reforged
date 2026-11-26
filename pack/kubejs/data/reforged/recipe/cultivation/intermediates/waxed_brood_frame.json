@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WCW",
+    "C C",
+    "WCW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:honeycomb_block"
+    },
+    "C": {
+      "item": "minecraft:honeycomb"
+    }
+  },
+  "result": {
+    "id": "reforged:waxed_brood_frame",
+    "count": 1
+  }
+}

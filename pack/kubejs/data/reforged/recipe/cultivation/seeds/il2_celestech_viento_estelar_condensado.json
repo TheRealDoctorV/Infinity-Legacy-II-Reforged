@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "duration": 800,
+  "eu": 128,
+  "item_inputs": [
+    {
+      "item": "celestech:viento_estelar_condensado",
+      "amount": 20
+    },
+    {
+      "item": "reforged:stabilized_seed_core",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mysticalagriculture:il2_celestech_viento_estelar_condensado_seeds",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    {
+      "item": "evolvedmekanism:block_plaslitherite"
+    },
+    {
+      "item": "evolvedmekanism:block_plaslitherite"
+    },
+    {
+      "item": "evolvedmekanism:block_plaslitherite"
+    },
+    {
+      "item": "evolvedmekanism:block_plaslitherite"
+    },
+    {
+      "item": "reforged:luminescent_seed_core"
+    }
+  ],
+  "results": [
+    {
+      "id": "mysticalagriculture:il2_evolvedmekanism_ingot_plaslitherite_seeds",
+      "count": 1
+    }
+  ]
+}

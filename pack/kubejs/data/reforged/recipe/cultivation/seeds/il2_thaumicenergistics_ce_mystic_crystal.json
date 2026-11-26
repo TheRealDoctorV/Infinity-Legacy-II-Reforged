@@ -1,0 +1,42 @@
+{
+  "type": "thaumaturge:infusion",
+  "catalyst": {
+    "item": "reforged:luminescent_seed_core"
+  },
+  "components": [
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    },
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    },
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    },
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 32
+    }
+  ],
+  "instability": 3,
+  "research": {
+    "entry": "thaumaturge:infusion"
+  },
+  "result": {
+    "id": "mysticalagriculture:il2_thaumicenergistics_ce_mystic_crystal_seeds",
+    "count": 1
+  }
+}

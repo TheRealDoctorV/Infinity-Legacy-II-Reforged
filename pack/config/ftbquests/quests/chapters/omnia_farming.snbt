@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "omnia_farming"
+	group: "3A38937F6B10DB64"
+	icon: {
+		id: "omnia:rainbow_essence"
+	}
+	id: "25C909037B4B6C55"
+	images: [
+		{
+			height: 10.5d
+			id: "06533C3C23A44C62"
+			image: "kubejs:textures/gui/reforged_journal/omnia_farming.png"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 12.775d
+			x: 4.275d
+			y: 2.4d
+		}
+		{
+			height: 0.79d
+			id: "0D2D7FBDFAD0B239"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 9.55d
+			x: 4.275d
+			y: -1.32d
+		}
+		{
+			height: 0.46d
+			id: "000B126A2726FD9A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.19d
+			x: 1.0d
+			y: -0.1d
+		}
+		{
+			height: 0.46d
+			id: "07D9D5E891DE5DAF"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.19d
+			x: 5.8d
+			y: 4.05d
+		}
+		{
+			height: 0.305d
+			id: "0B14ED5540F966DA"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.8d
+			y: 2.19d
+		}
+		{
+			height: 0.305d
+			id: "09D73548773DC6A7"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.8d
+			y: 4.14d
+		}
+		{
+			height: 0.305d
+			id: "0F5145073C9248C1"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.8d
+			y: 6.19d
+		}
+		{
+			height: 0.305d
+			id: "01F3F8DBA4F4F30C"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.65d
+			y: 6.19d
+		}
+		{
+			height: 0.305d
+			id: "0AFF697D15B701EB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.5d
+			y: 6.19d
+		}
+		{
+			height: 0.305d
+			id: "0D8C11B3EC12E7C6"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.35d
+			y: 6.19d
+		}
+	]
+	order_index: 5
+	quest_links: [{
+		id: "1263D2E81E1D9FDA"
+		linked_quest: "202B1F54D3F06DAB"
+		shape: "hexagon"
+		x: 0.0d
+		y: 1.5d
+	}]
+	quests: [
+		{
+			dependencies: ["202B1F54D3F06DAB"]
+			icon: {
+				id: "omnia:rainbow_essence"
+			}
+			id: "330A13EBA9BFF679"
+			shape: "gear"
+			tasks: [{
+				id: "646D454C94FADD0B"
+				type: "checkmark"
+			}]
+			x: 1.8d
+			y: 1.5d
+		}
+		{
+			dependencies: ["330A13EBA9BFF679"]
+			id: "6BC663E469A57C58"
+			rewards: [{
+				id: "1A948AB12C9B4B61"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "059C1A53E423E161"
+				item: { count: 1, id: "omnia:rainbow_essence" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6BC663E469A57C58"]
+			id: "3BD15AB6B2A1EC18"
+			rewards: [{
+				id: "694F6C96C6F638B5"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "679CCF9A6EF94594"
+				item: { count: 1, id: "omnia:universal_seed" }
+				type: "item"
+			}]
+			x: 1.8d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3BD15AB6B2A1EC18"]
+			id: "7BE3DDFED9A8DACA"
+			rewards: [{
+				id: "74257D75B2297BC5"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "111549CD6B3F0D49"
+				item: { count: 1, id: "omnia:universal_crop_seed" }
+				type: "item"
+			}]
+			x: 3.65d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7BE3DDFED9A8DACA"]
+			id: "249929A9C61582AF"
+			rewards: [{
+				id: "312994ABB776B703"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "73AD1300E489163C"
+				item: { count: 1, id: "omnia:universal_essence" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["249929A9C61582AF"]
+			icon: {
+				id: "omnia:rainbow_essence"
+			}
+			id: "566A86FEC752A88D"
+			rewards: [{
+				id: "367141B45A79BAEF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "72FE7603CD75FD00"
+				type: "checkmark"
+			}]
+			x: 7.35d
+			y: 5.5d
+		}
+	]
+}

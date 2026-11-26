@@ -1,0 +1,27 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 22
+    },
+    {
+      "item": {
+        "tag": "c:leathers"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "ccrp:stock_scar_sc"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#9884d9",
+  "secondaryColor": "#f4eaff",
+  "flowerItem": "celestech:gravitones",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_gravitones",
+  "tertiaryColor": "#f4eaff",
+  "particleColor": "#9884d9",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_gravitones.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

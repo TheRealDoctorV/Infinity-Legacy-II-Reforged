@@ -1,0 +1,11 @@
+{
+  "name": "tacz.slot_adapter.riser_rail_mid.name",
+  "display": "tacz:riser_rail_mid_adapter_display",
+  "data": "tacz:riser_rail_mid_data",
+  "slot": "scope",
+  "allowed_attachments": [
+    "#tacz:scope_sight",
+    "#reforged:rail_riser_optics"
+  ],
+  "sort": 20
+}

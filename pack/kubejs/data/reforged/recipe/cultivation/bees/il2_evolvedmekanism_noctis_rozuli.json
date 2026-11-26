@@ -1,0 +1,45 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "reagent": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "productivebees:lapis"
+      }
+    },
+    "type": "productivebees:component",
+    "items": "productivebees:spawn_egg_configurable_bee"
+  },
+  "pedestalItems": [
+    {
+      "item": "evolvedmekanism:block_noctis_rozuli"
+    },
+    {
+      "item": "evolvedmekanism:block_noctis_rozuli"
+    },
+    {
+      "item": "evolvedmekanism:block_noctis_rozuli"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "keepNbtOfReagent": false,
+  "sourceCost": 5000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_evolvedmekanism_noctis_rozuli"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

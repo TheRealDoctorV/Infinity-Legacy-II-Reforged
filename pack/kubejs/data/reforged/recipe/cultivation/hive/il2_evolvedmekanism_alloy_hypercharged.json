@@ -1,0 +1,15 @@
+{
+  "type": "productivebees:advanced_beehive",
+  "ingredient": "reforged:il2_evolvedmekanism_alloy_hypercharged",
+  "results": [
+    {
+      "item": {
+        "type": "productivebees:component",
+        "components": {
+          "productivebees:bee_type": "reforged:il2_evolvedmekanism_alloy_hypercharged"
+        },
+        "items": "productivebees:configurable_honeycomb"
+      }
+    }
+  ]
+}

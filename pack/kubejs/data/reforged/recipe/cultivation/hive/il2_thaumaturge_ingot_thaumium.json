@@ -1,0 +1,15 @@
+{
+  "type": "productivebees:advanced_beehive",
+  "ingredient": "reforged:il2_thaumaturge_ingot_thaumium",
+  "results": [
+    {
+      "item": {
+        "type": "productivebees:component",
+        "components": {
+          "productivebees:bee_type": "reforged:il2_thaumaturge_ingot_thaumium"
+        },
+        "items": "productivebees:configurable_honeycomb"
+      }
+    }
+  ]
+}

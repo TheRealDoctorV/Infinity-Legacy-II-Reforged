@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_celestech_cristal_pulsante_essence"
+    }
+  },
+  "result": {
+    "id": "celestech:cristal_pulsante",
+    "count": 1
+  }
+}

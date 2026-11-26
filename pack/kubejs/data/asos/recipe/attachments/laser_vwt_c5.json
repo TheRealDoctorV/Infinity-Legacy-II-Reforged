@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_infused"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "asos:laser_vwt_c5"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,56 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "tag": "c:gems/amethyst"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "tag": "c:dusts/glowstone"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "type": "tacz:nbt",
+        "items": "tacz:attachment",
+        "nbt": {
+          "AttachmentId": "ccrp:laser_eotech_ogl"
+        },
+        "partial": true
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_infused"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "ccrp:sight_gbrs_ogl_viper"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

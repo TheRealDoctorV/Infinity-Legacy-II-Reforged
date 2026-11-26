@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_neoecoae_aluminum_alloy_ingot_essence"
+    }
+  },
+  "result": {
+    "id": "neoecoae:aluminum_alloy_ingot",
+    "count": 1
+  }
+}

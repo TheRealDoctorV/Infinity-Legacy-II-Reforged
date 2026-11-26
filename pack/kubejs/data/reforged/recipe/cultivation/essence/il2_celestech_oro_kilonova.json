@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_celestech_oro_kilonova_essence"
+    }
+  },
+  "result": {
+    "id": "celestech:oro_kilonova",
+    "count": 1
+  }
+}

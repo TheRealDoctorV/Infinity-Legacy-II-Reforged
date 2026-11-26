@@ -1,0 +1,33 @@
+{
+  "type": "tacz:gun_smith_table_crafting",
+  "materials": [
+    {
+      "item": {
+        "type": "tacz:nbt",
+        "items": [
+          "tacz:attachment"
+        ],
+        "nbt": "{AttachmentId:\"atea:buttstock_416c_expand\"}",
+        "partial": true
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "atea:buttstock_416c_contract",
+    "count": 1
+  }
+}

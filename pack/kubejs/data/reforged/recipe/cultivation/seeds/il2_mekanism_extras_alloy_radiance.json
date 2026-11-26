@@ -1,0 +1,24 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "basePredicate": {
+      "item": "mekanism_extras:alloy_radiance"
+    },
+    "count": 20
+  },
+  "additives": [
+    {
+      "item": "reforged:luminescent_seed_core"
+    }
+  ],
+  "results": [
+    {
+      "basePredicate": {
+        "item": "mysticalagriculture:il2_mekanism_extras_alloy_radiance_seeds"
+      },
+      "count": 1
+    }
+  ],
+  "energy": 256000,
+  "time": 400
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#38204f",
+  "secondaryColor": "#b87beb",
+  "flowerBlock": "thaumaturge:metal_void",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_thaumaturge_ingot_void",
+  "tertiaryColor": "#b87beb",
+  "particleColor": "#38204f",
+  "renderer": "thicc",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_thaumaturge_ingot_void.geo.json"
+}

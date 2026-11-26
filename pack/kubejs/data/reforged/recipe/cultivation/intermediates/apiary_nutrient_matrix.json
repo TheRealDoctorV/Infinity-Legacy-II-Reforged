@@ -1,0 +1,31 @@
+{
+  "type": "create:mixing",
+  "processing_time": 200,
+  "ingredients": [
+    {
+      "item": "reforged:waxed_brood_frame"
+    },
+    {
+      "item": "minecraft:honey_block"
+    },
+    {
+      "item": "minecraft:honey_block"
+    },
+    {
+      "item": "minecraft:honey_block"
+    },
+    {
+      "item": "minecraft:honey_block"
+    },
+    {
+      "item": "productivebees:honey_treat"
+    }
+  ],
+  "results": [
+    {
+      "id": "reforged:apiary_nutrient_matrix",
+      "count": 1
+    }
+  ],
+  "heat_requirement": "superheated"
+}

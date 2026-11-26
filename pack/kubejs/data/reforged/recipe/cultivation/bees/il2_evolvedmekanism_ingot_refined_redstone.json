@@ -1,0 +1,47 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "evolvedmekanism:block_refined_redstone"
+    },
+    {
+      "item": "evolvedmekanism:block_refined_redstone"
+    },
+    {
+      "item": "evolvedmekanism:block_refined_redstone"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "productivebees:redstone"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "mekanism:alloy_infused"
+    },
+    {
+      "item": "mekanism:alloy_infused"
+    }
+  ],
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_evolvedmekanism_ingot_refined_redstone"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ],
+  "processing_time": 400,
+  "heat_requirement": "heated"
+}

@@ -1,0 +1,33 @@
+{
+  "entity": "minecraft:hoglin",
+  "variants": [
+    "minecraft:zoglin",
+    "occultism:possessed_hogiln"
+  ],
+  "name": {
+    "translate": "entity.minecraft.hoglin"
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.hoglin",
+  "fabricator_drops": [
+    {
+      "id": "irons_spellbooks:hogskin",
+      "count": 8
+    },
+    {
+      "id": "minecraft:porkchop",
+      "count": 32
+    },
+    {
+      "id": "minecraft:leather",
+      "count": 16
+    }
+  ],
+  "name_color": "#E8A074"
+}

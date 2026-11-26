@@ -1,0 +1,978 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "jdt_automation"
+	group: "177A10C99EDDA376"
+	icon: {
+		id: "jdte:greenhouse"
+	}
+	id: "6152F1AA0C1CB8B2"
+	images: [
+		{
+			height: 17.616667d
+			id: "0C1D6EAE30BF90B5"
+			image: "kubejs:textures/gui/reforged_journal/jdt_automation.png"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 23.391667d
+			x: 8.775d
+			y: 5.25d
+		}
+		{
+			height: 0.79d
+			id: "0F65C2EE091C096B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 18.65d
+			x: 8.775d
+			y: -1.52d
+		}
+		{
+			height: 0.46d
+			id: "046E8DAEEDC27CFA"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.77d
+			x: 3.8d
+			y: 0.35d
+		}
+		{
+			height: 0.46d
+			id: "00EB1000E09E6910"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.35d
+			x: 2.52d
+			y: 4.0d
+		}
+		{
+			height: 0.46d
+			id: "02719FB4D06AECA0"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.19d
+			x: 12.8d
+			y: 5.46d
+		}
+		{
+			height: 0.46d
+			id: "0CF4990179FE96A5"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.93d
+			x: 2.8d
+			y: 8.6d
+		}
+		{
+			height: 0.46d
+			id: "0E889592702F01CB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.06d
+			x: 11.25d
+			y: 9.55d
+		}
+		{
+			height: 0.305d
+			id: "0F1DA8C2D61201E7"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 0.0d
+			y: 2.34d
+		}
+		{
+			height: 0.305d
+			id: "003749E3E1075633"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.9d
+			y: 2.34d
+		}
+		{
+			height: 0.305d
+			id: "0C566ACBDC8B3EB0"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.8d
+			y: 2.34d
+		}
+		{
+			height: 0.305d
+			id: "0BE543E08DDC37F2"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.7d
+			y: 2.34d
+		}
+		{
+			height: 0.305d
+			id: "030B4D4821641D65"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.6d
+			y: 2.34d
+		}
+		{
+			height: 0.305d
+			id: "0DEC9323C0846788"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 4.0d
+			y: 6.34d
+		}
+		{
+			height: 0.305d
+			id: "054AAA1FDD616331"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.8d
+			y: 6.34d
+		}
+		{
+			height: 0.305d
+			id: "0D6CEB637D162B7A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.6d
+			y: 6.34d
+		}
+		{
+			height: 0.305d
+			id: "0935FBBE0D88BF22"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 6.5d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "02B8DBBCCD6E3F94"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.25d
+			y: 10.44d
+		}
+		{
+			height: 0.305d
+			id: "0E5675A014444A0D"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.11d
+			y: 10.44d
+		}
+		{
+			height: 0.305d
+			id: "0B5A2020EED15677"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 4.97d
+			y: 10.44d
+		}
+		{
+			height: 0.305d
+			id: "0BB22EC203921769"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.25d
+			y: 12.34d
+		}
+		{
+			height: 0.305d
+			id: "0850E696FAC6B1A7"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.11d
+			y: 12.34d
+		}
+		{
+			height: 0.305d
+			id: "0C1E3C896B8ED28A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 4.97d
+			y: 12.34d
+		}
+		{
+			height: 0.305d
+			id: "05879FA6AE73C017"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.2d
+			y: 7.26d
+		}
+		{
+			height: 0.305d
+			id: "0EAF08358A4370D9"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.0d
+			y: 7.26d
+		}
+		{
+			height: 0.305d
+			id: "09A5647CB04D7264"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 12.8d
+			y: 7.26d
+		}
+		{
+			height: 0.305d
+			id: "035A241093AF9DD6"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.0d
+			y: 9.35d
+		}
+		{
+			height: 0.305d
+			id: "0E2083C361FCE7A2"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 16.0d
+			y: 9.35d
+		}
+		{
+			height: 0.305d
+			id: "00570CD376632BE1"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.6d
+			y: 7.26d
+		}
+		{
+			height: 0.305d
+			id: "0B4A560D97F39EEE"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 16.4d
+			y: 7.26d
+		}
+		{
+			height: 0.305d
+			id: "09DB5CC693C949A7"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.2d
+			y: 11.29d
+		}
+		{
+			height: 0.305d
+			id: "0B1F9019FBE359F6"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.25d
+			y: 11.29d
+		}
+		{
+			height: 0.305d
+			id: "0DAA1B6BC0781D8E"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 13.3d
+			y: 11.29d
+		}
+		{
+			height: 0.305d
+			id: "0C76FEFC32F948AB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 8.35d
+			y: 4.24d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "jdte:greenhouse"
+			}
+			id: "6A896E81ABEA7AE1"
+			shape: "gear"
+			tasks: [{
+				id: "2A35BD4D7D89B854"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.65d
+		}
+		{
+			dependencies: ["6A896E81ABEA7AE1"]
+			id: "1F2C60DA6CF5B1B2"
+			rewards: [{
+				id: "0AE9AAF60E62052F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7F8B1B5256CF294B"
+				item: { count: 1, id: "justdirethings:ferricore_ingot" }
+				type: "item"
+			}]
+			x: 1.9d
+			y: 1.65d
+		}
+		{
+			dependencies: ["1F2C60DA6CF5B1B2"]
+			id: "00F8FB92B8963167"
+			rewards: [{
+				id: "6F0414D9910CA7BA"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7C7EBB06AC87BF22"
+				item: { count: 1, id: "justdirethings:celestigem" }
+				type: "item"
+			}]
+			x: 3.8d
+			y: 1.65d
+		}
+		{
+			dependencies: ["00F8FB92B8963167"]
+			id: "2452576A3088E32D"
+			rewards: [{
+				id: "6B0DC6CC5E4A830C"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1E580578745CC506"
+				item: { count: 1, id: "justdirethings:time_crystal" }
+				type: "item"
+			}]
+			x: 5.7d
+			y: 1.65d
+		}
+		{
+			dependencies: ["2452576A3088E32D"]
+			id: "216531FBE654D7DC"
+			rewards: [{
+				id: "79F62F6ABE77707A"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "745946A1BD53EC8F"
+				item: { count: 1, id: "justdirethings:eclipsealloy_ingot" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 1.65d
+		}
+		{
+			dependencies: ["2452576A3088E32D"]
+			id: "68C7424195A54C81"
+			rewards: [{
+				id: "168FEEB83964D744"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "1C2D053211061C23"
+					item: { count: 1, id: "jdte:capacity_upgrade" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "05CA0653D338FB29"
+					item: { count: 1, id: "jdte:overclock_upgrade" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.65d
+		}
+		{
+			dependencies: ["68C7424195A54C81"]
+			id: "44EBE06CBBD7F751"
+			rewards: [{
+				id: "00EA586E8A614DB7"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "6B4B8602E9C229D1"
+				item: { count: 1, id: "jdte:extended_upgrade" }
+				type: "item"
+			}]
+			x: 5.8d
+			y: 5.65d
+		}
+		{
+			dependencies: ["44EBE06CBBD7F751"]
+			id: "01F45F0D9F443554"
+			optional: true
+			rewards: [{
+				id: "51586EB3BF4BB47B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "15F9BC1D9EA8A2AF"
+					item: { count: 1, id: "jdte:extended_block_breaker" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "27435D7F6555E139"
+					item: { count: 1, id: "jdte:extended_block_placer" }
+					type: "item"
+				}
+			]
+			x: 7.6d
+			y: 5.65d
+		}
+		{
+			dependencies: [
+				"44EBE06CBBD7F751"
+				"216531FBE654D7DC"
+			]
+			id: "51C2DC56E5B4C2D9"
+			optional: true
+			rewards: [{
+				id: "32CF992E6E0F9BE5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "5B20EB63E8F11EEA"
+					item: { count: 1, id: "jdte:ultimate_capacity_upgrade" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0B919E0886A3E9A1"
+					item: { count: 1, id: "jdte:ultimate_overclock_upgrade" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 3.55d
+		}
+		{
+			dependencies: ["2452576A3088E32D"]
+			id: "733555393DA779A2"
+			rewards: [{
+				id: "24C41F2469514D2B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "3D6C59F84972F679"
+				item: { count: 1, id: "jdte:basic_time_accelerator" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"733555393DA779A2"
+				"68C7424195A54C81"
+			]
+			id: "65AFEA0C10A86FF9"
+			rewards: [{
+				id: "7490833E8FF9B704"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "5CD33DD73B200A4E"
+				item: { count: 1, id: "jdte:advanced_time_accelerator" }
+				type: "item"
+			}]
+			x: 3.11d
+			y: 9.75d
+		}
+		{
+			dependencies: ["65AFEA0C10A86FF9"]
+			id: "54BD01FAACC6EADC"
+			optional: true
+			rewards: [{
+				id: "0DE93C8F7F839888"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "2221744BD0F7073F"
+				item: { count: 1, id: "jdte:extended_time_accelerator" }
+				type: "item"
+			}]
+			x: 4.97d
+			y: 9.75d
+		}
+		{
+			dependencies: ["2452576A3088E32D"]
+			id: "6669F4A2D5EEC730"
+			rewards: [{
+				id: "6EEC3E8F2975D1C3"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "0657B827CB6CA8D1"
+				item: { count: 1, id: "jdttimeaccelerators:timeacceleratort1" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 11.65d
+		}
+		{
+			dependencies: ["6669F4A2D5EEC730"]
+			id: "35ED747EB3CA1C94"
+			rewards: [{
+				id: "6180AF87B9DE576B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "26054D2DFEC0FF30"
+				item: { count: 1, id: "jdttimeaccelerators:timeacceleratort2" }
+				type: "item"
+			}]
+			x: 3.11d
+			y: 11.65d
+		}
+		{
+			dependencies: [
+				"35ED747EB3CA1C94"
+				"5D343A8BA24FA327"
+			]
+			id: "440265C50E032D4A"
+			rewards: [{
+				id: "6EA12807DE24A912"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "6450E929F45C7942"
+				item: { count: 1, id: "jdttimeaccelerators:ae2_time_acceleration_card" }
+				type: "item"
+			}]
+			x: 4.97d
+			y: 11.65d
+		}
+		{
+			dependencies: ["216531FBE654D7DC"]
+			id: "0849584A3DD3240F"
+			rewards: [{
+				id: "32B6728626C02D6C"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "0FBB92FF15920B1D"
+				item: { count: 1, id: "jdte:time_fluid_catalyst" }
+				type: "item"
+			}]
+			x: 9.2d
+			y: 6.57d
+		}
+		{
+			dependencies: ["0849584A3DD3240F"]
+			id: "1EFDD047CF07EA7A"
+			rewards: [{
+				id: "604CA4EFFA9F2449"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1C7305BC789FFF30"
+				item: { count: 1, id: "jdte:crystal_incubator" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.57d
+		}
+		{
+			dependencies: ["1EFDD047CF07EA7A"]
+			id: "18AAA5FE0888F80E"
+			rewards: [{
+				id: "4127760402B22AE1"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "59008FE248CBFE9C"
+				item: { count: 1, id: "jdte:greenhouse" }
+				type: "item"
+			}]
+			x: 12.8d
+			y: 6.57d
+		}
+		{
+			dependencies: ["18AAA5FE0888F80E"]
+			id: "5CF79D7FF4F44032"
+			rewards: [{
+				id: "603D5141A95B8931"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "21DAEC5DA29F5F41"
+					item: { count: 1, id: "jdte:essence_conversion_upgrade" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1D7E6FBF4840D1EC"
+					item: { count: 1, id: "jdte:crafting_pattern" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 8.66d
+		}
+		{
+			dependencies: ["5CF79D7FF4F44032"]
+			id: "06F7F253E9D60A3B"
+			optional: true
+			rewards: [{
+				id: "6EF08E8B5A320183"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "42CE277AFD674FA9"
+				item: { count: 1, id: "jdte:advanced_essence_conversion_upgrade" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 8.66d
+		}
+		{
+			dependencies: [
+				"18AAA5FE0888F80E"
+				"5D343A8BA24FA327"
+			]
+			id: "7AF48DF2BA810773"
+			rewards: [{
+				id: "3079025E591AA0AE"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "3E9D6118A859DF17"
+				item: { count: 1, id: "jdte:ae_output_upgrade" }
+				type: "item"
+			}]
+			x: 14.6d
+			y: 6.57d
+		}
+		{
+			dependencies: ["7AF48DF2BA810773"]
+			id: "192B27DBCFE346CB"
+			optional: true
+			rewards: [{
+				id: "78F00F20F3ED033F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "5233831DF1EDFDDB"
+				item: { count: 1, id: "jdte:large_greenhouse" }
+				type: "item"
+			}]
+			x: 16.4d
+			y: 6.57d
+		}
+		{
+			dependencies: ["68C7424195A54C81"]
+			id: "74AD173350B7F418"
+			optional: true
+			rewards: [{
+				id: "4A02C052A5F9D45A"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "5A176C95D2411783"
+					item: { count: 1, id: "jdte:basic_item_sender" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "011CF61CD4E16940"
+					item: { count: 1, id: "jdte:basic_item_receiver" }
+					type: "item"
+				}
+			]
+			x: 9.2d
+			y: 10.6d
+		}
+		{
+			dependencies: ["44EBE06CBBD7F751"]
+			id: "5C4D0B8ECEFEB5C2"
+			optional: true
+			rewards: [{
+				id: "4E809EC6B9F56E2F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7CE8A6B871A16BA0"
+				item: { count: 1, id: "jdte:advanced_life_extractor" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: 10.6d
+		}
+		{
+			dependencies: ["5C4D0B8ECEFEB5C2"]
+			id: "6E42F7BA78FEBC6F"
+			optional: true
+			rewards: [{
+				id: "55003BA1F44AF9E2"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "79E054B54B330285"
+					item: { count: 1, id: "jdte:advanced_bio_crusher" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "673F2E8CFACE1311"
+					item: { count: 1, id: "jdte:advanced_bio_extractor" }
+					type: "item"
+				}
+			]
+			x: 13.3d
+			y: 10.6d
+		}
+		{
+			dependencies: [
+				"0849584A3DD3240F"
+				"51C2DC56E5B4C2D9"
+			]
+			id: "0C49D716FFB5CBEE"
+			optional: true
+			rewards: [{
+				id: "3730AF4F8BC9FF33"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "34C408FAADD8AC67"
+				item: { count: 1, id: "jdte:ultimate_time_wand" }
+				type: "item"
+			}]
+			x: 8.35d
+			y: 3.55d
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "aquaculture:neptunium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "aquaculture:neptunium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "aquaculture:neptunium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "aquaculture:neptunium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:neptunium_seeds",
+    "count": 1
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "type": "pneumaticcraft:pressure_chamber",
+  "inputs": [
+    {
+      "item": "mekanism_extras:alloy_spectrum",
+      "count": 20
+    },
+    {
+      "item": "reforged:stabilized_apiary_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_mekanism_extras_alloy_shining"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:nether_star",
+      "count": 2
+    }
+  ],
+  "pressure": 4.5,
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_mekanism_extras_alloy_spectrum"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ]
+}

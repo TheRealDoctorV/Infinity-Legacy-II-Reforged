@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:skeleton_horse",
+  "variants": [
+    "iceandfire:dread_horse"
+  ],
+  "name": {
+    "translate": "entity.minecraft.zombie_horse"
+  },
+  "sim_cost": 160,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.skeleton_horse",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:bone",
+      "count": 64
+    },
+    {
+      "id": "reliquary:rib_bone",
+      "count": 4
+    }
+  ],
+  "name_color": "#BABABA"
+}

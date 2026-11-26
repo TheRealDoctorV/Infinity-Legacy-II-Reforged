@@ -1,0 +1,2059 @@
+{
+	autofocus_id: "25629CC0396F70FF"
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "ilii_thaum_ae"
+	group: "7EA24868CD02B3A3"
+	icon: {
+		id: "thaumicenergistics_ce:essentia_terminal"
+	}
+	id: "31BAC30D88317516"
+	images: [
+		{
+			height: 33.833333333333336d
+			id: "640C750CAFFA662D"
+			image: "#0D0D18"
+			order: -100
+			position_locked: 1b
+			rotation: 0.0d
+			width: 42.0d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			alpha: 38
+			height: 32.666666666666664d
+			id: "24AF662253CCCC6C"
+			image: "thaumicenergistics_ce:textures/research/research_background.png"
+			order: -95
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.833333333333336d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			height: 0.09d
+			id: "2F2CBEA95520BAA8"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 41.08416666666667d
+			x: 0.0d
+			y: -9.6d
+		}
+		{
+			height: 0.09d
+			id: "75F9625231C987A1"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 41.08416666666667d
+			x: 0.0d
+			y: 18.6d
+		}
+		{
+			height: 0.09d
+			id: "09B9A57A2DFC0362"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.917500000000004d
+			x: -17.6d
+			y: 4.500000000000001d
+		}
+		{
+			height: 0.09d
+			id: "02E95EC27F9B7D24"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.917500000000004d
+			x: 17.6d
+			y: 4.500000000000001d
+		}
+		{
+			height: 0.09d
+			id: "1AE5B65778B9F2E3"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.384166666666665d
+			x: 0.0d
+			y: -9.3d
+		}
+		{
+			height: 0.09d
+			id: "39EAF4E6E5858433"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.384166666666665d
+			x: 0.0d
+			y: 18.3d
+		}
+		{
+			height: 0.09d
+			id: "236F50E532822EAB"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.2175d
+			x: -17.3d
+			y: 4.5d
+		}
+		{
+			height: 0.09d
+			id: "56D482FA5B0E0C16"
+			image: "#3D647E"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.2175d
+			x: 17.3d
+			y: 4.5d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "459E58F43358065A"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.234166666666669d
+			x: -16.65d
+			y: -9.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "0CC9F1EB40D6052F"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.4174999999999989d
+			x: -17.6d
+			y: -9.0d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "0D550F4F23E4FDC1"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.234166666666669d
+			x: -16.65d
+			y: 18.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "2EE9A12BF182E1A3"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: -90.0d
+			width: 1.4174999999999989d
+			x: -17.6d
+			y: 18.0d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "0692164CDAE27674"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: 180.0d
+			width: 2.234166666666669d
+			x: 16.65d
+			y: -9.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "58B96E4AA63CDC3D"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.4174999999999989d
+			x: 17.6d
+			y: -9.0d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "7169A77A3E993FEA"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: 180.0d
+			width: 2.234166666666669d
+			x: 16.65d
+			y: 18.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "188094968A9A4FBF"
+			image: "#79CCEB"
+			order: -25
+			position_locked: 1b
+			rotation: -90.0d
+			width: 1.4174999999999989d
+			x: 17.6d
+			y: 18.0d
+		}
+		{
+			height: 0.315d
+			id: "3C3FED0E5710C936"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 35.0d
+			x: 0.0d
+			y: -9.05d
+		}
+		{
+			height: 0.9916666666666667d
+			id: "7C567726BC31A7BE"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 36.166666666666664d
+			x: 0.0d
+			y: -7.95d
+		}
+		{
+			height: 0.43166666666666664d
+			id: "4A1D563F8549B1DF"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 35.0d
+			x: 0.0d
+			y: -6.8d
+		}
+		{
+			height: 0.43166666666666664d
+			id: "5846FB6E1CC9591D"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 36.166666666666664d
+			x: 0.0d
+			y: -5.95d
+		}
+		{
+			height: 0.09d
+			id: "24C2B537CBAA8F87"
+			image: "#3D647E"
+			order: -30
+			position_locked: 1b
+			rotation: 0.0d
+			width: 36.884166666666665d
+			x: 0.0d
+			y: -5.2d
+		}
+		{
+			alpha: 170
+			height: 0.7583333333333333d
+			id: "75155817C4A674FB"
+			image: "thaumaturge:textures/aspects/cognitio.png"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.7583333333333333d
+			x: -2.0d
+			y: -4.25d
+		}
+		{
+			alpha: 170
+			height: 0.7583333333333333d
+			id: "2F020EC58D4BD14F"
+			image: "thaumaturge:textures/aspects/ordo.png"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.7583333333333333d
+			x: 0.0d
+			y: -4.25d
+		}
+		{
+			alpha: 170
+			height: 0.7583333333333333d
+			id: "082C52A5DF050518"
+			image: "thaumaturge:textures/aspects/potentia.png"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.7583333333333333d
+			x: 2.0d
+			y: -4.25d
+		}
+		{
+			height: 0.09d
+			id: "08463BCA487101A4"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 93.7500000000001d
+			width: 0.34224833767073704d
+			x: 4.118897332501734d
+			y: 5.138879868522135d
+		}
+		{
+			height: 0.09d
+			id: "3AA1E4A391BD308F"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 101.25000000000007d
+			width: 0.342248337670737d
+			x: 4.082642411673302d
+			y: 5.414263332511217d
+		}
+		{
+			height: 0.09d
+			id: "2484BCD0B0EB63ED"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 108.74999999999996d
+			width: 0.34224833767073687d
+			x: 4.010752901763578d
+			y: 5.682558636025537d
+		}
+		{
+			height: 0.09d
+			id: "5A98D700B57FF972"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 116.2499999999999d
+			width: 0.34224833767073726d
+			x: 3.9044588522186516d
+			y: 5.939175172036455d
+		}
+		{
+			height: 0.09d
+			id: "5C18FDC5E2F9674C"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 123.75000000000006d
+			width: 0.3422483376707372d
+			x: 3.765578983696517d
+			y: 6.179722160465278d
+		}
+		{
+			height: 0.09d
+			id: "7EC7A1E14FA74B4C"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 131.25000000000009d
+			width: 0.3422483376707368d
+			x: 3.5964895692523604d
+			y: 6.400083775647765d
+		}
+		{
+			height: 0.09d
+			id: "38C83D6B82150AA2"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 138.74999999999991d
+			width: 0.3422483376707368d
+			x: 3.400083775647765d
+			y: 6.596489569252361d
+		}
+		{
+			height: 0.09d
+			id: "6F18702EE05945A0"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 146.24999999999994d
+			width: 0.3422483376707372d
+			x: 3.179722160465279d
+			y: 6.765578983696517d
+		}
+		{
+			height: 0.09d
+			id: "126499D8121E04E6"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 153.75000000000006d
+			width: 0.34224833767073676d
+			x: 2.939175172036456d
+			y: 6.904458852218651d
+		}
+		{
+			height: 0.09d
+			id: "242ABE2B9AA520FB"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 161.25000000000009d
+			width: 0.3422483376707373d
+			x: 2.6825586360255373d
+			y: 7.010752901763578d
+		}
+		{
+			height: 0.09d
+			id: "2C136C834C2098F2"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 168.74999999999991d
+			width: 0.34224833767073654d
+			x: 2.414263332511217d
+			y: 7.082642411673302d
+		}
+		{
+			height: 0.09d
+			id: "6885C4339D8FEDB9"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 176.24999999999991d
+			width: 0.34224833767073753d
+			x: 2.1388798685221353d
+			y: 7.118897332501734d
+		}
+		{
+			height: 0.09d
+			id: "74DDE6BC4BD48A5C"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -176.24999999999991d
+			width: 0.34224833767073704d
+			x: 1.8611201314778651d
+			y: 7.118897332501734d
+		}
+		{
+			height: 0.09d
+			id: "0CB6E40039E2C6C5"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -168.74999999999994d
+			width: 0.342248337670737d
+			x: 1.5857366674887832d
+			y: 7.082642411673302d
+		}
+		{
+			height: 0.09d
+			id: "4B82DE926F7EC334"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -161.25000000000003d
+			width: 0.34224833767073637d
+			x: 1.3174413639744629d
+			y: 7.010752901763578d
+		}
+		{
+			height: 0.09d
+			id: "43A363D227523DCC"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -153.75000000000009d
+			width: 0.34224833767073704d
+			x: 1.060824827963545d
+			y: 6.904458852218651d
+		}
+		{
+			height: 0.09d
+			id: "380F6CA3AA341871"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -146.25d
+			width: 0.34224833767073753d
+			x: 0.8202778395347217d
+			y: 6.765578983696517d
+		}
+		{
+			height: 0.09d
+			id: "26C8C15B15C6BA04"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -138.74999999999994d
+			width: 0.34224833767073704d
+			x: 0.599916224352235d
+			y: 6.596489569252361d
+		}
+		{
+			height: 0.09d
+			id: "7E558E6AA63E9BA8"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -131.25000000000006d
+			width: 0.3422483376707366d
+			x: 0.4035104307476397d
+			y: 6.400083775647765d
+		}
+		{
+			height: 0.09d
+			id: "07D9DDB82D68BA3D"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -123.75000000000006d
+			width: 0.3422483376707372d
+			x: 0.23442101630348344d
+			y: 6.179722160465278d
+		}
+		{
+			height: 0.09d
+			id: "4BB8BA246DD691F7"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -116.25000000000001d
+			width: 0.3422483376707364d
+			x: 0.09554114778134848d
+			y: 5.939175172036456d
+		}
+		{
+			height: 0.09d
+			id: "364D9CB40A4EB54B"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -108.74999999999996d
+			width: 0.34224833767073687d
+			x: -0.010752901763577238d
+			y: 5.682558636025538d
+		}
+		{
+			height: 0.09d
+			id: "73D1633AD24750F8"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -101.25000000000007d
+			width: 0.342248337670737d
+			x: -0.08264241167330244d
+			y: 5.414263332511218d
+		}
+		{
+			height: 0.09d
+			id: "49ADFD38ABA40F9C"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -93.75d
+			width: 0.342248337670738d
+			x: -0.11889733250173395d
+			y: 5.138879868522135d
+		}
+		{
+			height: 0.09d
+			id: "5885997C7736F6A3"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -86.25d
+			width: 0.342248337670737d
+			x: -0.11889733250173395d
+			y: 4.861120131477865d
+		}
+		{
+			height: 0.09d
+			id: "3A1210FCE6E9419C"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -78.75000000000001d
+			width: 0.34224833767073687d
+			x: -0.08264241167330266d
+			y: 4.585736667488783d
+		}
+		{
+			height: 0.09d
+			id: "52B2A1CD15EC1371"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -71.25000000000001d
+			width: 0.342248337670737d
+			x: -0.010752901763577571d
+			y: 4.317441363974463d
+		}
+		{
+			height: 0.09d
+			id: "5BFFC2E6D2533084"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -63.74999999999998d
+			width: 0.3422483376707364d
+			x: 0.09554114778134826d
+			y: 4.060824827963545d
+		}
+		{
+			height: 0.09d
+			id: "573C904D005AAB8E"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -56.25000000000004d
+			width: 0.3422483376707381d
+			x: 0.23442101630348322d
+			y: 3.8202778395347217d
+		}
+		{
+			height: 0.09d
+			id: "275C7DAA373930E1"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -48.74999999999997d
+			width: 0.3422483376707351d
+			x: 0.40351043074763904d
+			y: 3.5999162243522353d
+		}
+		{
+			height: 0.09d
+			id: "0920575B1BEEFDCB"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -41.25000000000003d
+			width: 0.3422483376707379d
+			x: 0.5999162243522342d
+			y: 3.40351043074764d
+		}
+		{
+			height: 0.09d
+			id: "4835A4317F5217F0"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -33.75000000000003d
+			width: 0.3422483376707364d
+			x: 0.8202778395347208d
+			y: 3.234421016303484d
+		}
+		{
+			height: 0.09d
+			id: "255DA6807DF91C96"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -26.249999999999964d
+			width: 0.34224833767073887d
+			x: 1.0608248279635446d
+			y: 3.095541147781349d
+		}
+		{
+			height: 0.09d
+			id: "5F2DFFEA12F092F1"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -18.750000000000064d
+			width: 0.34224833767073654d
+			x: 1.3174413639744629d
+			y: 2.9892470982364223d
+		}
+		{
+			height: 0.09d
+			id: "20DD1CC463D9DEC5"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -11.24999999999999d
+			width: 0.34224833767073687d
+			x: 1.5857366674887832d
+			y: 2.9173575883266976d
+		}
+		{
+			height: 0.09d
+			id: "6B9952BBAEA3DDC8"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: -3.7500000000000044d
+			width: 0.3422483376707364d
+			x: 1.861120131477865d
+			y: 2.881102667498266d
+		}
+		{
+			height: 0.09d
+			id: "09484ABA52B9B3FD"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 3.7500000000000044d
+			width: 0.3422483376707364d
+			x: 2.1388798685221344d
+			y: 2.881102667498266d
+		}
+		{
+			height: 0.09d
+			id: "2D4B2A58F2CA33FC"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 11.24999999999999d
+			width: 0.34224833767073687d
+			x: 2.414263332511216d
+			y: 2.9173575883266976d
+		}
+		{
+			height: 0.09d
+			id: "0F17D37A27E1AB6D"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 18.74999999999995d
+			width: 0.34224833767073687d
+			x: 2.6825586360255365d
+			y: 2.9892470982364223d
+		}
+		{
+			height: 0.09d
+			id: "2E8913769CE59CDF"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 26.249999999999982d
+			width: 0.3422483376707386d
+			x: 2.939175172036455d
+			y: 3.0955411477813484d
+		}
+		{
+			height: 0.09d
+			id: "2F393B54E49E20EB"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 33.75000000000003d
+			width: 0.3422483376707346d
+			x: 3.179722160465278d
+			y: 3.234421016303483d
+		}
+		{
+			height: 0.09d
+			id: "5A28A8DFCAB17D18"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 41.24999999999991d
+			width: 0.34224833767073864d
+			x: 3.400083775647764d
+			y: 3.403510430747639d
+		}
+		{
+			height: 0.09d
+			id: "7AF3404815978FD2"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 48.74999999999993d
+			width: 0.3422483376707361d
+			x: 3.59648956925236d
+			y: 3.599916224352234d
+		}
+		{
+			height: 0.09d
+			id: "25951633CD9249D2"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 56.25000000000002d
+			width: 0.34224833767073687d
+			x: 3.765578983696516d
+			y: 3.8202778395347203d
+		}
+		{
+			height: 0.09d
+			id: "512BE2CA8246A3EC"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 63.750000000000014d
+			width: 0.3422483376707386d
+			x: 3.904458852218651d
+			y: 4.060824827963544d
+		}
+		{
+			height: 0.09d
+			id: "24642B24CF776A46"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 71.24999999999993d
+			width: 0.342248337670735d
+			x: 4.010752901763578d
+			y: 4.317441363974462d
+		}
+		{
+			height: 0.09d
+			id: "3C90074DB00C756F"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 78.75d
+			width: 0.34224833767073903d
+			x: 4.082642411673302d
+			y: 4.585736667488782d
+		}
+		{
+			height: 0.09d
+			id: "704F14EA69CAAB1B"
+			image: "#3D647E"
+			order: -28
+			position_locked: 1b
+			rotation: 86.2499999999999d
+			width: 0.342248337670736d
+			x: 4.118897332501734d
+			y: 4.861120131477865d
+		}
+		{
+			alpha: 80
+			height: 5.553333333333334d
+			id: "6763CA8725E7DCC2"
+			image: "lollipop:textures/misc/magic/rune_circle.png"
+			order: -26
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.553333333333334d
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			alpha: 230
+			height: 3.266666666666666d
+			id: "6B29A085682BE039"
+			image: "thaumicenergistics_ce:item/mystic_circuit_board"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.266666666666666d
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			height: 0.09d
+			id: "4596BBAEBD552A5B"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.6508333333333336d
+			x: -0.5000000000000001d
+			y: 4.0d
+		}
+		{
+			height: 0.17500000000000002d
+			id: "597B8F46CA13FBDA"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.17500000000000002d
+			x: -1.2000000000000002d
+			y: 4.0d
+		}
+		{
+			height: 0.09d
+			id: "29CBB9615B03F271"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.6508333333333336d
+			x: -0.5000000000000001d
+			y: 5.0d
+		}
+		{
+			height: 0.17500000000000002d
+			id: "357ED85A94F56BD4"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.17500000000000002d
+			x: -1.2000000000000002d
+			y: 5.0d
+		}
+		{
+			height: 0.09d
+			id: "657C4E9CC8B85701"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.6508333333333336d
+			x: -0.5000000000000001d
+			y: 6.0d
+		}
+		{
+			height: 0.17500000000000002d
+			id: "00E3DB99C462C582"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.17500000000000002d
+			x: -1.2000000000000002d
+			y: 6.0d
+		}
+		{
+			height: 0.09d
+			id: "1E900C3379C60050"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.6508333333333336d
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			height: 0.17500000000000002d
+			id: "36B5ECC3D09F5A3B"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.17500000000000002d
+			x: 5.2d
+			y: 4.0d
+		}
+		{
+			height: 0.09d
+			id: "058B4216E6E73431"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.6508333333333336d
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			height: 0.17500000000000002d
+			id: "1A53B676B402EEAB"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.17500000000000002d
+			x: 5.2d
+			y: 5.0d
+		}
+		{
+			height: 0.09d
+			id: "5B85A7A5D1B22A24"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.6508333333333336d
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			height: 0.17500000000000002d
+			id: "4318F6D7514DD91F"
+			image: "#79CCEB"
+			order: -24
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.17500000000000002d
+			x: 5.2d
+			y: 6.0d
+		}
+		{
+			height: 0.37333333333333335d
+			id: "54CC3E7070CC5705"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 16.333333333333332d
+			x: 2.0d
+			y: 8.15d
+		}
+		{
+			height: 0.40833333333333327d
+			id: "5426D5D072360813"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 12.833333333333334d
+			x: -10.0d
+			y: 3.0d
+		}
+		{
+			height: 0.40833333333333327d
+			id: "570844E2B96CC450"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 12.833333333333334d
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			alpha: 235
+			height: 2.683333333333333d
+			id: "3F1F0E788A1B326C"
+			image: "thaumicenergistics_ce:item/mystic_crystal"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.683333333333333d
+			x: 9.0d
+			y: 15.0d
+		}
+		{
+			alpha: 220
+			height: 1.1083333333333332d
+			id: "29304AF5AF2E1086"
+			image: "thaumicenergistics_ce:item/essentia_cell_1k"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.1083333333333332d
+			x: 12.0d
+			y: 16.0d
+		}
+		{
+			height: 0.8166666666666665d
+			id: "19726A4E355BFAE6"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 14.0d
+			x: 9.0d
+			y: 17.1d
+		}
+		{
+			height: 0.3966666666666667d
+			id: "08D69150739275E5"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 37.333333333333336d
+			x: 0.0d
+			y: 17.95d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "20E78524DF6E86B1"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -13.0d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "10B81EF4D89CE30A"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -6.5d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "1C995E8A9B8E7CFF"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 0.0d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "3AD44F7643991BD4"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -10.0d
+			y: 6.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "222E373EDAF4A4BF"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -10.0d
+			y: 11.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "4CDB8758C92233E4"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -13.0d
+			y: 16.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "674E4F1C83B4E8E2"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -6.0d
+			y: 16.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "43CAFBB483385FC0"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 7.0d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "47AF8E57D7E828F0"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 0.0d
+			y: 11.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "7EEAA0F59FAE644E"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 7.0d
+			y: 11.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "798B654A4431DC03"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 13.0d
+			y: 11.05d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "24740EB37D7E7698"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.5175d
+			x: -11.5d
+			y: 5.0d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "241647B093649B63"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.850833333333333d
+			x: -13.0d
+			y: 7.5d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "38415110D26954CF"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5175d
+			x: -11.5d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "541EFBE692D8A93A"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583607d
+			width: 0.2928432201614721d
+			x: -11.145d
+			y: 9.93d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "59FBB209FCEBD147"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583607d
+			width: 0.2928432201614721d
+			x: -11.145d
+			y: 10.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "375CE625B8FCAF4E"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.017499999999999d
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "725728F06475E2C5"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583607d
+			width: 0.2928432201614721d
+			x: 11.855d
+			y: 9.93d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "5CF5DCFEC7D60043"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583607d
+			width: 0.2928432201614721d
+			x: 11.855d
+			y: 10.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "73396250FE1C120F"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.600833333333333d
+			x: -9.75d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "272D4F7467158574"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815835835d
+			width: 0.2928432201614725d
+			x: -7.645d
+			y: -0.07d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "5C612E63AEBFA122"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815835835d
+			width: 0.2928432201614725d
+			x: -7.645d
+			y: 0.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "2AD88E0A646B98EB"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.600833333333333d
+			x: -3.25d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "0BDD13B36184FAC1"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.3843518158359d
+			width: 0.2928432201614721d
+			x: -1.145d
+			y: -0.07d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "2A9076E656227CFF"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.3843518158359d
+			width: 0.2928432201614721d
+			x: -1.145d
+			y: 0.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "560B1CA7E2344580"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.184166666666666d
+			x: -9.5d
+			y: 15.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "5538DCF29A0B8E0C"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583594d
+			width: 0.29284322016147285d
+			x: -7.145d
+			y: 14.93d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "7FB48BE8766D3296"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583594d
+			width: 0.29284322016147285d
+			x: -7.145d
+			y: 15.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "731D50068E4F6AA7"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.184166666666666d
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "4BA83A677D3423EF"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815835835d
+			width: 0.2928432201614725d
+			x: 5.855d
+			y: -0.07d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "0C53660B1B51BB0A"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815835835d
+			width: 0.2928432201614725d
+			x: 5.855d
+			y: 0.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "5AECB3EDEBEA7275"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.184166666666666d
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "66E2CDE0E90AB592"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583594d
+			width: 0.29284322016147285d
+			x: 5.855d
+			y: 9.93d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "28CECE6FE0AAF884"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583594d
+			width: 0.29284322016147285d
+			x: 5.855d
+			y: 10.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "72A6C31977BE9506"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.30916666666666665d
+			x: -10.0d
+			y: 10.125d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "351C790FBB1ABEFD"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 7.017499999999999d
+			x: -13.0d
+			y: 10.25d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "6999613EFE12BA29"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.559166666666666d
+			x: -16.0d
+			y: 12.625d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "19FC516B1FD00515"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5175d
+			x: -14.5d
+			y: 15.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "47DC02696E9E3A49"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583607d
+			width: 0.2928432201614721d
+			x: -14.145d
+			y: 14.93d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "716B546434D7ABA1"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583607d
+			width: 0.2928432201614721d
+			x: -14.145d
+			y: 15.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "3F39A8E2DA3E303B"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.684166666666668d
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "3B899904F7151216"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815836006d
+			width: 0.2928432201614724d
+			x: -1.145d
+			y: 9.93d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "6015FBCB6345A3BD"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815836006d
+			width: 0.2928432201614724d
+			x: -1.145d
+			y: 10.07d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "2E432E719C37FCEA"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.225833333333334d
+			x: 11.375d
+			y: 0.0d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "08EF07DBEE9506DA"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 10.5175d
+			x: 15.75d
+			y: 4.5d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "0AD1B26E303B714E"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 6.725833333333333d
+			x: 12.875d
+			y: 9.0d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "0A9EE825BB2D878F"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.8925000000000001d
+			x: 10.0d
+			y: 9.375d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "7480A36449C70488"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.5175d
+			x: 8.5d
+			y: 9.75d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "49B0AC631C286EFF"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.30916666666666665d
+			x: 7.0d
+			y: 9.875d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "7E78AE1215071C29"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.30916666666666665d
+			x: 0.0d
+			y: 0.125d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "4EEC45DE71470D7B"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 4.100833333333333d
+			x: -1.75d
+			y: 0.25d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "4671A039C5EE979F"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.559166666666666d
+			x: -3.5d
+			y: 2.625d
+		}
+		{
+			alpha: 160
+			color: 7982315
+			height: 0.09d
+			id: "3EB1AA3AEDB2288D"
+			image: "#79CCEB"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 7.600833333333333d
+			x: -6.75d
+			y: 5.0d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "0C85EF65ADBA8C6D"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416412d
+			width: 0.2928432201614714d
+			x: -8.855d
+			y: 5.07d
+		}
+		{
+			alpha: 180
+			color: 7982315
+			height: 0.09d
+			id: "0C2DD2C02F7E6DDD"
+			image: "#79CCEB"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416412d
+			width: 0.2928432201614714d
+			x: -8.855d
+			y: 4.93d
+		}
+	]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2B2D52D6DE92E3E5"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:mystic_crystal"
+			}
+			id: "25629CC0396F70FF"
+			rewards: [{
+				id: "0051478DBF49D304"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "530F02B7B0087FC0"
+				item: { count: 1, id: "thaumicenergistics_ce:mystic_crystal" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["25629CC0396F70FF"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:thaumic_processor_press"
+			}
+			id: "55CDEDD987D1BE99"
+			rewards: [{
+				id: "71F726F7A52F749A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "42383379E4168955"
+				item: { count: 1, id: "thaumicenergistics_ce:thaumic_processor_press" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55CDEDD987D1BE99"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:mystic_circuit_board"
+			}
+			id: "15AF498CCBAED9F4"
+			rewards: [{
+				id: "05C596EFB7750058"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "1A51B73BA7FA10C2"
+				item: { count: 1, id: "thaumicenergistics_ce:mystic_circuit_board" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15AF498CCBAED9F4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:essentia_cell_1k"
+			}
+			id: "4A7944E8440A1EAD"
+			rewards: [{
+				id: "353B8300D7EBF98F"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "2D04359758B5D8EC"
+				item: { count: 1, id: "thaumicenergistics_ce:essentia_cell_1k" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4A7944E8440A1EAD"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:essentia_terminal"
+			}
+			id: "26EE65CFFD5658DA"
+			rewards: [{
+				id: "1D8FE62431B14CDF"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "19E67E862B96035D"
+				item: { count: 1, id: "thaumicenergistics_ce:essentia_terminal" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["26EE65CFFD5658DA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:alchemy_provider"
+			}
+			id: "1C0CD399CEC739F0"
+			rewards: [{
+				id: "744677EBCE1D6D6C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "38D26A3812E0D631"
+				item: { count: 1, id: "thaumicenergistics_ce:alchemy_provider" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["1C0CD399CEC739F0"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:infusion_provider"
+			}
+			id: "03B690F9AA597F16"
+			rewards: [{
+				id: "1DA6C87609532AF7"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "56D2F74B587B6990"
+				item: { count: 1, id: "thaumicenergistics_ce:infusion_provider" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["15AF498CCBAED9F4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:mystic_processor"
+			}
+			id: "346D176B39B4E1F6"
+			rewards: [{
+				id: "2C1223DC594914F8"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "2C7FF855A9FC987A"
+				item: { count: 1, id: "thaumicenergistics_ce:mystic_processor" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26EE65CFFD5658DA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:arcane_crafting_terminal"
+			}
+			id: "00DFD12B15A0FCEF"
+			rewards: [{
+				id: "3F4109D924099E5A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "7D27CEC33822C0DC"
+				item: { count: 1, id: "thaumicenergistics_ce:arcane_crafting_terminal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"346D176B39B4E1F6"
+				"00DFD12B15A0FCEF"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:knowledge_inscriber"
+			}
+			id: "431EDC449C144B17"
+			rewards: [{
+				id: "2B87261176902F9E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "3C8F7A0C68E51301"
+				item: { count: 1, id: "thaumicenergistics_ce:knowledge_inscriber" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["431EDC449C144B17"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumicenergistics_ce:arcane_assembler"
+			}
+			id: "5C00C09F461DE2EA"
+			rewards: [{
+				id: "5A3E6FC4762D5750"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.65d
+			tasks: [{
+				consume_items: false
+				id: "7625565F6CF1CD29"
+				item: { count: 1, id: "thaumicenergistics_ce:arcane_assembler" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 10.0d
+		}
+	]
+}

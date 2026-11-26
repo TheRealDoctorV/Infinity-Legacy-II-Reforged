@@ -1,0 +1,39 @@
+{
+  "type": "pneumaticcraft:pressure_chamber",
+  "inputs": [
+    {
+      "item": "celestech:hidrogeno_estelar",
+      "count": 20
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_litio_estelar"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:ender_eye",
+      "count": 2
+    }
+  ],
+  "pressure": 3.0,
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_hidrogeno_estelar"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ]
+}

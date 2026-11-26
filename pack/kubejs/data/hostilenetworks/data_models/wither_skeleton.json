@@ -1,0 +1,43 @@
+{
+  "entity": "minecraft:wither_skeleton",
+  "variants": [
+    "occultism:wild_hunt_wither_skeleton"
+  ],
+  "name": {
+    "translate": "entity.minecraft.wither_skeleton"
+  },
+  "display": {
+    "scale": 0.85
+  },
+  "sim_cost": 768,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.wither_skeleton",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:bone",
+      "count": 24
+    },
+    {
+      "id": "minecraft:coal",
+      "count": 32
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "count": 3
+    },
+    {
+      "id": "iceandfire:witherbone",
+      "count": 8
+    },
+    {
+      "id": "reliquary:withered_rib",
+      "count": 2
+    }
+  ],
+  "name_color": "#343434"
+}

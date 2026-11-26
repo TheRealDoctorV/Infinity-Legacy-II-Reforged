@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 400,
+  "eu": 64,
+  "item_inputs": [
+    {
+      "item": "evolvedmekanism:block_refined_redstone",
+      "amount": 4
+    },
+    {
+      "item": "reforged:luminescent_seed_core",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mysticalagriculture:il2_evolvedmekanism_ingot_refined_redstone_seeds",
+      "amount": 1
+    }
+  ]
+}

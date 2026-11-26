@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#7385b6",
+  "secondaryColor": "#dcecff",
+  "flowerBlock": "powahbeyondnitro:singularity_crystal_block",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_powahbeyondnitro_crystal_singularity",
+  "tertiaryColor": "#dcecff",
+  "particleColor": "#7385b6",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_powahbeyondnitro_crystal_singularity.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

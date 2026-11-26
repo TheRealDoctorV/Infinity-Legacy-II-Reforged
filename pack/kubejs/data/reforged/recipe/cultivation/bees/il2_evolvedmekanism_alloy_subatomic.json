@@ -1,0 +1,39 @@
+{
+  "type": "pneumaticcraft:pressure_chamber",
+  "inputs": [
+    {
+      "item": "evolvedmekanism:block_alloy_subatomic",
+      "count": 3
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_evolvedmekanism_alloy_hypercharged"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "mekanism:ultimate_control_circuit",
+      "count": 2
+    }
+  ],
+  "pressure": 3.0,
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_evolvedmekanism_alloy_subatomic"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ]
+}

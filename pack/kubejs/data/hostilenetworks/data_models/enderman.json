@@ -1,0 +1,35 @@
+{
+  "entity": "minecraft:enderman",
+  "variants": [
+    "occultism:possessed_enderman"
+  ],
+  "name": {
+    "translate": "entity.minecraft.enderman"
+  },
+  "display": {
+    "scale": 0.75
+  },
+  "sim_cost": 512,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.enderman",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:ender_pearl",
+      "count": 16
+    },
+    {
+      "id": "enderio:enderman_head",
+      "count": 4
+    },
+    {
+      "id": "reliquary:nebulous_heart",
+      "count": 2
+    }
+  ],
+  "name_color": "#161616"
+}

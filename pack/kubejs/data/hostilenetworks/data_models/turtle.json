@@ -1,0 +1,26 @@
+{
+  "entity": "minecraft:turtle",
+  "variants": [],
+  "name": {
+    "translate": "entity.minecraft.turtle"
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.turtle",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:turtle_scute",
+      "count": 16
+    },
+    {
+      "id": "minecraft:turtle_egg",
+      "count": 8
+    }
+  ],
+  "name_color": "#3EA141"
+}

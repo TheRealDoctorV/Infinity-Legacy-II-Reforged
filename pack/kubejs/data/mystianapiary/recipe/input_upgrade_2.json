@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:hopper"
+    },
+    "M": {
+      "item": "minformax:quantum_foam"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    " M ",
+    "MCM",
+    " R "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystianapiary:input_upgrade_2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#d7df21",
+  "secondaryColor": "#fffba5",
+  "flowerItem": "mekanism_extras:alloy_radiance",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_mekanism_extras_alloy_radiance",
+  "tertiaryColor": "#fffba5",
+  "particleColor": "#d7df21",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_mekanism_extras_alloy_radiance.geo.json"
+}

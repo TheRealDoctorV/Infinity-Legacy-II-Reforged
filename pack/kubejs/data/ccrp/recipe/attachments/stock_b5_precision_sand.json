@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 40
+    },
+    {
+      "item": {
+        "tag": "c:leathers"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_infused"
+      },
+      "count": 2
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "ccrp:stock_b5_precision_stock_sand"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

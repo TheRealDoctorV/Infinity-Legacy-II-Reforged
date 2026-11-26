@@ -1,0 +1,1931 @@
+{
+	autofocus_id: "2589F4BDEB34F0D1"
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "ilii_thaum_alchemy"
+	group: "7EA24868CD02B3A3"
+	icon: {
+		id: "thaumaturge:alembic"
+	}
+	id: "68AC4B845A426511"
+	images: [
+		{
+			height: 33.833333333333336d
+			id: "5E2027D9E097A8D9"
+			image: "#0D0D18"
+			order: -100
+			position_locked: 1b
+			rotation: 0.0d
+			width: 42.0d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			alpha: 38
+			height: 32.666666666666664d
+			id: "4918F7495DEFDDFB"
+			image: "thaumaturge:textures/gui/gui_research_back_1.png"
+			order: -95
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.833333333333336d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			height: 0.09d
+			id: "22F379E355DE8633"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 41.08416666666667d
+			x: 0.0d
+			y: -9.6d
+		}
+		{
+			height: 0.09d
+			id: "5E7BE36C87824530"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 41.08416666666667d
+			x: 0.0d
+			y: 18.6d
+		}
+		{
+			height: 0.09d
+			id: "2E461697E2EFCA8E"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.917500000000004d
+			x: -17.6d
+			y: 4.500000000000001d
+		}
+		{
+			height: 0.09d
+			id: "21CBE77DE9A38534"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.917500000000004d
+			x: 17.6d
+			y: 4.500000000000001d
+		}
+		{
+			height: 0.09d
+			id: "7D2254D15550C299"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.384166666666665d
+			x: 0.0d
+			y: -9.3d
+		}
+		{
+			height: 0.09d
+			id: "7421F17B4756CC59"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 40.384166666666665d
+			x: 0.0d
+			y: 18.3d
+		}
+		{
+			height: 0.09d
+			id: "43CB1924C98CA31E"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.2175d
+			x: -17.3d
+			y: 4.5d
+		}
+		{
+			height: 0.09d
+			id: "045144B2926F149B"
+			image: "#346C63"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 32.2175d
+			x: 17.3d
+			y: 4.5d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "6D6F36C9B1BB83C3"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.234166666666669d
+			x: -16.65d
+			y: -9.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "3FA26AB4B67A24F7"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.4174999999999989d
+			x: -17.6d
+			y: -9.0d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "09F608DC4D991649"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.234166666666669d
+			x: -16.65d
+			y: 18.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "528D5A3BAA3F5C27"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: -90.0d
+			width: 1.4174999999999989d
+			x: -17.6d
+			y: 18.0d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "1482DD58698D0F87"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: 180.0d
+			width: 2.234166666666669d
+			x: 16.65d
+			y: -9.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "3A765128CF587E5D"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.4174999999999989d
+			x: 17.6d
+			y: -9.0d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "469BC366D56E5124"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: 180.0d
+			width: 2.234166666666669d
+			x: 16.65d
+			y: 18.6d
+		}
+		{
+			height: 0.15166666666666667d
+			id: "378EF9D7F2FE213F"
+			image: "#76D8BA"
+			order: -25
+			position_locked: 1b
+			rotation: -90.0d
+			width: 1.4174999999999989d
+			x: 17.6d
+			y: 18.0d
+		}
+		{
+			height: 0.315d
+			id: "76555018802315A4"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 35.0d
+			x: 0.0d
+			y: -9.05d
+		}
+		{
+			height: 0.9916666666666667d
+			id: "15D1F9CC05564671"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 36.166666666666664d
+			x: 0.0d
+			y: -7.95d
+		}
+		{
+			height: 0.43166666666666664d
+			id: "4A26B3599161E498"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 35.0d
+			x: 0.0d
+			y: -6.8d
+		}
+		{
+			height: 0.43166666666666664d
+			id: "4358480ECEC7242E"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 36.166666666666664d
+			x: 0.0d
+			y: -5.95d
+		}
+		{
+			height: 0.09d
+			id: "7641AC972EA998DC"
+			image: "#346C63"
+			order: -30
+			position_locked: 1b
+			rotation: 0.0d
+			width: 36.884166666666665d
+			x: 0.0d
+			y: -5.2d
+		}
+		{
+			alpha: 170
+			height: 0.7583333333333333d
+			id: "0F9CDAE1398ED0F1"
+			image: "thaumaturge:textures/aspects/ignis.png"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.7583333333333333d
+			x: -2.0d
+			y: -4.25d
+		}
+		{
+			alpha: 170
+			height: 0.7583333333333333d
+			id: "2CABA0F9DD6D0FC9"
+			image: "thaumaturge:textures/aspects/alkimia.png"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.7583333333333333d
+			x: 0.0d
+			y: -4.25d
+		}
+		{
+			alpha: 170
+			height: 0.7583333333333333d
+			id: "4803E5F126DDC037"
+			image: "thaumaturge:textures/aspects/permutatio.png"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.7583333333333333d
+			x: 2.0d
+			y: -4.25d
+		}
+		{
+			height: 0.09d
+			id: "4E43D42F689A1F2B"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 93.75000000000003d
+			width: 0.33065018275392494d
+			x: -2.9567775722304708d
+			y: 5.133919873217772d
+		}
+		{
+			height: 0.09d
+			id: "7DF71C177731EB65"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 101.24999999999999d
+			width: 0.33065018275392477d
+			x: -2.9917376744578865d
+			y: 5.399468213492959d
+		}
+		{
+			height: 0.09d
+			id: "621F6AAC7DFEBB74"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 108.75000000000003d
+			width: 0.3306501827539255d
+			x: -3.061059701870836d
+			y: 5.658181541881769d
+		}
+		{
+			height: 0.09d
+			id: "5EE492679FC54654"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 116.24999999999994d
+			width: 0.3306501827539246d
+			x: -3.163557535360586d
+			y: 5.905633201606582d
+		}
+		{
+			height: 0.09d
+			id: "6FF2BB197A9D4C83"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 123.75000000000004d
+			width: 0.33065018275392527d
+			x: -3.2974774085783585d
+			y: 6.137589226162947d
+		}
+		{
+			height: 0.09d
+			id: "7495C5ADE7DC6CDF"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 131.2499999999999d
+			width: 0.33065018275392505d
+			x: -3.460527915363795d
+			y: 6.350080783660346d
+		}
+		{
+			height: 0.09d
+			id: "1DE4290015AFB94A"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 138.75000000000014d
+			width: 0.33065018275392505d
+			x: -3.6499192163396548d
+			y: 6.5394720846362056d
+		}
+		{
+			height: 0.09d
+			id: "0C8274020E400E48"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 146.25d
+			width: 0.3306501827539246d
+			x: -3.862410773837053d
+			y: 6.702522591421641d
+		}
+		{
+			height: 0.09d
+			id: "7C255BD3EF78417B"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 153.75000000000003d
+			width: 0.33065018275392527d
+			x: -4.094366798393418d
+			y: 6.836442464639414d
+		}
+		{
+			height: 0.09d
+			id: "0CA20D3F6FC72FB2"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 161.24999999999997d
+			width: 0.3306501827539255d
+			x: -4.341818458118231d
+			y: 6.938940298129165d
+		}
+		{
+			height: 0.09d
+			id: "3A9731A4D3356F77"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 168.75d
+			width: 0.33065018275392477d
+			x: -4.600531786507041d
+			y: 7.0082623255421135d
+		}
+		{
+			height: 0.09d
+			id: "5152E2F99271CED2"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 176.25000000000006d
+			width: 0.33065018275392494d
+			x: -4.866080126782228d
+			y: 7.043222427769529d
+		}
+		{
+			height: 0.09d
+			id: "55283E97AA7BF7EE"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -176.25000000000006d
+			width: 0.33065018275392494d
+			x: -5.133919873217772d
+			y: 7.043222427769529d
+		}
+		{
+			height: 0.09d
+			id: "714208ECFC8DE35A"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -168.75d
+			width: 0.33065018275392477d
+			x: -5.399468213492959d
+			y: 7.0082623255421135d
+		}
+		{
+			height: 0.09d
+			id: "1ADA920DECD21307"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -161.25000000000009d
+			width: 0.3306501827539241d
+			x: -5.658181541881768d
+			y: 6.938940298129165d
+		}
+		{
+			height: 0.09d
+			id: "054C400C78563508"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -153.75000000000006d
+			width: 0.3306501827539257d
+			x: -5.905633201606582d
+			y: 6.836442464639415d
+		}
+		{
+			height: 0.09d
+			id: "01241B7DB4CB4A87"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -146.2499999999999d
+			width: 0.33065018275392555d
+			x: -6.137589226162947d
+			y: 6.7025225914216415d
+		}
+		{
+			height: 0.09d
+			id: "7605A0C447D44249"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -138.75000000000003d
+			width: 0.33065018275392427d
+			x: -6.350080783660345d
+			y: 6.5394720846362056d
+		}
+		{
+			height: 0.09d
+			id: "7B2CF7D296F0B775"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -131.25000000000014d
+			width: 0.33065018275392494d
+			x: -6.539472084636205d
+			y: 6.350080783660346d
+		}
+		{
+			height: 0.09d
+			id: "60999145197E3A77"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -123.75000000000001d
+			width: 0.3306501827539265d
+			x: -6.7025225914216415d
+			y: 6.137589226162948d
+		}
+		{
+			height: 0.09d
+			id: "0B1C88E26B4F733A"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -116.24999999999987d
+			width: 0.3306501827539244d
+			x: -6.836442464639415d
+			y: 5.905633201606582d
+		}
+		{
+			height: 0.09d
+			id: "1B3AED37C91D32F0"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -108.7500000000001d
+			width: 0.3306501827539245d
+			x: -6.938940298129165d
+			y: 5.658181541881769d
+		}
+		{
+			height: 0.09d
+			id: "04DC668F2788266A"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -101.24999999999999d
+			width: 0.33065018275392477d
+			x: -7.0082623255421135d
+			y: 5.39946821349296d
+		}
+		{
+			height: 0.09d
+			id: "2F391C7631C1D03B"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -93.74999999999993d
+			width: 0.3306501827539259d
+			x: -7.043222427769529d
+			y: 5.133919873217773d
+		}
+		{
+			height: 0.09d
+			id: "2D3F35E51A96E771"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -86.25000000000009d
+			width: 0.3306501827539259d
+			x: -7.043222427769529d
+			y: 4.866080126782227d
+		}
+		{
+			height: 0.09d
+			id: "56ECC94195B5025D"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -78.75000000000001d
+			width: 0.33065018275392477d
+			x: -7.0082623255421135d
+			y: 4.60053178650704d
+		}
+		{
+			height: 0.09d
+			id: "7239CC551E274972"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -71.25000000000009d
+			width: 0.3306501827539241d
+			x: -6.938940298129165d
+			y: 4.341818458118231d
+		}
+		{
+			height: 0.09d
+			id: "49B6AE06744090D9"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -63.74999999999993d
+			width: 0.3306501827539244d
+			x: -6.836442464639415d
+			y: 4.094366798393418d
+		}
+		{
+			height: 0.09d
+			id: "606E93B07AED3A7D"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -56.249999999999936d
+			width: 0.330650182753926d
+			x: -6.7025225914216415d
+			y: 3.862410773837053d
+		}
+		{
+			height: 0.09d
+			id: "1190CC3950B5D6FF"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -48.750000000000156d
+			width: 0.33065018275392355d
+			x: -6.5394720846362056d
+			y: 3.649919216339655d
+		}
+		{
+			height: 0.09d
+			id: "4FEB7A647DD37724"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -41.25000000000001d
+			width: 0.33065018275392566d
+			x: -6.350080783660346d
+			y: 3.4605279153637953d
+		}
+		{
+			height: 0.09d
+			id: "1F731AC3ABC82D97"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -33.749999999999964d
+			width: 0.33065018275392494d
+			x: -6.137589226162948d
+			y: 3.297477408578359d
+		}
+		{
+			height: 0.09d
+			id: "3B19B6CA194B194E"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -26.249999999999947d
+			width: 0.33065018275392694d
+			x: -5.905633201606582d
+			y: 3.163557535360586d
+		}
+		{
+			height: 0.09d
+			id: "5F2DCA47D1E7135C"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -18.750000000000004d
+			width: 0.3306501827539243d
+			x: -5.658181541881768d
+			y: 3.0610597018708354d
+		}
+		{
+			height: 0.09d
+			id: "4A30DE6510CF6889"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -11.249999999999988d
+			width: 0.33065018275392477d
+			x: -5.399468213492959d
+			y: 2.9917376744578865d
+		}
+		{
+			height: 0.09d
+			id: "074FBBA6437DD8F7"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: -3.7500000000000355d
+			width: 0.33065018275392494d
+			x: -5.133919873217772d
+			y: 2.9567775722304708d
+		}
+		{
+			height: 0.09d
+			id: "6B01C6E3B726AB69"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 3.749999999999954d
+			width: 0.3306501827539239d
+			x: -4.866080126782228d
+			y: 2.9567775722304703d
+		}
+		{
+			height: 0.09d
+			id: "1F84A9BE8109A76B"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 11.249999999999988d
+			width: 0.33065018275392477d
+			x: -4.600531786507042d
+			y: 2.991737674457886d
+		}
+		{
+			height: 0.09d
+			id: "524006B284699A2F"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 18.74999999999994d
+			width: 0.33065018275392527d
+			x: -4.341818458118233d
+			y: 3.0610597018708354d
+		}
+		{
+			height: 0.09d
+			id: "5D41156ABB21BC55"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 26.250000000000075d
+			width: 0.3306501827539267d
+			x: -4.094366798393418d
+			y: 3.1635575353605856d
+		}
+		{
+			height: 0.09d
+			id: "21E0BDE2E9EF814E"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 33.749999999999936d
+			width: 0.33065018275392244d
+			x: -3.8624107738370532d
+			y: 3.2974774085783585d
+		}
+		{
+			height: 0.09d
+			id: "38EAAE95FB719ABD"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 41.25000000000002d
+			width: 0.3306501827539265d
+			x: -3.649919216339656d
+			y: 3.4605279153637944d
+		}
+		{
+			height: 0.09d
+			id: "059DA400FD665209"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 48.749999999999865d
+			width: 0.33065018275392494d
+			x: -3.4605279153637953d
+			y: 3.6499192163396543d
+		}
+		{
+			height: 0.09d
+			id: "5A712E00FC8F8DCF"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 56.25000000000004d
+			width: 0.33065018275392494d
+			x: -3.297477408578359d
+			y: 3.862410773837052d
+		}
+		{
+			height: 0.09d
+			id: "429E585F998985CC"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 63.749999999999964d
+			width: 0.330650182753926d
+			x: -3.163557535360586d
+			y: 4.094366798393418d
+		}
+		{
+			height: 0.09d
+			id: "512BFE3557136786"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 71.25000000000003d
+			width: 0.33065018275392316d
+			x: -3.061059701870836d
+			y: 4.341818458118231d
+		}
+		{
+			height: 0.09d
+			id: "43F95BFB5E26B4B5"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 78.75d
+			width: 0.33065018275392694d
+			x: -2.9917376744578865d
+			y: 4.60053178650704d
+		}
+		{
+			height: 0.09d
+			id: "1AA1D791B40BF4C1"
+			image: "#346C63"
+			order: -28
+			position_locked: 1b
+			rotation: 86.24999999999996d
+			width: 0.3306501827539239d
+			x: -2.9567775722304708d
+			y: 4.866080126782227d
+		}
+		{
+			alpha: 80
+			height: 5.3549999999999995d
+			id: "76FCF032857C987D"
+			image: "lollipop:textures/misc/magic/rune_circle.png"
+			order: -26
+			position_locked: 1b
+			rotation: 0.0d
+			width: 5.3549999999999995d
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			alpha: 230
+			height: 3.1500000000000004d
+			id: "278CC052BE6A9EAC"
+			image: "thaumaturge:textures/aspects/alkimia.png"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.1500000000000004d
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			height: 0.385d
+			id: "1E48786928613449"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 14.0d
+			x: -5.0d
+			y: 7.9d
+		}
+		{
+			height: 0.40833333333333327d
+			id: "16BA8B7A3BB29D15"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 26.833333333333332d
+			x: -5.0d
+			y: -1.8d
+		}
+		{
+			height: 0.40833333333333327d
+			id: "4C355DAAB02BA42D"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 11.666666666666666d
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			height: 0.40833333333333327d
+			id: "05982471F64BBC4B"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 21.0d
+			x: -5.0d
+			y: 13.0d
+		}
+		{
+			alpha: 220
+			height: 2.683333333333333d
+			id: "172DEF507F1DC085"
+			image: "thaumaturge:item/ingot_thaumium"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.683333333333333d
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			alpha: 210
+			height: 1.1666666666666667d
+			id: "24386CEBF9D992D5"
+			image: "thaumaturge:item/alumentum"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.1666666666666667d
+			x: 9.4d
+			y: 16.0d
+		}
+		{
+			height: 0.7000000000000001d
+			id: "0F9C918D2AE2BEE9"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 11.666666666666666d
+			x: 11.0d
+			y: 17.0d
+		}
+		{
+			height: 0.3966666666666667d
+			id: "7137D8EA3114D03C"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 37.333333333333336d
+			x: 0.0d
+			y: 17.95d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "411D25F61A946AA4"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -13.0d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "508173F62BB6C759"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -6.5d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "2E6682EA952AC000"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 0.0d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "50A664231EED85F7"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 10.0d
+			y: 1.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "0CD93D1FAAC74389"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 10.0d
+			y: 6.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "067F3ABB26CB1E8E"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 10.0d
+			y: 11.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "3CC5509B8A112BD8"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: 3.0d
+			y: 11.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "38C98A8EF8237169"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -5.0d
+			y: 11.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "5F65483623E23246"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -12.0d
+			y: 11.05d
+		}
+		{
+			height: 0.5016666666666666d
+			id: "5774FB040129A2BB"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.416666666666667d
+			x: -5.0d
+			y: 16.05d
+		}
+		{
+			height: 0.2916666666666667d
+			id: "5F2A03A8024C9A42"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.666666666666667d
+			x: -5.0d
+			y: 13.8d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "5793B00E8C64D093"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 6.142499999999999d
+			x: 7.375d
+			y: 0.0d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "1CB44E2DCF25B94C"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.850833333333333d
+			x: 4.75d
+			y: 2.5d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "19645A4D7DF7B13F"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.142499999999999d
+			x: 7.375d
+			y: 5.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "48B3B6A9EABB7A96"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 36.3843518158359d
+			width: 0.2928432201614714d
+			x: 8.855d
+			y: 4.93d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "48C699A7A91490E0"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -36.3843518158359d
+			width: 0.2928432201614714d
+			x: 8.855d
+			y: 5.07d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "4A6CB4E934ED065D"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5175d
+			x: 11.5d
+			y: 5.0d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "69B801EA1FB29562"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.850833333333333d
+			x: 13.0d
+			y: 7.5d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "032A56B91709DCDF"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.5175d
+			x: 11.5d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "14770EFDB90ED563"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416392d
+			width: 0.2928432201614721d
+			x: 11.145d
+			y: 10.07d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "38AB96C7495A1B6B"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416392d
+			width: 0.2928432201614721d
+			x: 11.145d
+			y: 9.93d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "664FF278FCA0BE33"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 4.684166666666666d
+			x: -7.0d
+			y: 10.0d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "1C8411A5295E9DB8"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 2.9341666666666666d
+			x: -9.0d
+			y: 11.25d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "48E4114D538F9BEA"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 6.142499999999999d
+			x: -11.625d
+			y: 12.5d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "734842E1CD576D45"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 2.9341666666666666d
+			x: -14.25d
+			y: 13.75d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "7A65DD6D48F975F9"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.809166666666668d
+			x: -9.625d
+			y: 15.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "439F7714C28E5C04"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583594d
+			width: 0.29284322016147285d
+			x: -6.145d
+			y: 14.93d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "4BE1E650DB99E04C"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583594d
+			width: 0.29284322016147285d
+			x: -6.145d
+			y: 15.07d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "2FE7EDF3A15986A8"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.600833333333333d
+			x: -9.75d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "1BE177A62F6275F1"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815835835d
+			width: 0.2928432201614725d
+			x: -7.645d
+			y: -0.07d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "0AE8F534C4C1F597"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815835835d
+			width: 0.2928432201614725d
+			x: -7.645d
+			y: 0.07d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "340DF872AD98BB98"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.600833333333333d
+			x: -3.25d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "16587A351711A738"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 36.3843518158359d
+			width: 0.2928432201614721d
+			x: -1.145d
+			y: -0.07d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "5395D23AF2D72BDA"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -36.3843518158359d
+			width: 0.2928432201614721d
+			x: -1.145d
+			y: 0.07d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "16B4CE4039A4C6D0"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 8.184166666666666d
+			x: 6.5d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "7EFB231F020DF6DC"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416406d
+			width: 0.29284322016147285d
+			x: 4.145d
+			y: 10.07d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "21503AA1BFEAD434"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416406d
+			width: 0.29284322016147285d
+			x: 4.145d
+			y: 9.93d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "0630D791FFF1C127"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 9.350833333333334d
+			x: -1.0d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "2DEB54732A23CB7C"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -143.615648184164d
+			width: 0.2928432201614724d
+			x: -3.8550000000000004d
+			y: 10.07d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "489F8CBEC058C0CA"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 143.615648184164d
+			width: 0.2928432201614724d
+			x: -3.8550000000000004d
+			y: 9.93d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "0B4698CE86C1A0E1"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.30916666666666665d
+			x: 0.0d
+			y: -0.125d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "120DD0C49ED4AD0D"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.684166666666668d
+			x: 5.0d
+			y: -0.25d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "26A964BCB06EE9DB"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.30916666666666665d
+			x: 10.0d
+			y: -0.125d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "55AB2173339BAD19"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.5175d
+			x: -13.5d
+			y: 10.0d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "6118A150F5F51E60"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.559166666666666d
+			x: -15.0d
+			y: 12.375d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "4CB6591BBA44981A"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 11.684166666666668d
+			x: -10.0d
+			y: 14.75d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "47B2254B58567187"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.30916666666666665d
+			x: -5.0d
+			y: 14.875d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "6282CD8891350F0A"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.30916666666666665d
+			x: 3.0d
+			y: 9.875d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "5B589CE976D4FBF4"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 5.850833333333333d
+			x: 0.5d
+			y: 9.75d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "385D808D5BCDE9F4"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.8925000000000001d
+			x: -2.0d
+			y: 9.375d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "5A2DED42AA6A4985"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 8.184166666666666d
+			x: -5.5d
+			y: 9.0d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "201E77E9804AF65B"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.1841666666666666d
+			x: -9.0d
+			y: 9.5d
+		}
+		{
+			alpha: 160
+			color: 7788730
+			height: 0.09d
+			id: "6BC8DBC1211C32F5"
+			image: "#76D8BA"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.5175d
+			x: -10.5d
+			y: 10.0d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "20B5F164C6FC950D"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416392d
+			width: 0.2928432201614721d
+			x: -10.855d
+			y: 10.07d
+		}
+		{
+			alpha: 180
+			color: 7788730
+			height: 0.09d
+			id: "389A94DC43A8EC2C"
+			image: "#76D8BA"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416392d
+			width: 0.2928432201614721d
+			x: -10.855d
+			y: 9.93d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1FA4487D98C6C9F1"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:crucible"
+			}
+			id: "2589F4BDEB34F0D1"
+			rewards: [{
+				id: "507A31D084E11713"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "2F8988A0D0E27C7A"
+				item: { count: 1, id: "thaumaturge:crucible" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2589F4BDEB34F0D1"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:nitor_yellow"
+			}
+			id: "6D3B3879196D1068"
+			rewards: [{
+				id: "49D7E50DBD459660"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "7A40F4BFC9E793B9"
+				item: { count: 1, id: "thaumaturge:nitor_yellow" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D3B3879196D1068"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:alumentum"
+			}
+			id: "2B057277AE62C5A3"
+			rewards: [{
+				id: "220CDA183C9B4E9E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "09068902029E9EFF"
+				item: { count: 1, id: "thaumaturge:alumentum" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B057277AE62C5A3"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:ingot_brass"
+			}
+			id: "7106427E24A8B8AD"
+			rewards: [{
+				id: "2049B9D4589C8666"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [
+				{
+					consume_items: false
+					id: "1B1683D03F4C0079"
+					item: { count: 1, id: "thaumaturge:ingot_brass" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "788825B026D87429"
+					item: { count: 1, id: "thaumaturge:ingot_thaumium" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7106427E24A8B8AD"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:smelter_basic"
+			}
+			id: "568635570A568D71"
+			rewards: [{
+				id: "7A5A4E5FCC749229"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [
+				{
+					consume_items: false
+					id: "591CE0F52CB2E565"
+					item: { count: 1, id: "thaumaturge:smelter_basic" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0C078060E4B6E8B0"
+					item: { count: 1, id: "thaumaturge:alembic" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["568635570A568D71"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:jar_normal"
+			}
+			id: "20CA0742561BBD01"
+			rewards: [{
+				id: "6C236A14F602D945"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "7D53375F35EEE5C1"
+				item: { count: 1, id: "thaumaturge:jar_normal" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["20CA0742561BBD01"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:tube"
+			}
+			id: "2603DB1325945D61"
+			rewards: [{
+				id: "552E6EF10BC13885"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "539A2D795D37D895"
+				item: { count: 1, id: "thaumaturge:tube" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2603DB1325945D61"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:centrifuge"
+			}
+			id: "04FDDA6635D3D614"
+			rewards: [{
+				id: "2A869D87BFA53D70"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "69608A44EEF3DA08"
+				item: { count: 1, id: "thaumaturge:centrifuge" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2603DB1325945D61"]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:smelter_thaumium"
+			}
+			id: "254367CB45509D85"
+			rewards: [{
+				id: "3187ACFBEC49B146"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.35d
+			tasks: [{
+				consume_items: false
+				id: "0E6BF1F9441A55CD"
+				item: { count: 1, id: "thaumaturge:smelter_thaumium" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"04FDDA6635D3D614"
+				"254367CB45509D85"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "thaumaturge:brain_box"
+			}
+			id: "2DFBE4F615649827"
+			rewards: [{
+				id: "4657841EAE113355"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.65d
+			tasks: [{
+				id: "6365BA8F3926D55E"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 15.0d
+		}
+	]
+}

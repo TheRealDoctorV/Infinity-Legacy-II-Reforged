@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "processing_time": 400,
+  "ingredients": [
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "item": "reforged:stabilized_luminessence"
+    }
+  ],
+  "results": [
+    {
+      "id": "reforged:stabilized_apiary_matrix",
+      "count": 1
+    }
+  ]
+}

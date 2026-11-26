@@ -1,0 +1,102 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "neoecoae:cryotheum_crystal"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "productivebees:crystalline"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:blue_ice"
+    },
+    {
+      "item": "minecraft:blue_ice"
+    },
+    {
+      "type": "neoforge:single",
+      "fluid": "minecraft:water",
+      "amount": 1000
+    }
+  ],
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_neoecoae_cryotheum_crystal"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ],
+  "processing_time": 400
+}

@@ -1,0 +1,19 @@
+{
+  "entity": "minecraft:pig",
+  "variants": [],
+  "name_color": "#EEA5A4",
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.pig",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:porkchop",
+      "count": 32
+    }
+  ]
+}

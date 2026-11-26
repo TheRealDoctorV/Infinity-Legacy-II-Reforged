@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#37e313",
+  "secondaryColor": "#dcff82",
+  "flowerBlock": "evolvedmekanism:block_alloy_hypercharged",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_alloy_hypercharged",
+  "tertiaryColor": "#dcff82",
+  "particleColor": "#37e313",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_alloy_hypercharged.geo.json"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "RPR",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "powah:capacitor_basic_tiny"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "P": {
+      "item": "botanypots:terracotta_hopper_botany_pot"
+    }
+  },
+  "result": {
+    "id": "powerpots:power_pot_1",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "basePredicate": {
+      "item": "celestech:oro_kilonova"
+    },
+    "count": 20
+  },
+  "additives": [
+    {
+      "item": "reforged:stabilized_seed_core"
+    }
+  ],
+  "results": [
+    {
+      "basePredicate": {
+        "item": "mysticalagriculture:il2_celestech_oro_kilonova_seeds"
+      },
+      "count": 1
+    }
+  ],
+  "energy": 1024000,
+  "time": 600
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#45616c",
+  "secondaryColor": "#95bbc4",
+  "flowerBlock": "neoecoae:black_tungsten_alloy_block",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_neoecoae_black_tungsten_alloy_ingot",
+  "tertiaryColor": "#95bbc4",
+  "particleColor": "#45616c",
+  "renderer": "thicc",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_neoecoae_black_tungsten_alloy_ingot.geo.json"
+}

@@ -1,0 +1,29 @@
+{
+  "entity": "minecraft:salmon",
+  "name": {
+    "translate": "entity.minecraft.salmon"
+  },
+  "sim_cost": 32,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.salmon",
+  "fabricator_drops": [
+    {
+      "id": "croptopia:roe",
+      "count": 64
+    },
+    {
+      "id": "minecraft:salmon",
+      "count": 32
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 2
+    }
+  ],
+  "name_color": "#8D3431"
+}

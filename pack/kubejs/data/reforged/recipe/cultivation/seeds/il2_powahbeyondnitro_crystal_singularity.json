@@ -1,0 +1,25 @@
+{
+  "type": "powah:energizing",
+  "energy": 16000000,
+  "ingredients": [
+    {
+      "item": "powahbeyondnitro:singularity_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:singularity_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:singularity_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:singularity_crystal_block"
+    },
+    {
+      "item": "reforged:stabilized_seed_core"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:il2_powahbeyondnitro_crystal_singularity_seeds",
+    "count": 1
+  }
+}

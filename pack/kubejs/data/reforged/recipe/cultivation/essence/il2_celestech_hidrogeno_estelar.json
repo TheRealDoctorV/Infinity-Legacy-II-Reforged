@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_celestech_hidrogeno_estelar_essence"
+    }
+  },
+  "result": {
+    "id": "celestech:hidrogeno_estelar",
+    "count": 1
+  }
+}

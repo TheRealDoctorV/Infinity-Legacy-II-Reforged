@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "cdc",
+    "afa"
+  ],
+  "key": {
+    "a": {
+      "item": "mekanism:sps_casing"
+    },
+    "b": {
+      "item": "mekanism:sps_port"
+    },
+    "c": {
+      "item": "mekanism:structural_glass"
+    },
+    "d": {
+      "item": "mekanism:supercharged_coil"
+    },
+    "f": {
+      "item": "mekanism:ultimate_control_circuit"
+    }
+  },
+  "result": {
+    "id": "compactmekanismmachinesplus:compact_sps",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DBD",
+    "CPC",
+    "DBD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "powah:crystal_blazing"
+    },
+    "C": {
+      "item": "powah:capacitor_blazing"
+    },
+    "P": {
+      "item": "powerpots:power_pot_2"
+    }
+  },
+  "result": {
+    "id": "powerpots:power_pot_3",
+    "count": 1
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "celestech:materia_exotica"
+    },
+    {
+      "item": "reforged:stabilized_apiary_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_gravitones"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_materia_exotica"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ],
+  "processing_time": 800,
+  "heat_requirement": "superheated"
+}

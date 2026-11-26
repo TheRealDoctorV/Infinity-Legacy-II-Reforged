@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_thaumaturge_ingot_thaumium_essence"
+    }
+  },
+  "result": {
+    "id": "thaumaturge:ingot_thaumium",
+    "count": 1
+  }
+}

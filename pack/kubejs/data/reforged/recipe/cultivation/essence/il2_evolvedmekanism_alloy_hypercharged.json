@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_evolvedmekanism_alloy_hypercharged_essence"
+    }
+  },
+  "result": {
+    "id": "evolvedmekanism:alloy_hypercharged",
+    "count": 1
+  }
+}

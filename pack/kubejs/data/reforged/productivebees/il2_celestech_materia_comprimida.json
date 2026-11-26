@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#857867",
+  "secondaryColor": "#c8b7dc",
+  "flowerItem": "celestech:materia_comprimida",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_materia_comprimida",
+  "tertiaryColor": "#c8b7dc",
+  "particleColor": "#857867",
+  "renderer": "thicc",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_materia_comprimida.geo.json"
+}

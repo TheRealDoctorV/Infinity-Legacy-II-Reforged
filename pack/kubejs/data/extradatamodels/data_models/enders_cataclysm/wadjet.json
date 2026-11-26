@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ],
+  "entity": "cataclysm:wadjet",
+  "name": {
+    "translate": "entity.cataclysm.wadjet"
+  },
+  "display": {
+    "scale": 0.6
+  },
+  "sim_cost": 288,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:nether_prediction"
+  },
+  "trivia": "custom.trivia.wadjet",
+  "fabricator_drops": [
+    {
+      "id": "cataclysm:ancient_metal_ingot",
+      "count": 8
+    }
+  ],
+  "name_color": "#5F502E",
+  "required_data": {
+    "basic": 96,
+    "advanced": 384,
+    "superior": 1536,
+    "self_aware": 6144
+  },
+  "data_gained": {
+    "faulty": 24,
+    "basic": 48,
+    "advanced": 96,
+    "superior": 192
+  }
+}

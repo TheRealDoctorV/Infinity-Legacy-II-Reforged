@@ -1,0 +1,24 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "reforged:stabilized_luminessence"
+    },
+    {
+      "item": "reforged:stabilized_luminessence"
+    },
+    {
+      "item": "reforged:stabilized_luminessence"
+    },
+    {
+      "item": "reforged:stabilized_luminessence"
+    }
+  ],
+  "result": {
+    "id": "reforged:stabilized_seed_core",
+    "count": 1
+  }
+}

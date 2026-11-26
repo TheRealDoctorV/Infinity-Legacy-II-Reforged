@@ -1,0 +1,45 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "reagent": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "productivebees:amethyst"
+      }
+    },
+    "type": "productivebees:component",
+    "items": "productivebees:spawn_egg_configurable_bee"
+  },
+  "pedestalItems": [
+    {
+      "item": "thaumaturge:metal_thaumium"
+    },
+    {
+      "item": "thaumaturge:metal_thaumium"
+    },
+    {
+      "item": "thaumaturge:metal_thaumium"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "item": "minecraft:ender_eye"
+    }
+  ],
+  "keepNbtOfReagent": false,
+  "sourceCost": 5000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_thaumaturge_ingot_thaumium"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "occultism:iesnium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "occultism:iesnium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "occultism:iesnium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "occultism:iesnium_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:iesnium_seeds",
+    "count": 1
+  }
+}

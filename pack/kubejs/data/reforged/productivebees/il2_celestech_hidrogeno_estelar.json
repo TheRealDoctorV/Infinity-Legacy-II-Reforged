@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#bce9f6",
+  "secondaryColor": "#ff91b0",
+  "flowerItem": "celestech:hidrogeno_estelar",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_hidrogeno_estelar",
+  "tertiaryColor": "#ff91b0",
+  "particleColor": "#bce9f6",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_hidrogeno_estelar.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

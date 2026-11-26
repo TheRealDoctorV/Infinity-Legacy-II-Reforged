@@ -1,0 +1,134 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "reforged:luminescent_seed_core"
+  },
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "mekanism_extras:alloy_shining"
+      },
+      "consume": true
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:il2_mekanism_extras_alloy_shining_seeds",
+    "count": 1
+  },
+  "techLevel": "wyvern",
+  "totalEnergy": 8000000
+}

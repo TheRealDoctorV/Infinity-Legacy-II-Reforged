@@ -1,0 +1,1227 @@
+{
+	autofocus_id: "0A4DAC14187BB2DC"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "mekanism_addons"
+	group: "177A10C99EDDA376"
+	icon: {
+		id: "evolvedmekanism:alloy_creative"
+	}
+	id: "51586546E751B8E5"
+	images: [
+		{
+			height: 16.916667d
+			id: "0E5A350B42079FF9"
+			image: "kubejs:textures/gui/reforged_journal/mekanism_addons.png"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 27.241667d
+			x: 10.325d
+			y: 4.75d
+		}
+		{
+			height: 0.79d
+			id: "0AF20061B1F99D50"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 21.95d
+			x: 10.325d
+			y: -1.72d
+		}
+		{
+			height: 0.46d
+			id: "0695050ECC0F5ED3"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.9d
+			x: 5.25d
+			y: -0.02d
+		}
+		{
+			height: 0.46d
+			id: "0770A3AB95F372CF"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.22d
+			x: 11.2d
+			y: 4.0d
+		}
+		{
+			height: 0.46d
+			id: "02547BA0434FD75D"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.06d
+			x: 5.25d
+			y: 8.05d
+		}
+		{
+			height: 0.46d
+			id: "02E47A48CEA04911"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.06d
+			x: 18.85d
+			y: 9.26d
+		}
+		{
+			height: 0.305d
+			id: "0A088185AE5C81A6"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.8d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "0150F81A530F8119"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.6d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "05827CE21C5E606C"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.4d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "0DB545CEA37FBC82"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.2d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "083C959C06BFCA8A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.0d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "05099C31BAB04262"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 10.8d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "043BE8A4BCBE3E69"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 12.6d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "0F7B21D9E6FFDBEC"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.4d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "03A6112E685A6800"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 16.2d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "07EDE15695211EB9"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 18.0d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "048B54FA036386EB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 19.8d
+			y: 5.64d
+		}
+		{
+			height: 0.305d
+			id: "0C2CC2623F381F58"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 19.8d
+			y: 7.87d
+		}
+		{
+			height: 0.305d
+			id: "009119147E927F9A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 18.0d
+			y: 7.87d
+		}
+		{
+			height: 0.305d
+			id: "0041F2E26C8800EB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 16.2d
+			y: 7.87d
+		}
+		{
+			height: 0.305d
+			id: "0312D6B0169B6ECC"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.4d
+			y: 7.87d
+		}
+		{
+			height: 0.305d
+			id: "091F1474953A7198"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 12.6d
+			y: 8.16d
+		}
+		{
+			height: 0.305d
+			id: "08B59863AD7118ED"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.65d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "08801D14F110D30E"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.45d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "0FC839052AE9BA52"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.25d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "09832B68BAB0AD43"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.05d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "0395EF7324D318A3"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.25d
+			y: 3.84d
+		}
+		{
+			height: 0.305d
+			id: "0CCA490AEE59AC09"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 8.85d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "065718CFA62239FB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.7d
+			y: 9.94d
+		}
+		{
+			height: 0.305d
+			id: "0B948E7768C8539D"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.5d
+			y: 9.94d
+		}
+		{
+			height: 0.305d
+			id: "053F094E4C0671F2"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.7d
+			y: 11.69d
+		}
+		{
+			height: 0.305d
+			id: "0797ACC3111D1358"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.3d
+			y: 9.94d
+		}
+		{
+			height: 0.305d
+			id: "01F66538094FF081"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.1d
+			y: 9.94d
+		}
+		{
+			height: 0.305d
+			id: "0CAEC5D7A715E6E0"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 8.9d
+			y: 9.94d
+		}
+		{
+			height: 0.305d
+			id: "02AECE870C2647F7"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.5d
+			y: 11.69d
+		}
+		{
+			height: 0.305d
+			id: "07192F1858741FC0"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 16.2d
+			y: 11.24d
+		}
+		{
+			height: 0.305d
+			id: "09DEFC292BC1F91A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 10.6d
+			y: 11.46d
+		}
+		{
+			height: 0.305d
+			id: "0D5F0414B1873E1F"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 12.6d
+			y: 10.01d
+		}
+		{
+			height: 0.305d
+			id: "0371D8273E4A1F98"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 19.2d
+			y: 11.24d
+		}
+	]
+	order_index: 7
+	quest_links: [
+		{
+			id: "39E5FAF461463377"
+			linked_quest: "4AA150A009E904DA"
+			shape: "hexagon"
+			x: 0.0d
+			y: 4.95d
+		}
+		{
+			id: "3B9EF219979B6ED2"
+			linked_quest: "2CC2D2C475F8E758"
+			shape: "hexagon"
+			x: 8.85d
+			y: 3.15d
+		}
+		{
+			id: "0732F78E7F66D11B"
+			linked_quest: "4C2DDEECE4A71DCF"
+			shape: "hexagon"
+			x: 14.1d
+			y: 8.82d
+		}
+		{
+			id: "120F22E0A7617AC0"
+			linked_quest: "522EBE4FB2979DE4"
+			shape: "hexagon"
+			x: 15.42d
+			y: 8.82d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["4AA150A009E904DA"]
+			icon: {
+				id: "mekanism:configuration_card"
+			}
+			id: "0A4DAC14187BB2DC"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "49E48F32093D492E"
+				type: "checkmark"
+			}]
+			x: 1.8d
+			y: 4.95d
+		}
+		{
+			dependencies: ["0A4DAC14187BB2DC"]
+			id: "44ECA669092DED20"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2B729971D9203F99"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "255156B2DD04D4AE"
+				item: { count: 1, id: "evolvedmekanism:alloyer" }
+				type: "item"
+			}]
+			x: 3.6d
+			y: 4.95d
+		}
+		{
+			dependencies: ["44ECA669092DED20"]
+			id: "644B3650E0AD26E8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59AF558110E531D9"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "364F09CAE83499D8"
+				item: { count: 1, id: "evolvedmekanism:alloy_hypercharged" }
+				type: "item"
+			}]
+			x: 5.4d
+			y: 4.95d
+		}
+		{
+			dependencies: ["644B3650E0AD26E8"]
+			id: "4943C9F155E6CDBA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13A41989F65BA08F"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2078E4591BB893F0"
+				item: { count: 1, id: "evolvedmekanism:overclocked_control_circuit" }
+				type: "item"
+			}]
+			x: 7.2d
+			y: 4.95d
+		}
+		{
+			dependencies: [
+				"4943C9F155E6CDBA"
+				"2CC2D2C475F8E758"
+			]
+			id: "627BB42EF937B2B9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A9A3D53AC9E8302"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "0275DA862E603DA9"
+				item: { count: 1, id: "evolvedmekanism:alloy_subatomic" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.95d
+		}
+		{
+			dependencies: ["627BB42EF937B2B9"]
+			id: "40D3FBC12C06A71D"
+			rewards: [{
+				id: "6B03CE6A7059C425"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4C03DD11C222E1A4"
+				item: { count: 1, id: "evolvedmekanism:quantum_control_circuit" }
+				type: "item"
+			}]
+			x: 10.8d
+			y: 4.95d
+		}
+		{
+			dependencies: ["40D3FBC12C06A71D"]
+			id: "4BEE0A53C937AD6C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "687AAC32A3F55F56"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "36297A34D9A1DB00"
+					item: { count: 1, id: "evolvedmekanism:apt_casing" }
+					type: "item"
+				}
+				{
+					id: "159F115CFC469189"
+					item: { count: 1, id: "evolvedmekanism:apt_port" }
+					type: "item"
+				}
+			]
+			x: 12.6d
+			y: 4.95d
+		}
+		{
+			dependencies: ["4BEE0A53C937AD6C"]
+			id: "1F472F5F6740817B"
+			rewards: [{
+				id: "4A5C6D8B92067272"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "061D0AFCD41432A2"
+				item: { count: 1, id: "evolvedmekanism:ingot_better_gold" }
+				type: "item"
+			}]
+			x: 14.4d
+			y: 4.95d
+		}
+		{
+			dependencies: ["1F472F5F6740817B"]
+			id: "40DDFF296B0FCA62"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "625760CB582D1359"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "2588D11FE2910E6E"
+				item: { count: 1, id: "evolvedmekanism:alloy_singular" }
+				type: "item"
+			}]
+			x: 16.2d
+			y: 4.95d
+		}
+		{
+			dependencies: ["40DDFF296B0FCA62"]
+			id: "3385657613C91D3D"
+			rewards: [{
+				id: "7654199B16A2F9FA"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "11C2B15F18A73F6C"
+				item: { count: 1, id: "evolvedmekanism:dense_control_circuit" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.95d
+		}
+		{
+			dependencies: ["3385657613C91D3D"]
+			id: "6B834A57D3217823"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "064E3B375A0265E7"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "45962B6F71E93DA0"
+				item: { count: 1, id: "evolvedmekanism:chemixer" }
+				type: "item"
+			}]
+			x: 19.8d
+			y: 4.95d
+		}
+		{
+			dependencies: ["6B834A57D3217823"]
+			id: "27566BB5CA696957"
+			rewards: [{
+				id: "17160FC0C1ACCC17"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1ED7B52E3B835C02"
+				item: { count: 1, id: "evolvedmekanism:ingot_plaslitherite" }
+				type: "item"
+			}]
+			x: 19.8d
+			y: 7.18d
+		}
+		{
+			dependencies: ["27566BB5CA696957"]
+			id: "35D19B206851B4DF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4E04C6313CCEAF16"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "6AE0511D6ECFEDDB"
+				item: { count: 1, id: "evolvedmekanism:alloy_exoversal" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 7.18d
+		}
+		{
+			dependencies: ["35D19B206851B4DF"]
+			id: "4AFBC0F066E562EA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "462D983311C4E82A"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "44D2BB8CDDC92D30"
+				item: { count: 1, id: "evolvedmekanism:multiversal_control_circuit" }
+				type: "item"
+			}]
+			x: 16.2d
+			y: 7.18d
+		}
+		{
+			dependencies: [
+				"4AFBC0F066E562EA"
+				"4C2DDEECE4A71DCF"
+				"522EBE4FB2979DE4"
+			]
+			icon: {
+				id: "evolvedmekanism:alloy_creative"
+			}
+			id: "2827D8D6E7C80B41"
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "15D00FDCEA39A919"
+				type: "checkmark"
+			}]
+			x: 14.4d
+			y: 7.18d
+		}
+		{
+			dependencies: ["2827D8D6E7C80B41"]
+			id: "200660CD5562B8F8"
+			rewards: [{
+				id: "6F01AA15555B3882"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				count: 4L
+				id: "3A5E06D73AC55348"
+				item: { count: 1, id: "evolvedmekanism:alloy_creative" }
+				type: "item"
+			}]
+			x: 12.6d
+			y: 7.18d
+		}
+		{
+			dependencies: ["0A4DAC14187BB2DC"]
+			id: "39E3DBE58FE2617F"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A268BF20C71E56B"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "2C5D6EBD67566AF4"
+				item: { count: 1, id: "mekanismengineering:alloy_forge" }
+				type: "item"
+			}]
+			x: 1.65d
+			y: 1.3d
+		}
+		{
+			dependencies: ["39E3DBE58FE2617F"]
+			id: "0EE6A00AC26BAC05"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DA47541CDD5401C"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "61FFE74C0EAB06BA"
+				item: { count: 1, id: "mekanismengineering:circuit_forge" }
+				type: "item"
+			}]
+			x: 3.45d
+			y: 1.3d
+		}
+		{
+			dependencies: ["0EE6A00AC26BAC05"]
+			id: "61C02BB74AB9F81A"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32790CE909E08A76"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "71F21249CC063C14"
+					item: { count: 1, id: "mekanismengineering:basic_alloy_forge_factory" }
+					type: "item"
+				}
+				{
+					id: "336CABB45223AFFD"
+					item: { count: 1, id: "mekanismengineering:basic_circuit_forge_factory" }
+					type: "item"
+				}
+			]
+			x: 5.25d
+			y: 1.3d
+		}
+		{
+			dependencies: ["61C02BB74AB9F81A"]
+			id: "229D110B91B8A8D4"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F5710A17118B2EF"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "649CF327C580976D"
+					item: { count: 1, id: "mekanismengineering:ultimate_alloy_forge_factory" }
+					type: "item"
+				}
+				{
+					id: "3ED4CEF35562330E"
+					item: { count: 1, id: "mekanismengineering:ultimate_circuit_forge_factory" }
+					type: "item"
+				}
+			]
+			x: 7.05d
+			y: 1.3d
+		}
+		{
+			dependencies: ["61C02BB74AB9F81A"]
+			id: "3C3CF781F9BE4994"
+			optional: true
+			rewards: [{
+				id: "0A6600C46394401F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "05F19293897621CD"
+				item: { count: 1, id: "mekanismengineering:precision_logistical_distributor" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 3.15d
+		}
+		{
+			dependencies: ["229D110B91B8A8D4"]
+			id: "13A10DC454EBEB36"
+			optional: true
+			rewards: [{
+				id: "519C545E4D98BA3A"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4DD7F4255399418B"
+				item: { count: 1, id: "mekanismengineering:basic_quantum_energy_receiver" }
+				type: "item"
+			}]
+			x: 8.85d
+			y: 1.3d
+		}
+		{
+			dependencies: ["0A4DAC14187BB2DC"]
+			id: "75E83F621842EB4F"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15C39D49F4015916"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "08CF77B6701E4ED9"
+				item: { count: 1, id: "mekmm:cnc_stamper" }
+				type: "item"
+			}]
+			x: 1.7d
+			y: 9.25d
+		}
+		{
+			dependencies: ["75E83F621842EB4F"]
+			id: "6CFB790F224CF9B0"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C48627DBF6AB482"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "0E4EF61DD2FAF0BB"
+				item: { count: 1, id: "mekmm:presser" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.25d
+		}
+		{
+			dependencies: ["75E83F621842EB4F"]
+			id: "460A4DC655A511B7"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64C2696A607CD722"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5F50048EC49927DE"
+					item: { count: 1, id: "mekmm:cnc_lathe" }
+					type: "item"
+				}
+				{
+					id: "2E17DBB2E7A003A7"
+					item: { count: 1, id: "mekmm:cnc_rolling_mill" }
+					type: "item"
+				}
+			]
+			x: 1.7d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6CFB790F224CF9B0"]
+			id: "05AE4CBE4E27C458"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F6FA11D61EA323D"
+				table_id: 7197061527498167330L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "7956D167EFBECF3F"
+				item: { count: 1, id: "mekmm:basic_oxidizing_factory" }
+				type: "item"
+			}]
+			x: 5.3d
+			y: 9.25d
+		}
+		{
+			dependencies: ["05AE4CBE4E27C458"]
+			id: "71D557987EF51709"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36A77F0F10024F6C"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "3B8B6602EC25D298"
+				item: { count: 1, id: "mekmm:basic_crystallizing_factory" }
+				type: "item"
+			}]
+			x: 7.1d
+			y: 9.25d
+		}
+		{
+			dependencies: ["71D557987EF51709"]
+			id: "4727B75CA77EE91C"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A821477A2568BD6"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7AEE29B744AF063A"
+					item: { count: 1, id: "mekmm:ultimate_oxidizing_factory" }
+					type: "item"
+				}
+				{
+					id: "70A7E090E589D738"
+					item: { count: 1, id: "mekmm:ultimate_crystallizing_factory" }
+					type: "item"
+				}
+			]
+			x: 8.9d
+			y: 9.25d
+		}
+		{
+			dependencies: ["460A4DC655A511B7"]
+			id: "4FD0B3E277D03EA6"
+			optional: true
+			rewards: [{
+				id: "3E4591CD805816D7"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "022F7E5B3F2ACA98"
+				item: { count: 1, id: "mekmm:ambient_gas_collector" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4AFBC0F066E562EA"]
+			id: "3BC64B60A5ABE3A1"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30DF9761DDC41E61"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "3725F1F0F5D636AD"
+				item: { count: 1, id: "evolvedmekanism:multiversal_alloying_factory" }
+				type: "item"
+			}]
+			x: 16.2d
+			y: 10.55d
+		}
+		{
+			dependencies: [
+				"4727B75CA77EE91C"
+				"4AFBC0F066E562EA"
+			]
+			id: "00E82E816BD24909"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EB1779B7D243DE7"
+				table_id: 828648695550174606L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "7FBFB05A1BA901F9"
+				item: { count: 1, id: "mekmm:multiversal_crystallizing_factory" }
+				type: "item"
+			}]
+			x: 10.6d
+			y: 10.77d
+		}
+		{
+			dependencies: ["200660CD5562B8F8"]
+			id: "73F5D1C8E806B56E"
+			optional: true
+			rewards: [{
+				id: "22BA92B1EEEF8319"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				count: 2L
+				id: "5341A54F3CF3DCD8"
+				item: { count: 1, id: "evolvedmekanism:creative_control_circuit" }
+				type: "item"
+			}]
+			x: 12.6d
+			y: 9.32d
+		}
+		{
+			dependencies: [
+				"73F5D1C8E806B56E"
+				"3BC64B60A5ABE3A1"
+			]
+			id: "7E3A0B330289D7D3"
+			optional: true
+			rewards: [{
+				id: "0C594E1F86664842"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "59A9848CE495B7DF"
+				item: { count: 1, id: "evolvedmekanism:creative_alloying_factory" }
+				type: "item"
+			}]
+			x: 19.2d
+			y: 10.55d
+		}
+	]
+}

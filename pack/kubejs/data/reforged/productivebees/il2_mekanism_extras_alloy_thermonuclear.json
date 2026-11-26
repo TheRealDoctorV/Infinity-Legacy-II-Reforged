@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#fa3546",
+  "secondaryColor": "#ffd9bb",
+  "flowerItem": "mekanism_extras:alloy_thermonuclear",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_mekanism_extras_alloy_thermonuclear",
+  "tertiaryColor": "#ffd9bb",
+  "particleColor": "#fa3546",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_mekanism_extras_alloy_thermonuclear.geo.json"
+}

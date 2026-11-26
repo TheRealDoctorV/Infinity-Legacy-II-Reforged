@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:polarizer",
+  "eu": 32,
+  "duration": 200,
+  "item_inputs": [
+    {
+      "item": "minformax:quantum_ingot",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "minformax:quantum_foam",
+      "amount": 1
+    }
+  ]
+}

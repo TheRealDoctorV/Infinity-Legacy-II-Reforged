@@ -1,0 +1,36 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "justdirethings:eclipsealloy_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "justdirethings:eclipsealloy_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "justdirethings:eclipsealloy_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "justdirethings:eclipsealloy_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:eclipse_alloy_seeds",
+    "count": 1
+  }
+}

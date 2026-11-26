@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#d61b23",
+  "secondaryColor": "#ff9870",
+  "flowerBlock": "evolvedmekanism:block_refined_redstone",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_ingot_refined_redstone",
+  "tertiaryColor": "#ff9870",
+  "particleColor": "#d61b23",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_ingot_refined_redstone.geo.json"
+}

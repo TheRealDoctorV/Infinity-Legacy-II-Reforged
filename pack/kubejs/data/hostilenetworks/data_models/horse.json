@@ -1,0 +1,28 @@
+{
+  "entity": "minecraft:horse",
+  "variants": [
+    "minecraft:donkey",
+    "minecraft:mule"
+  ],
+  "name": {
+    "translate": "entity.minecraft.horse"
+  },
+  "name_color": "#411D0B",
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 64,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.horse",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:leather",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="reforged_mfm"
+version="1.0.1"
+displayName="IL2:Reforged MFM Automation"
+authors="TheRealDoctorV"
+description='''Inventory-driven Foam extraction for MinforMax Eternal Generators and an Amanita Infusion Controller using Thaumaturge's native altar. Compatible with ordinary item pipes and hoppers.'''
+[[mixins]]
+config="reforged_mfm.mixins.json"
+[[dependencies.reforged_mfm]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforged_mfm]]
+modId="thaumaturge"
+type="required"
+versionRange="[1.1.0]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforged_mfm]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforged_mfm]]
+modId="minformax"
+type="required"
+versionRange="[4.0.0,4.1.0)"
+ordering="AFTER"
+side="BOTH"

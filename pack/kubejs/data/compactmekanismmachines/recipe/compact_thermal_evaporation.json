@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "bcb",
+    "zba"
+  ],
+  "key": {
+    "a": {
+      "item": "mekanism:thermal_evaporation_block"
+    },
+    "b": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "c": {
+      "item": "mekanism:thermal_evaporation_controller"
+    },
+    "z": {
+      "item": "mekanism:advanced_control_circuit"
+    }
+  },
+  "result": {
+    "id": "compactmekanismmachines:compact_thermal_evaporation",
+    "count": 1
+  }
+}

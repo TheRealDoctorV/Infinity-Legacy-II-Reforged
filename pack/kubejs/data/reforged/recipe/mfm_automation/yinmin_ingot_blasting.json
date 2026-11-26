@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:blast_furnace",
+  "eu": 64,
+  "duration": 200,
+  "item_inputs": [
+    {
+      "item": "allthecompressed:lapis_block_2x",
+      "amount": 16
+    },
+    {
+      "item": "minformax:quantum_ingot",
+      "amount": 16
+    },
+    {
+      "item": "minformax:frozen_crystal",
+      "amount": 4
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "minformax:yinmin_ingot",
+      "amount": 5
+    }
+  ]
+}

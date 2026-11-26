@@ -1,0 +1,33 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "tag": "c:gems/amethyst"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "arip:calibration"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

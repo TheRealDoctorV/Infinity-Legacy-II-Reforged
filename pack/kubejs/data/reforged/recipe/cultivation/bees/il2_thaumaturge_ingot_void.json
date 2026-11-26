@@ -1,0 +1,45 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "reagent": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_thaumaturge_ingot_thaumium"
+      }
+    },
+    "type": "productivebees:component",
+    "items": "productivebees:spawn_egg_configurable_bee"
+  },
+  "pedestalItems": [
+    {
+      "item": "thaumaturge:metal_void"
+    },
+    {
+      "item": "thaumaturge:metal_void"
+    },
+    {
+      "item": "thaumaturge:metal_void"
+    },
+    {
+      "item": "reforged:stabilized_apiary_matrix"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    }
+  ],
+  "keepNbtOfReagent": false,
+  "sourceCost": 10000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_thaumaturge_ingot_void"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

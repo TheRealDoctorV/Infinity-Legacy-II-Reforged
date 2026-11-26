@@ -1,0 +1,1321 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "tacz_workshop"
+	group: "745EAB66C4653929"
+	icon: {
+		id: "tacz:gun_smith_table"
+	}
+	id: "177BD9B81022FEDB"
+	images: [
+		{
+			height: 19.016667d
+			id: "0542C7BBEB514930"
+			image: "kubejs:textures/gui/reforged_journal/tacz_workshop.png"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 24.616667d
+			x: 9.35d
+			y: 5.8d
+		}
+		{
+			height: 0.79d
+			id: "0CC72E576E1B1CF6"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 19.7d
+			x: 9.35d
+			y: -1.57d
+		}
+		{
+			height: 0.46d
+			id: "02A163ED612FDFA7"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.64d
+			x: 4.0d
+			y: -0.15d
+		}
+		{
+			height: 0.46d
+			id: "0169457AAC81CBA3"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 7.09d
+			x: 13.9d
+			y: -0.15d
+		}
+		{
+			height: 0.46d
+			id: "06F540635D72F717"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.32d
+			x: 3.25d
+			y: 6.7d
+		}
+		{
+			height: 0.46d
+			id: "06641E03AD0DE161"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.77d
+			x: 7.45d
+			y: 9.4d
+		}
+		{
+			height: 0.46d
+			id: "032DD5FF2BF3B168"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.48d
+			x: 15.75d
+			y: 9.65d
+		}
+		{
+			height: 0.305d
+			id: "0C0118CF810609E4"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 0.0d
+			y: 5.34d
+		}
+		{
+			height: 0.305d
+			id: "046DF1D021DFB60C"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.85d
+			y: 5.34d
+		}
+		{
+			height: 0.305d
+			id: "068685A7AB03E4E1"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.85d
+			y: 3.64d
+		}
+		{
+			height: 0.305d
+			id: "0DFCF460036B7978"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.85d
+			y: 8.49d
+		}
+		{
+			height: 0.305d
+			id: "0EE3F6669E8F0F45"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.7d
+			y: 5.34d
+		}
+		{
+			height: 0.305d
+			id: "08D87E720BFF0181"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 5.34d
+		}
+		{
+			height: 0.305d
+			id: "05958886B280C1E0"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.4d
+			y: 5.34d
+		}
+		{
+			height: 0.305d
+			id: "0C20F6DA1D55854C"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.25d
+			y: 5.34d
+		}
+		{
+			height: 0.305d
+			id: "062FE7746501C4B0"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.7d
+			y: 8.49d
+		}
+		{
+			height: 0.305d
+			id: "03D919CD45DB6303"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 8.49d
+		}
+		{
+			height: 0.305d
+			id: "0572D9997DBDACBB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.4d
+			y: 8.49d
+		}
+		{
+			height: 0.305d
+			id: "0E0FCA77FB9FC255"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 7.04d
+		}
+		{
+			height: 0.305d
+			id: "0C88C76210924C88"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.85d
+			y: 1.94d
+		}
+		{
+			height: 0.305d
+			id: "0DAB30E702FE7418"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.7d
+			y: 1.94d
+		}
+		{
+			height: 0.305d
+			id: "0DDA88B337A91300"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.85d
+			y: 11.49d
+		}
+		{
+			height: 0.305d
+			id: "020614031AA48FAD"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.7d
+			y: 11.49d
+		}
+		{
+			height: 0.305d
+			id: "036AD625A45A92BF"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.7d
+			y: 13.54d
+		}
+		{
+			height: 0.305d
+			id: "0A1146DF7B140A3B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 11.49d
+		}
+		{
+			height: 0.305d
+			id: "02C3BD712C0A4D19"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 13.54d
+		}
+		{
+			height: 0.305d
+			id: "012BE4213B3EF9FD"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.4d
+			y: 11.49d
+		}
+		{
+			height: 0.305d
+			id: "04495A764693FFE7"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.25d
+			y: 11.49d
+		}
+		{
+			height: 0.305d
+			id: "061C472963C702EC"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.5d
+			y: 7.14d
+		}
+		{
+			height: 0.305d
+			id: "0846F6D58D52F64F"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 1.94d
+		}
+		{
+			height: 0.305d
+			id: "0D8EDCE6834322A6"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.4d
+			y: 1.94d
+		}
+		{
+			height: 0.305d
+			id: "06E271C025AC76E5"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.25d
+			y: 1.94d
+		}
+		{
+			height: 0.305d
+			id: "0308A4CFBDCF015B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.1d
+			y: 1.94d
+		}
+		{
+			height: 0.305d
+			id: "0D44E861B5E64DCE"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.4d
+			y: 3.79d
+		}
+		{
+			height: 0.305d
+			id: "0B8A94FD65BB6A67"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.25d
+			y: 3.79d
+		}
+		{
+			height: 0.305d
+			id: "083FFCBD89EB55A9"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.1d
+			y: 3.79d
+		}
+		{
+			height: 0.305d
+			id: "0D10960378FA2ADD"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.25d
+			y: 8.49d
+		}
+		{
+			height: 0.305d
+			id: "07188874714FF5AD"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.1d
+			y: 11.49d
+		}
+		{
+			height: 0.305d
+			id: "0B6D823E7DE6FD6E"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 13.05d
+			y: 11.89d
+		}
+		{
+			height: 0.305d
+			id: "085F80EDF76CBAD3"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 15.1d
+			y: 11.89d
+		}
+		{
+			height: 0.305d
+			id: "0B1A4F68813FFE83"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 17.15d
+			y: 11.89d
+		}
+	]
+	order_index: 8
+	quest_links: [{
+		id: "1740E3613CD30452"
+		linked_quest: "5D343A8BA24FA327"
+		shape: "hexagon"
+		x: 0.0d
+		y: 10.8d
+	}]
+	quests: [
+		{
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "0EA64C36B8FB1988"
+			shape: "gear"
+			tasks: [{
+				id: "7BF40F56CAAEE7DC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.65d
+		}
+		{
+			dependencies: ["0EA64C36B8FB1988"]
+			id: "294BCC36A8A5CAA4"
+			rewards: [{
+				id: "193C9C28E4A6A32E"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7BD4A99E5FF41FD2"
+				item: { count: 1, id: "tacz:gun_smith_table" }
+				type: "item"
+			}]
+			x: 1.85d
+			y: 4.65d
+		}
+		{
+			dependencies: ["294BCC36A8A5CAA4"]
+			id: "2F3F65789115764A"
+			rewards: [{
+				id: "49DC85E604F99B44"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1619F573195357A8"
+				item: { components: { "minecraft:custom_data": { BlockId: "tacz:ammo_workbench" } }, count: 1, id: "tacz:workbench_a" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.85d
+			y: 2.95d
+		}
+		{
+			dependencies: ["294BCC36A8A5CAA4"]
+			id: "40A48B34C5977645"
+			rewards: [{
+				id: "26312FCC71FF7E87"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7EC0ACC7E56728CB"
+				item: { components: { "minecraft:custom_data": { BlockId: "tacz:attachment_workbench" } }, count: 1, id: "tacz:workbench_c" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.85d
+			y: 7.8d
+		}
+		{
+			dependencies: ["294BCC36A8A5CAA4"]
+			id: "51579B71ABF1C835"
+			rewards: [{
+				id: "0E5683C86F75102B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "6F90E770998AAF49"
+				item: { components: { "minecraft:custom_data": { GunId: "tacz:glock_17" } }, count: 1, id: "tacz:modern_kinetic_gun" }
+				type: "item"
+			}]
+			x: 3.7d
+			y: 4.65d
+		}
+		{
+			dependencies: [
+				"2F3F65789115764A"
+				"51579B71ABF1C835"
+			]
+			id: "5CC3213D3258F12D"
+			rewards: [{
+				id: "6553C05B03C66F9C"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "2F6123AE3E374816"
+				item: { components: { "minecraft:custom_data": { AmmoId: "tacz:9mm" }, "minecraft:max_stack_size": 60 }, count: 1, id: "tacz:ammo" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 4.65d
+		}
+		{
+			dependencies: [
+				"51579B71ABF1C835"
+				"5CC3213D3258F12D"
+			]
+			id: "025DC11ABF791636"
+			rewards: [{
+				id: "7CAA51FF1A33A2AD"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1E9B75A07E737E06"
+				item: { count: 1, id: "tacz:target" }
+				type: "item"
+			}]
+			x: 7.4d
+			y: 4.65d
+		}
+		{
+			dependencies: ["025DC11ABF791636"]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "4B348E4ADA3AEA05"
+			rewards: [{
+				id: "5008AE25EBC0ECCC"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "60F3A3841B4BA4C6"
+				type: "checkmark"
+			}]
+			x: 9.25d
+			y: 4.65d
+		}
+		{
+			dependencies: [
+				"40A48B34C5977645"
+				"51579B71ABF1C835"
+			]
+			id: "4E67FD770817D7EB"
+			rewards: [{
+				id: "768F18752A649E1D"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "08AD0F49DBA60D74"
+				item: { components: { "minecraft:custom_data": { AttachmentId: "tacz:sight_t2" } }, count: 1, id: "tacz:attachment" }
+				type: "item"
+			}]
+			x: 3.7d
+			y: 7.8d
+		}
+		{
+			dependencies: ["4E67FD770817D7EB"]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "3A980A7F71229CCF"
+			rewards: [{
+				id: "65C6931DA4F297A7"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "5C5F6ED2A0E0BD19"
+				type: "checkmark"
+			}]
+			x: 5.55d
+			y: 7.8d
+		}
+		{
+			dependencies: ["3A980A7F71229CCF"]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "190106B6B3FD51A7"
+			optional: true
+			rewards: [{
+				id: "24E3B6AFB8DD8FA4"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "467DC1FBFEFB692D"
+				type: "checkmark"
+			}]
+			x: 7.4d
+			y: 7.8d
+		}
+		{
+			dependencies: ["5CC3213D3258F12D"]
+			id: "52DCC0C85BEE754F"
+			optional: true
+			rewards: [{
+				id: "14A9C0E23445B6FA"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "5EADD0F43406E323"
+				item: { count: 1, id: "tacz:ammo_storage" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 6.35d
+		}
+		{
+			dependencies: ["0EA64C36B8FB1988"]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "4276CE8AF9B00A78"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "7F9390B5DA89BC3F"
+				type: "checkmark"
+			}]
+			x: 1.85d
+			y: 1.25d
+		}
+		{
+			dependencies: ["51579B71ABF1C835"]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "1424122353DC7E48"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "73573ACBDDA5CA85"
+				type: "checkmark"
+			}]
+			x: 3.7d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"4B348E4ADA3AEA05"
+				"5D343A8BA24FA327"
+			]
+			id: "6E84BC54F3E9D7C9"
+			rewards: [{
+				id: "48C5DFEAC0F50948"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "21EA25560F5D6233"
+					item: { count: 1, id: "appliedtacz:gun_smith_table" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5FEFA1AFFDBB0B2F"
+					item: { count: 1, id: "appliedtacz:ammo_workbench" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "05165AEC6F0EF07E"
+					item: { count: 1, id: "appliedtacz:attachment_workbench" }
+					type: "item"
+				}
+			]
+			x: 1.85d
+			y: 10.8d
+		}
+		{
+			dependencies: ["6E84BC54F3E9D7C9"]
+			id: "29E4F518265D03FE"
+			rewards: [{
+				id: "0AEB5AE128DB3C5F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "65CFB84658B5D3E4"
+				item: { count: 1, id: "appliedtacz:tacz_pattern_encoding_terminal" }
+				type: "item"
+			}]
+			x: 3.7d
+			y: 10.8d
+		}
+		{
+			dependencies: ["29E4F518265D03FE"]
+			id: "47DEFCC6EA7D3398"
+			rewards: [{
+				id: "11C00FCBD122D9DF"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "00AC08273194F05C"
+				item: { count: 1, id: "appliedtacz:tacz_assembler_gun" }
+				type: "item"
+			}]
+			x: 3.7d
+			y: 12.85d
+		}
+		{
+			dependencies: ["29E4F518265D03FE"]
+			id: "675013AE3A89258D"
+			rewards: [{
+				id: "5B200622A61EDBC0"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "09D3C7D9DA40845F"
+				item: { count: 1, id: "appliedtacz:tacz_assembler_ammo" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 10.8d
+		}
+		{
+			dependencies: ["29E4F518265D03FE"]
+			id: "5E2039540E341008"
+			rewards: [{
+				id: "5A3C1FA1F2860DEE"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "467FA15FCBF4E5BB"
+				item: { count: 1, id: "appliedtacz:tacz_assembler_attachment" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 12.85d
+		}
+		{
+			dependencies: ["675013AE3A89258D"]
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "10DB20A1FF0971F6"
+			rewards: [{
+				id: "47CB47640B9A89C8"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "097DB63F5A642642"
+				type: "checkmark"
+			}]
+			x: 7.4d
+			y: 10.8d
+		}
+		{
+			dependencies: ["10DB20A1FF0971F6"]
+			id: "3C8B96099F012280"
+			optional: true
+			rewards: [{
+				id: "7D75088F6E1DA767"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1F8F7F07827A64AC"
+				item: { count: 1, id: "appliedtacz:extended_tacz_assembler_ammo" }
+				type: "item"
+			}]
+			x: 9.25d
+			y: 10.8d
+		}
+		{
+			dependencies: ["4B348E4ADA3AEA05"]
+			id: "10ADEBCCEB0F999F"
+			optional: true
+			rewards: [{
+				id: "35DC4B1E9248E334"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1AB4C64E669C4CAB"
+				item: { count: 1, id: "tacz:gun_display_case" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.45d
+		}
+		{
+			dependencies: ["1424122353DC7E48"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tacz:gun_smith_table"
+			}
+			id: "76D837BAF0661FFF"
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "128539113751A0AD"
+				type: "checkmark"
+			}]
+			x: 5.55d
+			y: 1.25d
+		}
+		{
+			dependencies: ["76D837BAF0661FFF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						GunId: "expanded_arsenal:ppk"
+					}
+				}
+				id: "tacz:modern_kinetic_gun"
+			}
+			id: "2AB914A8DB732804"
+			optional: true
+			rewards: [{
+				id: "1EFBA7BBF86ABB60"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				icon: {
+					components: {
+						"minecraft:custom_data": {
+							GunId: "expanded_arsenal:ppk"
+						}
+					}
+					id: "tacz:modern_kinetic_gun"
+				}
+				id: "36E8A94091155A89"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:custom(iliitacz/GunId=expanded_arsenal:ppk)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.4d
+			y: 1.25d
+		}
+		{
+			dependencies: ["76D837BAF0661FFF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						GunId: "expanded_arsenal:mp5k"
+					}
+				}
+				id: "tacz:modern_kinetic_gun"
+			}
+			id: "37A11AD1D4FA378B"
+			optional: true
+			rewards: [{
+				id: "4DEADF001A463BCC"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				icon: {
+					components: {
+						"minecraft:custom_data": {
+							GunId: "expanded_arsenal:mp5k"
+						}
+					}
+					id: "tacz:modern_kinetic_gun"
+				}
+				id: "07464C54859C8446"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:custom(iliitacz/GunId=expanded_arsenal:mp5k)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["76D837BAF0661FFF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						GunId: "expanded_arsenal:m1895"
+					}
+				}
+				id: "tacz:modern_kinetic_gun"
+			}
+			id: "186C24CDB3CBADC2"
+			optional: true
+			rewards: [{
+				id: "6AB849FFC7D97464"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				icon: {
+					components: {
+						"minecraft:custom_data": {
+							GunId: "expanded_arsenal:m1895"
+						}
+					}
+					id: "tacz:modern_kinetic_gun"
+				}
+				id: "42C16902BBDF4743"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:custom(iliitacz/GunId=expanded_arsenal:m1895)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 11.1d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"2AB914A8DB732804"
+				"2F3F65789115764A"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						AmmoId: "ea:32acp"
+					}
+					"minecraft:max_stack_size": 60
+				}
+				id: "tacz:ammo"
+			}
+			id: "087CD22F2B7DCEBB"
+			optional: true
+			rewards: [{
+				id: "4FD9C5D815BC40F8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				icon: {
+					components: {
+						"minecraft:custom_data": {
+							AmmoId: "ea:32acp"
+						}
+						"minecraft:max_stack_size": 60
+					}
+					id: "tacz:ammo"
+				}
+				id: "4278BDA25613FDD3"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:custom(iliitacz/AmmoId=ea:32acp)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 7.4d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"37A11AD1D4FA378B"
+				"2F3F65789115764A"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						AmmoId: "tacz:9mm"
+					}
+					"minecraft:max_stack_size": 60
+				}
+				id: "tacz:ammo"
+			}
+			id: "666E37C4DE0B5F23"
+			optional: true
+			rewards: [{
+				id: "3029FEC68D2BD499"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				icon: {
+					components: {
+						"minecraft:custom_data": {
+							AmmoId: "tacz:9mm"
+						}
+						"minecraft:max_stack_size": 60
+					}
+					id: "tacz:ammo"
+				}
+				id: "11DEF83AC40A5463"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:custom(iliitacz/AmmoId=tacz:9mm)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 9.25d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"186C24CDB3CBADC2"
+				"2F3F65789115764A"
+			]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						AmmoId: "expanded_arsenal:762r"
+					}
+					"minecraft:max_stack_size": 60
+				}
+				id: "tacz:ammo"
+			}
+			id: "0373FAAF7C148995"
+			optional: true
+			rewards: [{
+				id: "28F65CAE5A3612D0"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				icon: {
+					components: {
+						"minecraft:custom_data": {
+							AmmoId: "expanded_arsenal:762r"
+						}
+						"minecraft:max_stack_size": 60
+					}
+					id: "tacz:ammo"
+				}
+				id: "700D8931D5BDC239"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:custom(iliitacz/AmmoId=expanded_arsenal:762r)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 11.1d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"76D837BAF0661FFF"
+				"3A980A7F71229CCF"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tacz:target"
+			}
+			id: "5D38FDE610C707F5"
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "75EBB6728B3A5C83"
+				type: "checkmark"
+			}]
+			x: 9.25d
+			y: 7.8d
+		}
+		{
+			dependencies: [
+				"087CD22F2B7DCEBB"
+				"10DB20A1FF0971F6"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "appliedtacz:tacz_assembler_ammo"
+			}
+			id: "335A98D282807C83"
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "59D03EA8FC01BC8D"
+				type: "checkmark"
+			}]
+			x: 11.1d
+			y: 10.8d
+		}
+		{
+			dependencies: ["4B348E4ADA3AEA05"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_helmet"
+			}
+			id: "39FFED7A54101695"
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "3D5E8CAE4062AD1E"
+				type: "checkmark"
+			}]
+			x: 13.05d
+			y: 11.2d
+		}
+		{
+			dependencies: ["39FFED7A54101695"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "73F63768A1900602"
+			optional: true
+			rewards: [{
+				id: "53A1EE2AAE6EB8C8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				entity: "tacz_bandits:bandit"
+				id: "45A884178526B348"
+				type: "kill"
+				value: 1L
+			}]
+			x: 15.1d
+			y: 11.2d
+		}
+		{
+			dependencies: ["73F63768A1900602"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "08EB602C2868AE3A"
+			optional: true
+			rewards: [{
+				id: "737935BF4FAA37A9"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			tasks: [{
+				entity: "tacz_bandits:bandit"
+				id: "6C8F89080EE8AB26"
+				type: "kill"
+				value: 5L
+			}]
+			x: 17.15d
+			y: 11.2d
+		}
+	]
+}

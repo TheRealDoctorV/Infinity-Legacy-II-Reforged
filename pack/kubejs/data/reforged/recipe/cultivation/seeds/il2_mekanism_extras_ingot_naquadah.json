@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 400,
+  "eu": 64,
+  "item_inputs": [
+    {
+      "item": "mekanism_extras:block_naquadah",
+      "amount": 4
+    },
+    {
+      "item": "reforged:luminescent_seed_core",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mysticalagriculture:il2_mekanism_extras_ingot_naquadah_seeds",
+      "amount": 1
+    }
+  ]
+}

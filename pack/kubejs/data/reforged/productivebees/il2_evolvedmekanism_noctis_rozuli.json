@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#eb329d",
+  "secondaryColor": "#ffbce8",
+  "flowerBlock": "evolvedmekanism:block_noctis_rozuli",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_noctis_rozuli",
+  "tertiaryColor": "#ffbce8",
+  "particleColor": "#eb329d",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_noctis_rozuli.geo.json"
+}

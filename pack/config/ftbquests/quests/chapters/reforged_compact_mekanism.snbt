@@ -1,0 +1,385 @@
+{
+	autofocus_id: "6EB024912D912AAD"
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "reforged_compact_mekanism"
+	group: "177A10C99EDDA376"
+	icon: {
+		id: "compactmekanismmachinesplus:compact_fusion_reactor"
+	}
+	id: "1FBF5EB8E8E26418"
+	images: [
+		{
+			height: 0.8d
+			id: "58F3AB10795F6831"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.0d
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			height: 0.4d
+			id: "7563EA47B76C9998"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.0d
+			x: 6.0d
+			y: -1.1d
+		}
+		{
+			height: 0.4d
+			id: "11F8370242C7E0B0"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.0d
+			x: 6.0d
+			y: 1.6d
+		}
+		{
+			height: 0.4d
+			id: "696A8545B7E96473"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.0d
+			x: 6.0d
+			y: 4.7d
+		}
+		{
+			height: 0.4d
+			id: "4E9E138F533C0044"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 15.0d
+			x: 6.0d
+			y: 8.1d
+		}
+		{
+			height: 0.36d
+			id: "3EF49A841B132A74"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 16.0d
+			x: 6.0d
+			y: 13.5d
+		}
+	]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0498A578D0EC3254"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mekanism:configuration_card"
+			}
+			id: "6EB024912D912AAD"
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "1732F5B3EEA63E61"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6EB024912D912AAD"]
+			id: "0DF072AFB2AFFCC2"
+			rewards: [{
+				id: "45925301E12CBF1B"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "79F47C7DD8597C71"
+				item: { count: 1, id: "compactmekanismmachines:compact_thermal_evaporation" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0DF072AFB2AFFCC2"]
+			id: "22654D67A4F389C9"
+			rewards: [{
+				id: "44E8451E94698688"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				consume_items: false
+				id: "318F46E21D114521"
+				item: { count: 1, id: "compactmekanismmachinesplus:compact_fusion_reactor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["22654D67A4F389C9"]
+			id: "498D7ACBF2956B3A"
+			rewards: [{
+				id: "669571B648161535"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D617BFBEBD39EA3"
+				item: { count: 1, id: "compactmekanismmachinesplus:compact_sps" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6EB024912D912AAD"]
+			hide_dependency_lines: true
+			id: "219673A33D71B44E"
+			rewards: [{
+				id: "09351311E7E4BE4B"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				consume_items: false
+				id: "6E650C81267A7BD9"
+				item: { count: 1, id: "compactmekanismmachines:compact_fission_reactor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["219673A33D71B44E"]
+			id: "271821A4B05B291C"
+			rewards: [{
+				id: "5E7CB401F33E8857"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1D9BA785E47CEF80"
+				item: { count: 1, id: "compactmekanismmachines:compact_industrial_turbine" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["271821A4B05B291C"]
+			id: "1965E3CAD412A4BF"
+			rewards: [{
+				id: "765B6D5D0A08AA3C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1CCB3CB5397E7281"
+				item: { count: 1, id: "compactmekanismmachinesplus:compact_thermoelectric_boiler" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6EB024912D912AAD"]
+			hide_dependency_lines: true
+			id: "474D81386F2E768D"
+			rewards: [{
+				id: "386A800772C6C962"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1E71D2CBA363ABBB"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x2" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["474D81386F2E768D"]
+			id: "0693C2A8032431DE"
+			rewards: [{
+				id: "3B54E7D7757C9857"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0E7B707CE553180A"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x8" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0693C2A8032431DE"]
+			id: "480A1BEA5E47757B"
+			rewards: [{
+				id: "671119781DFF1E43"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "635655DE5CF88975"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x32" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["480A1BEA5E47757B"]
+			id: "262D5A4EE3C3D6D4"
+			rewards: [{
+				id: "1587CC52D626AE07"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "4020F0D70B2522F7"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x128" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["262D5A4EE3C3D6D4"]
+			id: "2AA79A809EC00451"
+			rewards: [{
+				id: "6B20278D4ED435BD"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "0B0D2F37B4EA700F"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x512" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2AA79A809EC00451"]
+			id: "5BF70250F26D9087"
+			rewards: [{
+				id: "14EFC7A44309B9E9"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "657CF6AE1C21CD76"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x2048" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5BF70250F26D9087"]
+			id: "7EF2D09A62B50BFC"
+			rewards: [{
+				id: "195A1D0D2BC9440F"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "29D5154E32E14161"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x8192" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7EF2D09A62B50BFC"]
+			id: "693332FC38A2585F"
+			rewards: [{
+				id: "6B48A189717A1EDD"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "00CFE1F11A6906D8"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x32768" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["693332FC38A2585F"]
+			id: "60824DAA956A824D"
+			rewards: [{
+				id: "53961FDEE99C2D1B"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "2F2725A6D4B5434C"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x131072" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["60824DAA956A824D"]
+			id: "35A8EEE5996D6D87"
+			rewards: [{
+				id: "7FC07DB3EC4E23C5"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "1D8730A22C8505DB"
+				item: { count: 1, id: "compactmekanismmachines:compressed_wind_generator_x532480" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+	]
+}

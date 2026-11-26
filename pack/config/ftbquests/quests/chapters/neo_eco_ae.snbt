@@ -1,0 +1,1008 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "neo_eco_ae"
+	group: "177A10C99EDDA376"
+	icon: {
+		id: "neoecoae:crafting_system_l4"
+	}
+	id: "3897B21EE6C93D1F"
+	images: [
+		{
+			height: 16.333333d
+			id: "006E6FAF9C7EF41D"
+			image: "kubejs:textures/gui/reforged_journal/neo_eco_ae.png"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 20.766667d
+			x: 7.7d
+			y: 4.55d
+		}
+		{
+			height: 0.79d
+			id: "02A8A8118AEDD4FE"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 16.4d
+			x: 7.7d
+			y: -1.67d
+		}
+		{
+			height: 0.46d
+			id: "0AE5068506335FEA"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.48d
+			x: 2.15d
+			y: 0.0d
+		}
+		{
+			height: 0.46d
+			id: "0DCE3E61264A90BA"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.64d
+			x: 10.6d
+			y: -0.02d
+		}
+		{
+			height: 0.46d
+			id: "0DE9B3C06E4F7053"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.35d
+			x: 10.6d
+			y: 2.82d
+		}
+		{
+			height: 0.46d
+			id: "075089A7D610696F"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.51d
+			x: 10.6d
+			y: 7.36d
+		}
+		{
+			height: 0.305d
+			id: "01259E4B6C3DA177"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.573333d
+			y: 2.19d
+		}
+		{
+			height: 0.305d
+			id: "063E911AE514BA27"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.146667d
+			y: 2.19d
+		}
+		{
+			height: 0.305d
+			id: "04AB53CD909B9655"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.573333d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "00406062E73AE555"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 3.146667d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "0BF55FEC42FB99FB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 4.72d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "0D9C432E56844344"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 4.72d
+			y: 6.34d
+		}
+		{
+			height: 0.305d
+			id: "063E66A46E2D2D53"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 4.72d
+			y: 8.34d
+		}
+		{
+			height: 0.305d
+			id: "0C5C27492090099B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 6.8d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "014055CB5871C86A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 8.7d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "02F772AF64C8A230"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 10.6d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "06A6AC1EF1D23D7B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 12.5d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "0C489FB2BF305A23"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.4d
+			y: 1.99d
+		}
+		{
+			height: 0.305d
+			id: "062E7EFDF70239BD"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 6.8d
+			y: 4.61d
+		}
+		{
+			height: 0.305d
+			id: "03A87A18D0BF3D73"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.333333d
+			y: 4.61d
+		}
+		{
+			height: 0.305d
+			id: "0B895883A726DC2C"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.866667d
+			y: 4.61d
+		}
+		{
+			height: 0.305d
+			id: "0BA245EFCE5432EE"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.4d
+			y: 4.61d
+		}
+		{
+			height: 0.305d
+			id: "045D20F5292E38AB"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 6.8d
+			y: 6.39d
+		}
+		{
+			height: 0.305d
+			id: "03ADFCA160C571D4"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.333333d
+			y: 6.39d
+		}
+		{
+			height: 0.305d
+			id: "00C0E2D7583089A6"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.866667d
+			y: 6.39d
+		}
+		{
+			height: 0.305d
+			id: "0AE73336B42D8DBC"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.4d
+			y: 6.39d
+		}
+		{
+			height: 0.305d
+			id: "0A73AC4A8DB46C70"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 6.8d
+			y: 9.37d
+		}
+		{
+			height: 0.305d
+			id: "08CB3BF05C316379"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.333333d
+			y: 9.37d
+		}
+		{
+			height: 0.305d
+			id: "0417FEB166021759"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.866667d
+			y: 9.37d
+		}
+		{
+			height: 0.305d
+			id: "051E71CD8D449C30"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 14.4d
+			y: 9.37d
+		}
+		{
+			height: 0.305d
+			id: "07809152DB812B80"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 4.72d
+			y: 10.99d
+		}
+		{
+			height: 0.305d
+			id: "0491C92C0D79BAE9"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 6.62d
+			y: 10.99d
+		}
+	]
+	order_index: 2
+	quest_links: [{
+		id: "065BD1775007522E"
+		linked_quest: "5D343A8BA24FA327"
+		shape: "hexagon"
+		x: 0.0d
+		y: 1.5d
+	}]
+	quests: [
+		{
+			dependencies: ["5D343A8BA24FA327"]
+			icon: {
+				id: "neoecoae:crafting_system_l4"
+			}
+			id: "479D70C9213F23AC"
+			shape: "gear"
+			tasks: [{
+				id: "4DDF6749BEB5440D"
+				type: "checkmark"
+			}]
+			x: 1.573333d
+			y: 1.5d
+		}
+		{
+			dependencies: ["479D70C9213F23AC"]
+			id: "5DE5186DAA866001"
+			rewards: [{
+				id: "0CC8CE7D0230B39B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "44A248114DC66AFF"
+					item: { count: 1, id: "neoecoae:energized_crystal" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0C79D37B4056E792"
+					item: { count: 1, id: "neoecoae:energized_fluix_crystal" }
+					type: "item"
+				}
+			]
+			x: 3.146667d
+			y: 1.5d
+		}
+		{
+			dependencies: ["479D70C9213F23AC"]
+			id: "0798E1418C6930EF"
+			rewards: [{
+				id: "24F51A490A348BB7"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "3D54AF64F1F3D760"
+					item: { count: 1, id: "neoecoae:aluminum_alloy_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1C584500BF278976"
+					item: { count: 1, id: "neoecoae:black_tungsten_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 1.573333d
+			y: 3.55d
+		}
+		{
+			dependencies: ["5DE5186DAA866001"]
+			id: "5274E815E32FED6D"
+			rewards: [{
+				id: "7224F460EBC3BA83"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "7EA58817910CD371"
+					item: { count: 1, id: "neoecoae:crystal_matrix" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0320472745862E0E"
+					item: { count: 1, id: "neoecoae:energized_superconductive_ingot" }
+					type: "item"
+				}
+			]
+			x: 3.146667d
+			y: 3.55d
+		}
+		{
+			dependencies: ["5274E815E32FED6D"]
+			id: "38FC5E37987E39CD"
+			rewards: [{
+				id: "54CB8A431ED23364"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "10D6661758931BED"
+				item: { count: 1, id: "neoecoae:superconducting_processor" }
+				type: "item"
+			}]
+			x: 4.72d
+			y: 3.55d
+		}
+		{
+			dependencies: [
+				"38FC5E37987E39CD"
+				"0798E1418C6930EF"
+			]
+			id: "3BAFE11CCE6CA937"
+			rewards: [{
+				id: "205F5EEEDF5EDFF7"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "0B456E334F66FA39"
+				item: { count: 1, id: "neoecoae:integrated_working_station" }
+				type: "item"
+			}]
+			x: 4.72d
+			y: 5.65d
+		}
+		{
+			dependencies: ["3BAFE11CCE6CA937"]
+			id: "39FA07EB0578D0BF"
+			optional: true
+			rewards: [{
+				id: "7210BB2C346BB8E2"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "39D41E39BD9E3EAC"
+				item: { count: 1, id: "neoecoae:cryotheum_solution_bucket" }
+				type: "item"
+			}]
+			x: 4.72d
+			y: 7.65d
+		}
+		{
+			dependencies: ["3BAFE11CCE6CA937"]
+			id: "301BAF8469814BAA"
+			rewards: [{
+				id: "4B18A0605BCC4B61"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "184481207FC8E7EE"
+				item: { count: 1, id: "neoecoae:crafting_system_l4" }
+				type: "item"
+			}]
+			x: 6.8d
+			y: 1.3d
+		}
+		{
+			dependencies: ["301BAF8469814BAA"]
+			id: "04510F05A2B4ACA0"
+			rewards: [{
+				id: "4F47F1BAF6FD1C13"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "7FF6B30F66582C67"
+					item: { count: 1, id: "neoecoae:crafting_worker" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "24EFFA76C605A815"
+					item: { count: 1, id: "neoecoae:crafting_pattern_bus" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "66B69BCF8D019C60"
+					item: { count: 1, id: "neoecoae:crafting_interface" }
+					type: "item"
+				}
+			]
+			x: 8.7d
+			y: 1.3d
+		}
+		{
+			dependencies: ["04510F05A2B4ACA0"]
+			icon: {
+				id: "neoecoae:crafting_system_l4"
+			}
+			id: "79461F6F60B6AA6B"
+			rewards: [{
+				id: "24144CEDE9D5C387"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "619659990AA1FC2B"
+				type: "checkmark"
+			}]
+			x: 10.6d
+			y: 1.3d
+		}
+		{
+			dependencies: ["79461F6F60B6AA6B"]
+			id: "49EB52A7C39C7773"
+			optional: true
+			rewards: [{
+				id: "64AB06063E4EA92B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "59EABB6F07ED6A6A"
+				item: { count: 1, id: "neoecoae:crafting_system_l6" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.3d
+		}
+		{
+			dependencies: ["49EB52A7C39C7773"]
+			id: "5F745B5728B4CFCF"
+			optional: true
+			rewards: [{
+				id: "2849A561C2045D42"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "73D54E8417D47D14"
+				item: { count: 1, id: "neoecoae:crafting_system_l9" }
+				type: "item"
+			}]
+			x: 14.4d
+			y: 1.3d
+		}
+		{
+			dependencies: ["3BAFE11CCE6CA937"]
+			id: "6ADCE67BE6D4F583"
+			rewards: [{
+				id: "6E8BF508CA8DFFA4"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "5639115F77F9E987"
+				item: { count: 1, id: "neoecoae:storage_system_l4" }
+				type: "item"
+			}]
+			x: 6.8d
+			y: 3.92d
+		}
+		{
+			dependencies: ["6ADCE67BE6D4F583"]
+			id: "64108BDBCC60C38E"
+			rewards: [{
+				id: "2BCDE62AE97D0417"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "20A95D5C8DE7006A"
+					item: { count: 1, id: "neoecoae:eco_drive" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "369E452961521D86"
+					item: { count: 1, id: "neoecoae:storage_interface" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "435985565B1DAFEC"
+					item: { count: 1, id: "neoecoae:eco_item_storage_cell_16m" }
+					type: "item"
+				}
+			]
+			x: 9.333333d
+			y: 3.92d
+		}
+		{
+			dependencies: ["64108BDBCC60C38E"]
+			id: "2CB71F62AE53E2B6"
+			optional: true
+			rewards: [{
+				id: "09182F4666B70E0D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "1CF38705118AA3EA"
+				item: { count: 1, id: "neoecoae:storage_system_l6" }
+				type: "item"
+			}]
+			x: 11.866667d
+			y: 3.92d
+		}
+		{
+			dependencies: ["2CB71F62AE53E2B6"]
+			id: "73437ED7AE7D321E"
+			optional: true
+			rewards: [{
+				id: "3F1A28B74DAFCD1E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "3B2CBBF7E620E94B"
+				item: { count: 1, id: "neoecoae:storage_system_l9" }
+				type: "item"
+			}]
+			x: 14.4d
+			y: 3.92d
+		}
+		{
+			dependencies: ["64108BDBCC60C38E"]
+			id: "5E01485E1F126DB0"
+			optional: true
+			rewards: [{
+				id: "6A7F23B091131340"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "3E417F6E12331089"
+				item: { count: 1, id: "neoecoae:eco_chemical_storage_cell_16m" }
+				type: "item"
+			}]
+			x: 6.8d
+			y: 5.7d
+		}
+		{
+			dependencies: ["2CB71F62AE53E2B6"]
+			id: "4032368DDBF99CAE"
+			optional: true
+			rewards: [{
+				id: "7A54E3749D5C858F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "59439099A9938019"
+				item: { count: 1, id: "neoecoae:eco_item_storage_cell_64m" }
+				type: "item"
+			}]
+			x: 9.333333d
+			y: 5.7d
+		}
+		{
+			dependencies: ["73437ED7AE7D321E"]
+			id: "29EC630E3ED73BB0"
+			optional: true
+			rewards: [{
+				id: "199DFBE2AD4F598B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "3538048DC40DA0D5"
+				item: { count: 1, id: "neoecoae:eco_item_storage_cell_256m" }
+				type: "item"
+			}]
+			x: 11.866667d
+			y: 5.7d
+		}
+		{
+			dependencies: ["29EC630E3ED73BB0"]
+			id: "4E4B7BAD6F5F74EC"
+			optional: true
+			rewards: [{
+				id: "5B05C6BE3FAD90B6"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "71691B8835E75BE9"
+				item: { count: 1, id: "neoecoae:eco_infinite_cell_component" }
+				type: "item"
+			}]
+			x: 14.4d
+			y: 5.7d
+		}
+		{
+			dependencies: ["3BAFE11CCE6CA937"]
+			id: "788D5138D87F7461"
+			rewards: [{
+				id: "4B02717A9C36C9B1"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7FE03FC5006113AA"
+				item: { count: 1, id: "neoecoae:computation_system_l4" }
+				type: "item"
+			}]
+			x: 6.8d
+			y: 8.68d
+		}
+		{
+			dependencies: ["788D5138D87F7461"]
+			id: "4322A1A7322EF9DD"
+			rewards: [{
+				id: "73A3C7271210B9AC"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "06A84AC27040D788"
+					item: { count: 1, id: "neoecoae:computation_drive" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7ED7E68CCA87A7B3"
+					item: { count: 1, id: "neoecoae:eco_computation_cell_l4" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "581B10B893E6C5A1"
+					item: { count: 1, id: "neoecoae:computation_threading_core_l4" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "333BB4C09660A09D"
+					item: { count: 1, id: "neoecoae:computation_interface" }
+					type: "item"
+				}
+			]
+			x: 9.333333d
+			y: 8.68d
+		}
+		{
+			dependencies: ["4322A1A7322EF9DD"]
+			id: "72AE201A16CDDBAC"
+			optional: true
+			rewards: [{
+				id: "4E3DC48737F59719"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7A2120AB750A4651"
+				item: { count: 1, id: "neoecoae:computation_system_l6" }
+				type: "item"
+			}]
+			x: 11.866667d
+			y: 8.68d
+		}
+		{
+			dependencies: ["72AE201A16CDDBAC"]
+			id: "04C68A51B1396F59"
+			optional: true
+			rewards: [{
+				id: "422ED7DBC57D2E7E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "65A126E2DD2552FE"
+				item: { count: 1, id: "neoecoae:computation_system_l9" }
+				type: "item"
+			}]
+			x: 14.4d
+			y: 8.68d
+		}
+		{
+			dependencies: [
+				"3BAFE11CCE6CA937"
+				"39FA07EB0578D0BF"
+			]
+			id: "16008561E23430F0"
+			optional: true
+			rewards: [{
+				id: "50A4A0BE22AA68EE"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "1E7A46E49EED7D83"
+					item: { count: 1, id: "neoecoae:large_integrated_working_station_casing" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6F6C267C22AF687C"
+					item: { count: 1, id: "neoecoae:large_integrated_working_station_interface" }
+					type: "item"
+				}
+			]
+			x: 4.72d
+			y: 10.3d
+		}
+		{
+			dependencies: ["16008561E23430F0"]
+			id: "3E0150A16AAB2A9F"
+			optional: true
+			rewards: [{
+				id: "72D1D865FA8D6C5F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [
+				{
+					consume_items: false
+					id: "575BC8AD34C73FDF"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_extendedae" }
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "56C0FBF25DE8FA65"
+					item: { count: 1, id: "neoecoae:integrated_working_station_module_advanced_ae" }
+					type: "item"
+				}
+			]
+			x: 6.62d
+			y: 10.3d
+		}
+	]
+}

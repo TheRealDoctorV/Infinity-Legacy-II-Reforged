@@ -1,0 +1,39 @@
+{
+  "type": "pneumaticcraft:pressure_chamber",
+  "inputs": [
+    {
+      "item": "neoecoae:black_tungsten_alloy_block",
+      "count": 3
+    },
+    {
+      "item": "reforged:stabilized_apiary_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_neoecoae_aluminum_alloy_ingot"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "mekanism:alloy_reinforced",
+      "count": 2
+    }
+  ],
+  "pressure": 4.5,
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_neoecoae_black_tungsten_alloy_ingot"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ]
+}

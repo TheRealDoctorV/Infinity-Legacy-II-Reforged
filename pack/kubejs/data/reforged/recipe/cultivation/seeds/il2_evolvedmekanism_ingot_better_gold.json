@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "superheated",
+  "ingredients": [
+    {
+      "item": "evolvedmekanism:block_better_gold"
+    },
+    {
+      "item": "evolvedmekanism:block_better_gold"
+    },
+    {
+      "item": "evolvedmekanism:block_better_gold"
+    },
+    {
+      "item": "evolvedmekanism:block_better_gold"
+    },
+    {
+      "item": "reforged:luminescent_seed_core"
+    }
+  ],
+  "results": [
+    {
+      "id": "mysticalagriculture:il2_evolvedmekanism_ingot_better_gold_seeds",
+      "count": 1
+    }
+  ]
+}

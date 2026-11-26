@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_celestech_aleacion_iridio_essence"
+    }
+  },
+  "result": {
+    "id": "celestech:aleacion_iridio",
+    "count": 1
+  }
+}

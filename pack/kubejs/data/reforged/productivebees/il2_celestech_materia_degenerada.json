@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#a1c8fc",
+  "secondaryColor": "#eff9ff",
+  "flowerItem": "celestech:materia_degenerada",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_materia_degenerada",
+  "tertiaryColor": "#eff9ff",
+  "particleColor": "#a1c8fc",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_materia_degenerada.geo.json"
+}

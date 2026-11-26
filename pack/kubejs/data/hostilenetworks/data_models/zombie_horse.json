@@ -1,0 +1,26 @@
+{
+  "entity": "minecraft:zombie_horse",
+  "variants": [],
+  "name": {
+    "translate": "entity.minecraft.zombie_horse"
+  },
+  "sim_cost": 160,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.zombie_horse",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 64
+    },
+    {
+      "id": "reliquary:zombie_heart",
+      "count": 4
+    }
+  ],
+  "name_color": "#406C40"
+}

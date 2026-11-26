@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#6b7941",
+  "secondaryColor": "#cbd988",
+  "flowerBlock": "mekanism_extras:block_naquadah",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_mekanism_extras_ingot_naquadah",
+  "tertiaryColor": "#cbd988",
+  "particleColor": "#6b7941",
+  "renderer": "thicc",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_mekanism_extras_ingot_naquadah.geo.json"
+}

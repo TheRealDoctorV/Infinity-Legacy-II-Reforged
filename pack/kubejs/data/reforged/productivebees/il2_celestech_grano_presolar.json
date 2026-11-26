@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#51b4ac",
+  "secondaryColor": "#e1f8e9",
+  "flowerItem": "celestech:grano_presolar",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_grano_presolar",
+  "tertiaryColor": "#e1f8e9",
+  "particleColor": "#51b4ac",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_grano_presolar.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

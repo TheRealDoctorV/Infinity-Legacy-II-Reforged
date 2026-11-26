@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#ffd12f",
+  "secondaryColor": "#fff5ba",
+  "flowerBlock": "evolvedmekanism:block_better_gold",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_ingot_better_gold",
+  "tertiaryColor": "#fff5ba",
+  "particleColor": "#ffd12f",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_ingot_better_gold.geo.json"
+}

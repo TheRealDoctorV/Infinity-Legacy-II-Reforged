@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "mystianapiary:upgrade_centrifuge_t1"
+    },
+    "H": {
+      "item": "productivebees:heated_centrifuge"
+    },
+    "Q": {
+      "item": "minformax:quantum_foam"
+    }
+  },
+  "pattern": [
+    "QHQ",
+    "HCH",
+    "QHQ"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystianapiary:upgrade_centrifuge_t2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#966958",
+  "secondaryColor": "#ddbaa2",
+  "flowerItem": "celestech:hierro_nucleo",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_hierro_nucleo",
+  "tertiaryColor": "#ddbaa2",
+  "particleColor": "#966958",
+  "renderer": "thicc",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_hierro_nucleo.geo.json"
+}

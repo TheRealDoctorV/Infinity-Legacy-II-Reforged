@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:arrow" }
+  ],
+  "result": {
+    "id": "hunting_dimension_reforged:hunting_dimension",
+    "count": 1
+  }
+}

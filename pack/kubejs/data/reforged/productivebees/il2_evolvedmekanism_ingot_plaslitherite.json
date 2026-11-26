@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#778d8c",
+  "secondaryColor": "#dce3d9",
+  "flowerBlock": "evolvedmekanism:block_plaslitherite",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_ingot_plaslitherite",
+  "tertiaryColor": "#dce3d9",
+  "particleColor": "#778d8c",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_ingot_plaslitherite.geo.json"
+}

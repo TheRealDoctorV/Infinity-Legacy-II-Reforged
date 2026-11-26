@@ -1,0 +1,27 @@
+{
+  "type": "tacz:gun_smith_table_crafting",
+  "materials": [
+    {
+      "item": {
+        "type": "tacz:nbt",
+        "items": [
+          "tacz:attachment"
+        ],
+        "nbt": "{AttachmentId:\"asos:sight_eotech_hhs6_hdl\"}",
+        "partial": true
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "asos:sight_eotech_hhs6_hdl_nozoom",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_items": [
+    {
+      "ingredient": {
+        "item": "neoecoae:energized_fluix_crystal_block"
+      },
+      "amount": 4
+    },
+    {
+      "ingredient": {
+        "item": "reforged:luminescent_seed_core"
+      },
+      "amount": 1
+    }
+  ],
+  "output": {
+    "id": "mysticalagriculture:il2_neoecoae_energized_fluix_crystal_seeds",
+    "count": 1
+  }
+}

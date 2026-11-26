@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#249bef",
+  "secondaryColor": "#b0edff",
+  "flowerBlock": "neoecoae:energized_crystal_block",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_neoecoae_energized_crystal",
+  "tertiaryColor": "#b0edff",
+  "particleColor": "#249bef",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_neoecoae_energized_crystal.geo.json"
+}

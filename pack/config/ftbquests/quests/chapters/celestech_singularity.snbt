@@ -1,0 +1,4173 @@
+{
+	autofocus_id: "5B24402B0D5B45CA"
+	default_hide_dependency_lines: true
+	default_quest_shape: "hexagon"
+	filename: "celestech_singularity"
+	group: "7E1C15C2487E9BE4"
+	icon: {
+		id: "celestech:motor_penrose"
+	}
+	id: "3D6802A4F24C616A"
+	images: [
+		{
+			alpha: 197
+			color: 1852014
+			height: 13.965d
+			id: "2FC7139A396ECF33"
+			image: "#1C426E"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.511667d
+			x: 2.805d
+			y: 6.505d
+		}
+		{
+			alpha: 238
+			color: 1654631
+			height: 0.84d
+			id: "747C74FBE4056F3D"
+			image: "#193F67"
+			order: -18
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.511667d
+			x: 2.805d
+			y: 0.88d
+		}
+		{
+			alpha: 125
+			color: 7379650
+			height: 0.102667d
+			id: "39BBE19D5308A46B"
+			image: "#709AC2"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.511667d
+			x: 2.805d
+			y: 0.52d
+		}
+		{
+			alpha: 125
+			color: 7379650
+			height: 13.965d
+			id: "48C7F0C5D4557D77"
+			image: "#709AC2"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.102667d
+			x: 7.31d
+			y: 6.505d
+		}
+		{
+			alpha: 125
+			color: 7379650
+			height: 0.102667d
+			id: "5028737AF1F143CF"
+			image: "#709AC2"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.511667d
+			x: 2.805d
+			y: 12.49d
+		}
+		{
+			alpha: 125
+			color: 7379650
+			height: 13.965d
+			id: "631F9F41B19D6899"
+			image: "#709AC2"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.102667d
+			x: -1.7d
+			y: 6.505d
+		}
+		{
+			alpha: 197
+			color: 5516401
+			height: 17.255d
+			id: "466F6C6BE0771238"
+			image: "#542C71"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.056667d
+			x: 11.86d
+			y: 5.095d
+		}
+		{
+			alpha: 238
+			color: 5842541
+			height: 0.84d
+			id: "337F28BEEDBA4CB6"
+			image: "#59266D"
+			order: -18
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.056667d
+			x: 11.86d
+			y: -1.94d
+		}
+		{
+			alpha: 125
+			color: 10845118
+			height: 0.102667d
+			id: "565591C4F9F8CF76"
+			image: "#A57BBE"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.056667d
+			x: 11.86d
+			y: -2.3d
+		}
+		{
+			alpha: 125
+			color: 10845118
+			height: 17.255d
+			id: "5A78A2497D87B77B"
+			image: "#A57BBE"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.102667d
+			x: 16.17d
+			y: 5.095d
+		}
+		{
+			alpha: 125
+			color: 10845118
+			height: 0.102667d
+			id: "3A9D9D671D8EE009"
+			image: "#A57BBE"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 10.056667d
+			x: 11.86d
+			y: 12.49d
+		}
+		{
+			alpha: 125
+			color: 10845118
+			height: 17.255d
+			id: "71CB41DCA93FA238"
+			image: "#A57BBE"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.102667d
+			x: 7.55d
+			y: 5.095d
+		}
+		{
+			alpha: 197
+			color: 7356431
+			height: 4.503333d
+			id: "48EBD36C43E44717"
+			image: "#70400F"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.046667d
+			x: 19.5d
+			y: 4.05d
+		}
+		{
+			alpha: 238
+			color: 6830346
+			height: 0.84d
+			id: "0C6C1D54AFC734FD"
+			image: "#68390A"
+			order: -18
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.046667d
+			x: 19.5d
+			y: 2.48d
+		}
+		{
+			alpha: 125
+			color: 12223813
+			height: 0.102667d
+			id: "4320B98659146A83"
+			image: "#BA8545"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.046667d
+			x: 19.5d
+			y: 2.12d
+		}
+		{
+			alpha: 125
+			color: 12223813
+			height: 4.503333d
+			id: "593B4259994B1544"
+			image: "#BA8545"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.102667d
+			x: 22.52d
+			y: 4.05d
+		}
+		{
+			alpha: 125
+			color: 12223813
+			height: 0.102667d
+			id: "6F5DF4826B418715"
+			image: "#BA8545"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.046667d
+			x: 19.5d
+			y: 5.98d
+		}
+		{
+			alpha: 125
+			color: 12223813
+			height: 4.503333d
+			id: "73086C1EBE21C39A"
+			image: "#BA8545"
+			order: -17
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.102667d
+			x: 16.48d
+			y: 4.05d
+		}
+		{
+			height: 26.7575d
+			id: "2C75FD43EB20E3B0"
+			image: "#0D1020"
+			order: -50
+			position_locked: 1b
+			rotation: 0.0d
+			width: 28.875d
+			x: 10.395d
+			y: 2.0955d
+		}
+		{
+			height: 0.2156d
+			id: "458747287E8C7AEB"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 10.3922d
+			y: 8.8975d
+		}
+		{
+			height: 0.1001d
+			id: "03E70470E9B8102E"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 10.1999d
+			y: 6.1667d
+		}
+		{
+			height: 0.1001d
+			id: "4F3CE18FE5554B03"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 10.9589d
+			y: 8.3266d
+		}
+		{
+			height: 0.1001d
+			id: "18B196C0683552F9"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: -0.3148d
+			y: 0.7732d
+		}
+		{
+			height: 0.1001d
+			id: "7BDD9834AC872E17"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 21.9884d
+			y: -2.2881d
+		}
+		{
+			height: 0.2156d
+			id: "0F0427EE6819A5F3"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 2.3276d
+			y: 4.3987d
+		}
+		{
+			height: 0.1001d
+			id: "01D15D7408D4465B"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 5.0814d
+			y: 6.4601d
+		}
+		{
+			height: 0.1001d
+			id: "48A3E71AC11648D4"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 9.8626d
+			y: 6.3323d
+		}
+		{
+			height: 0.1001d
+			id: "77ADD4361E3D39A4"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 22.0681d
+			y: -0.1214d
+		}
+		{
+			height: 0.1001d
+			id: "52F704C95BF32E0D"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 6.4355d
+			y: -2.3072d
+		}
+		{
+			height: 0.2156d
+			id: "7FB0DB45C7016619"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 0.0173d
+			y: 7.3125d
+		}
+		{
+			height: 0.1001d
+			id: "43D70414F6CAB0A4"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: -0.6086d
+			y: 7.9805d
+		}
+		{
+			height: 0.1001d
+			id: "0F829345E7D715D0"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 3.4689d
+			y: 12.2441d
+		}
+		{
+			height: 0.1001d
+			id: "31ADC30CD49D3B1B"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 0.823d
+			y: 8.147d
+		}
+		{
+			height: 0.1001d
+			id: "7F912C58ED684899"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 0.9496d
+			y: 1.6751d
+		}
+		{
+			height: 0.1001d
+			id: "780D792C31B42011"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 14.3286d
+			y: 6.9332d
+		}
+		{
+			height: 0.2156d
+			id: "6AA54D8C2CD8B3EE"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: -0.2471d
+			y: 9.4712d
+		}
+		{
+			height: 0.1001d
+			id: "001236676FDC5FC7"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 7.4514d
+			y: 6.0171d
+		}
+		{
+			height: 0.1001d
+			id: "764CA6044611002A"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 20.4742d
+			y: 11.2387d
+		}
+		{
+			height: 0.1001d
+			id: "56BF28A6465DA5CA"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 13.3192d
+			y: 1.2011d
+		}
+		{
+			height: 0.2156d
+			id: "51825DB687094DC2"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 20.9124d
+			y: 6.0477d
+		}
+		{
+			height: 0.1001d
+			id: "284F5821B7F2E09B"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 5.6449d
+			y: 12.5083d
+		}
+		{
+			height: 0.1001d
+			id: "5B564AB097886213"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 18.4197d
+			y: -1.7854d
+		}
+		{
+			height: 0.1001d
+			id: "66659BFFA482CE69"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 15.8942d
+			y: 6.4006d
+		}
+		{
+			height: 0.2156d
+			id: "052FE92D62953B2B"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 7.2414d
+			y: 6.754d
+		}
+		{
+			height: 0.1001d
+			id: "36CB2834B7D4DD6F"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 4.545d
+			y: 3.5291d
+		}
+		{
+			height: 0.1001d
+			id: "566BF241B4CB471E"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 10.3959d
+			y: 10.2961d
+		}
+		{
+			height: 0.1001d
+			id: "49CA82D09A7CC727"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 10.4615d
+			y: -1.9416d
+		}
+		{
+			height: 0.1001d
+			id: "317719481FBE9FCC"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 14.6584d
+			y: 11.8268d
+		}
+		{
+			height: 0.1001d
+			id: "068F5C917FA517A8"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 17.1401d
+			y: 11.1902d
+		}
+		{
+			height: 0.2156d
+			id: "70DDF419EED46C16"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 3.2816d
+			y: 12.4188d
+		}
+		{
+			height: 0.1001d
+			id: "060F4B10F5502EC1"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 6.1471d
+			y: 7.6141d
+		}
+		{
+			height: 0.1001d
+			id: "5060EB951211C079"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 18.245d
+			y: 5.9981d
+		}
+		{
+			height: 0.1001d
+			id: "4E5DA054FC23E9EB"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 12.7418d
+			y: 7.9776d
+		}
+		{
+			height: 0.2156d
+			id: "48A5D64D1619EC6D"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 5.2437d
+			y: 12.4727d
+		}
+		{
+			height: 0.1001d
+			id: "00867BCCB7BE51EE"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 18.8485d
+			y: 2.8111d
+		}
+		{
+			height: 0.1001d
+			id: "7678F9CC917FD8DF"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 2.2282d
+			y: 4.4834d
+		}
+		{
+			height: 0.1001d
+			id: "70206B7CA579DCBD"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 7.9084d
+			y: 2.3533d
+		}
+		{
+			height: 0.1001d
+			id: "19FEEFE382A483EF"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 16.2605d
+			y: 10.5628d
+		}
+		{
+			height: 0.1001d
+			id: "0BF5CC303B5E722B"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 3.3638d
+			y: -1.6586d
+		}
+		{
+			height: 0.1001d
+			id: "3063608A80E4B9FD"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 18.137d
+			y: -0.7212d
+		}
+		{
+			height: 0.2156d
+			id: "77828FC49F62999B"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 7.8919d
+			y: 7.0026d
+		}
+		{
+			height: 0.1001d
+			id: "5DBC08CC6A59228D"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: -0.2756d
+			y: 12.3517d
+		}
+		{
+			height: 0.1001d
+			id: "797CC1D03A17DB9D"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: -1.5919d
+			y: 11.6061d
+		}
+		{
+			height: 0.1001d
+			id: "10EC8B5ABD4AF0DF"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 21.7996d
+			y: 12.091d
+		}
+		{
+			height: 0.2156d
+			id: "4DEF2A4D071156C4"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.2156d
+			x: 9.9879d
+			y: 2.3945d
+		}
+		{
+			height: 0.1001d
+			id: "5860CDCAB39330D4"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 11.8887d
+			y: 12.7179d
+		}
+		{
+			height: 0.1001d
+			id: "2513DD723D4D60CD"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 5.759d
+			y: -0.9603d
+		}
+		{
+			height: 0.1001d
+			id: "19A6D3BD888E6192"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 19.525d
+			y: 3.191d
+		}
+		{
+			height: 0.1001d
+			id: "50221CE63357CBBB"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1001d
+			x: 18.0685d
+			y: 7.8236d
+		}
+		{
+			height: 0.231d
+			id: "59F46E358049C86D"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 18.48d
+			x: 10.395d
+			y: -5.082d
+		}
+		{
+			height: 0.693d
+			id: "61E719E2384C0874"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 25.795d
+			x: 10.395d
+			y: -4.257d
+		}
+		{
+			height: 0.3311d
+			id: "4E865262C7A1EAC4"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 24.255d
+			x: 10.395d
+			y: -3.465d
+		}
+		{
+			height: 0.09d
+			id: "3014D6A212E3B4FD"
+			image: "#2A5265"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 22.33d
+			x: 10.395d
+			y: -3.003d
+		}
+		{
+			height: 0.308d
+			id: "68BB9BFD367D3534"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 10.22d
+			x: 2.805d
+			y: 0.88d
+		}
+		{
+			height: 0.308d
+			id: "062C28B10812C4A9"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 9.765d
+			x: 11.86d
+			y: -1.94d
+		}
+		{
+			height: 0.308d
+			id: "13D518129547523A"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.755d
+			x: 19.5d
+			y: 2.48d
+		}
+		{
+			height: 0.3619d
+			id: "23ACD24F64EC96F6"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 0.0d
+			y: 5.28d
+		}
+		{
+			height: 0.2079d
+			id: "2A266C574897E92F"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 0.0d
+			y: 3.597d
+		}
+		{
+			height: 0.3619d
+			id: "4E06B897638F38F6"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 2.97d
+			y: 3.069d
+		}
+		{
+			height: 0.3619d
+			id: "693A06F64AFBA2F9"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 2.97d
+			y: 7.491d
+		}
+		{
+			height: 0.3619d
+			id: "4825457C3A7ACCC3"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 5.94d
+			y: 5.28d
+		}
+		{
+			height: 0.2079d
+			id: "5BDC304012E30510"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 5.94d
+			y: 3.597d
+		}
+		{
+			height: 0.3619d
+			id: "56C303AA29409045"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 8.91d
+			y: 5.28d
+		}
+		{
+			height: 0.3619d
+			id: "1AE0FA743DBF88F0"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 5.94d
+			y: 10.8075d
+		}
+		{
+			height: 0.2079d
+			id: "1125B5602C6A9368"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 5.94d
+			y: 9.1245d
+		}
+		{
+			height: 0.3619d
+			id: "3D4ECA618B365F87"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 8.91d
+			y: 0.858d
+		}
+		{
+			height: 0.2079d
+			id: "27E6B6E6922491F4"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 8.91d
+			y: -0.825d
+		}
+		{
+			height: 0.3619d
+			id: "0C80A639E9D717A7"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 8.91d
+			y: 11.913d
+		}
+		{
+			height: 0.2079d
+			id: "409680C216136F18"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 8.91d
+			y: 10.23d
+		}
+		{
+			height: 0.3619d
+			id: "0126B8E32209A39F"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 14.85d
+			y: 10.8075d
+		}
+		{
+			height: 0.2079d
+			id: "2B1A4AF151D94C70"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 14.85d
+			y: 9.1245d
+		}
+		{
+			height: 0.3619d
+			id: "47A1AEF6EAA9FFAB"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 0.0d
+			y: 11.913d
+		}
+		{
+			height: 0.1848d
+			id: "5933BFB024B92082"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.694d
+			x: 0.0d
+			y: 10.329d
+		}
+		{
+			height: 0.3619d
+			id: "7EAD03ED0A445B15"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 14.85d
+			y: 0.858d
+		}
+		{
+			height: 0.1848d
+			id: "707075B501D62F27"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.694d
+			x: 14.85d
+			y: -0.726d
+		}
+		{
+			height: 0.3619d
+			id: "75B8F8F1EDB76624"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 11.88d
+			y: 3.069d
+		}
+		{
+			height: 0.2079d
+			id: "4D052DF632CC60F9"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 11.88d
+			y: 1.386d
+		}
+		{
+			height: 0.3619d
+			id: "7227FBC79B68538E"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 11.88d
+			y: 7.491d
+		}
+		{
+			height: 0.2079d
+			id: "04C84C8BBEB0975F"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 11.88d
+			y: 5.808d
+		}
+		{
+			height: 0.3619d
+			id: "67A3253A0FE782CD"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 14.85d
+			y: 5.28d
+		}
+		{
+			height: 0.3619d
+			id: "4416D36AA734BFC1"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 17.82d
+			y: 5.28d
+		}
+		{
+			height: 0.3619d
+			id: "76AF92FBF7E892DD"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.003d
+			x: 20.79d
+			y: 5.28d
+		}
+		{
+			height: 0.2079d
+			id: "1B377761DF6AD14B"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.002d
+			x: 20.79d
+			y: 3.597d
+		}
+		{
+			height: 0.09d
+			id: "317EC3D1B67B2739"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5151d
+			x: 7.425d
+			y: 4.455d
+		}
+		{
+			height: 0.1925d
+			id: "1C8375B12167DCC5"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 8.1312d
+			y: 4.455d
+		}
+		{
+			height: 0.09d
+			id: "18F31132DFDED0F4"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5151d
+			x: 16.335d
+			y: 4.455d
+		}
+		{
+			height: 0.1925d
+			id: "050C7A238D1954E3"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 17.0412d
+			y: 4.455d
+		}
+		{
+			height: 0.09d
+			id: "45AFA249CD1967DA"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.5151d
+			x: 19.305d
+			y: 4.455d
+		}
+		{
+			height: 0.1925d
+			id: "1FA77B3869EBDEFF"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 20.0112d
+			y: 4.455d
+		}
+		{
+			height: 0.09d
+			id: "50B65DE5EC4ABB42"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 14.1075d
+			y: 4.455d
+		}
+		{
+			height: 5.2476d
+			id: "67BA73CBB721F1CD"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 13.365d
+			y: 2.2275d
+		}
+		{
+			height: 0.09d
+			id: "5B1CCEEB11F68D28"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 14.1075d
+			y: 0.0d
+		}
+		{
+			height: 0.1925d
+			id: "698DA12842244A5C"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 14.0712d
+			y: 0.0d
+		}
+		{
+			height: 0.09d
+			id: "67339D3E1DAA5A15"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 0.7425d
+			y: 4.455d
+		}
+		{
+			height: 2.745d
+			id: "4E2804B05795DDC7"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 1.485d
+			y: 3.3d
+		}
+		{
+			height: 0.09d
+			id: "1AB8F9E67AF9D82B"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 2.2275d
+			y: 2.145d
+		}
+		{
+			height: 0.1925d
+			id: "6C090988B099361D"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 2.1912d
+			y: 2.145d
+		}
+		{
+			height: 0.09d
+			id: "1AC0E7CD9FFDE328"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 3.7125d
+			y: 2.145d
+		}
+		{
+			height: 2.745d
+			id: "762FA9132840E5C9"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 4.455d
+			y: 3.3d
+		}
+		{
+			height: 0.09d
+			id: "5D37035A00161F12"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 5.1975d
+			y: 4.455d
+		}
+		{
+			height: 0.1925d
+			id: "06699EC8A2845C49"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 5.1612d
+			y: 4.455d
+		}
+		{
+			height: 0.09d
+			id: "50D74FD65C37CA16"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 9.6525d
+			y: 4.455d
+		}
+		{
+			height: 2.745d
+			id: "4C071F024E27C2B0"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 10.395d
+			y: 3.3d
+		}
+		{
+			height: 0.09d
+			id: "6938407044ADDD2F"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 11.1375d
+			y: 2.145d
+		}
+		{
+			height: 0.1925d
+			id: "639DA1FECFFEE8FB"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 11.1012d
+			y: 2.145d
+		}
+		{
+			height: 0.09d
+			id: "021D8D05D1778C57"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.975d
+			x: 12.705d
+			y: 2.145d
+		}
+		{
+			height: 1.975d
+			id: "7D5F1C3CE5EBB7B1"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 13.53d
+			y: 2.97d
+		}
+		{
+			height: 0.09d
+			id: "5EAB07CAD8A29C39"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.435d
+			x: 13.365d
+			y: 3.795d
+		}
+		{
+			height: 0.6276d
+			id: "5334EFFFE26BD00F"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 13.2d
+			y: 4.0425d
+		}
+		{
+			height: 0.09d
+			id: "18040263E56D0692"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.975d
+			x: 14.025d
+			y: 4.29d
+		}
+		{
+			height: 0.2426d
+			id: "502E1970913E33C2"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 14.85d
+			y: 4.3725d
+		}
+		{
+			height: 0.2426d
+			id: "2076E62E5CC027F8"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 0.0d
+			y: 4.3725d
+		}
+		{
+			height: 0.09d
+			id: "7BAE1FD88D3FCE0E"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 0.7425d
+			y: 4.29d
+		}
+		{
+			height: 2.745d
+			id: "1214DEAF6FC43987"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 1.485d
+			y: 5.445d
+		}
+		{
+			height: 0.09d
+			id: "412150E6B663A1EE"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 2.2275d
+			y: 6.6d
+		}
+		{
+			height: 0.1925d
+			id: "662D5B4A9601170F"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 2.1912d
+			y: 6.6d
+		}
+		{
+			height: 0.09d
+			id: "48A2A3312A0F804E"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 3.7125d
+			y: 6.6d
+		}
+		{
+			height: 2.745d
+			id: "127E2E6CC12B7F5D"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 4.455d
+			y: 5.445d
+		}
+		{
+			height: 0.09d
+			id: "164879BCA70B1BD7"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 5.1975d
+			y: 4.29d
+		}
+		{
+			height: 0.2426d
+			id: "7724EC29240F99D5"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 5.94d
+			y: 4.3725d
+		}
+		{
+			height: 0.2426d
+			id: "34493FD6FFE67C46"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 8.91d
+			y: 4.3725d
+		}
+		{
+			height: 0.09d
+			id: "7687CEC72D26832D"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 9.6525d
+			y: 4.29d
+		}
+		{
+			height: 2.745d
+			id: "501CEA63077ECA9A"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 10.395d
+			y: 5.445d
+		}
+		{
+			height: 0.09d
+			id: "41FAAE54BE24EDED"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 11.1375d
+			y: 6.6d
+		}
+		{
+			height: 0.1925d
+			id: "30591BAB3BA7C1E8"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 11.1012d
+			y: 6.6d
+		}
+		{
+			height: 0.09d
+			id: "717F1F0EB0A684D7"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 12.6225d
+			y: 6.6d
+		}
+		{
+			height: 2.5526d
+			id: "240E818A3DF8C64F"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 13.365d
+			y: 5.5275d
+		}
+		{
+			height: 0.09d
+			id: "7AFBFA46EE57BD91"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 14.1075d
+			y: 4.455d
+		}
+		{
+			height: 0.1925d
+			id: "38CF80719A32107A"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 14.0712d
+			y: 4.455d
+		}
+		{
+			height: 0.2426d
+			id: "0508848466D59435"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 14.85d
+			y: 4.3725d
+		}
+		{
+			height: 0.09d
+			id: "6E418847A48D4A4B"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 15.5925d
+			y: 4.29d
+		}
+		{
+			height: 6.5951d
+			id: "1E487B92A61FD36D"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 16.335d
+			y: 7.095d
+		}
+		{
+			height: 0.09d
+			id: "4968B211F1BB40F0"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 15.5925d
+			y: 9.9d
+		}
+		{
+			height: 0.1925d
+			id: "455C2456F0AD4E02"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 15.6288d
+			y: 9.9d
+		}
+		{
+			height: 0.2426d
+			id: "18FB5899929A9EAC"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 8.91d
+			y: -0.0825d
+		}
+		{
+			height: 0.09d
+			id: "73BE13811ABC3D46"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.9801d
+			x: 11.88d
+			y: -0.165d
+		}
+		{
+			height: 0.2426d
+			id: "67ACAD43934A0819"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 14.85d
+			y: -0.0825d
+		}
+		{
+			height: 0.2426d
+			id: "6A5A41CDE95E8742"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 2.97d
+			y: 6.6825d
+		}
+		{
+			height: 0.09d
+			id: "4BC58A95B96EB101"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 3.7125d
+			y: 6.765d
+		}
+		{
+			height: 3.7076d
+			id: "4D8066BD45DB0D32"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 4.455d
+			y: 8.3325d
+		}
+		{
+			height: 0.09d
+			id: "5C503DCA6C63447C"
+			image: "#5895A3"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 5.1975d
+			y: 9.9d
+		}
+		{
+			height: 0.1925d
+			id: "72115727E3BD85DB"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 5.1612d
+			y: 9.9d
+		}
+		{
+			height: 0.09d
+			id: "32030D84A1AFB46D"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 4.0926d
+			x: 10.6425d
+			y: 11.055d
+		}
+		{
+			height: 1.3976d
+			id: "397EE77C0C879DFA"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 12.375d
+			y: 10.4775d
+		}
+		{
+			height: 0.09d
+			id: "35F09B811E5ECB2F"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.9375d
+			x: 13.6125d
+			y: 9.9d
+		}
+		{
+			height: 0.1925d
+			id: "7A6CD5231ACCD969"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 14.0712d
+			y: 9.9d
+		}
+		{
+			height: 0.2426d
+			id: "1B39D2EF569AAC1E"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 5.94d
+			y: 4.3725d
+		}
+		{
+			height: 0.09d
+			id: "688FCC81E1037119"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 6.6825d
+			y: 4.29d
+		}
+		{
+			height: 5.0551d
+			id: "0B52E64ED3826141"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 7.425d
+			y: 2.145d
+		}
+		{
+			height: 0.09d
+			id: "22CD7937953BC19F"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 8.1675d
+			y: 0.0d
+		}
+		{
+			height: 0.1925d
+			id: "0FF74A0AB89ED81A"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 8.1312d
+			y: 0.0d
+		}
+		{
+			height: 0.09d
+			id: "7B511453FD2E360E"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 6.6825d
+			y: 4.455d
+		}
+		{
+			height: 7.75d
+			id: "023ED9E3C538A425"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.09d
+			x: 7.425d
+			y: 7.755d
+		}
+		{
+			height: 0.09d
+			id: "0E91367D5F34D1DC"
+			image: "#346773"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7826d
+			x: 8.1675d
+			y: 11.055d
+		}
+		{
+			height: 0.1925d
+			id: "2749ED9B12DA5512"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 0.1771d
+			x: 8.1312d
+			y: 11.055d
+		}
+		{
+			height: 0.2464d
+			id: "309F0EE411A22210"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 26.565d
+			x: 10.395d
+			y: 12.903d
+		}
+		{
+			height: 0.2002d
+			id: "04D4847602DB7CA2"
+			image: ""
+			order: 20
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 26.565d
+			x: 10.395d
+			y: 13.299d
+		}
+		{
+			height: 0.2156d
+			id: "2483AD1463799D27"
+			image: ""
+			order: 19
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 23.1d
+			x: 10.395d
+			y: -8.844d
+		}
+		{
+			height: 0.8855d
+			id: "5BA374CED6395CF8"
+			image: "celestech:item/circuito_cuantico"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.8855d
+			x: 4.455d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "6CCF6260D93BDF25"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.9125d
+			x: 3.498d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "37069590EFCB857B"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2194d
+			x: 3.5838d
+			y: -7.7748d
+		}
+		{
+			height: 0.09d
+			id: "7004820119D2C65D"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2194d
+			x: 3.5838d
+			y: -7.0092d
+		}
+		{
+			height: 0.09d
+			id: "78CDBA1C210E257D"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.9125d
+			x: 5.412d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "418805C8F9524AAD"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.2194d
+			x: 5.3262d
+			y: -7.7748d
+		}
+		{
+			height: 0.09d
+			id: "3C3C816F2F5437F4"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.2194d
+			x: 5.3262d
+			y: -7.0092d
+		}
+		{
+			height: 0.09d
+			id: "30726E60BA46C642"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5593d
+			x: 4.455d
+			y: -6.6528d
+		}
+		{
+			height: 0.09d
+			id: "692961F4A31DE0BE"
+			image: "#BD98F2"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2464d
+			x: 4.455d
+			y: -6.6528d
+		}
+		{
+			height: 0.2233d
+			id: "428C0D0D239BA072"
+			image: ""
+			order: 19
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.622d
+			x: 4.455d
+			y: -6.237d
+		}
+		{
+			height: 2.464d
+			id: "2A8B9E517287E9F7"
+			image: "celestech:item/corona_cuasar"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.464d
+			x: 10.395d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "75DB5B4AE22B03AA"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 2.0213d
+			x: 9.141d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "24379AF09E73626B"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2194d
+			x: 9.2268d
+			y: -8.25d
+		}
+		{
+			height: 0.09d
+			id: "3EF2C6CD11B95D91"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2194d
+			x: 9.2268d
+			y: -6.534d
+		}
+		{
+			height: 0.09d
+			id: "0D88115BC6A9C478"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 2.0213d
+			x: 11.649d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "0C08ECFD946C0769"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.2195d
+			x: 11.5632d
+			y: -8.25d
+		}
+		{
+			height: 0.09d
+			id: "4BF34961851F9056"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.2195d
+			x: 11.5632d
+			y: -6.534d
+		}
+		{
+			height: 0.09d
+			id: "09C7C05FA9C26724"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.0213d
+			x: 10.395d
+			y: -6.204d
+		}
+		{
+			height: 0.09d
+			id: "5F280340509141E5"
+			image: "#BD98F2"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2464d
+			x: 10.395d
+			y: -6.204d
+		}
+		{
+			height: 0.2233d
+			id: "24B31920CE098F6D"
+			image: ""
+			order: 19
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.622d
+			x: 10.395d
+			y: -5.9598d
+		}
+		{
+			height: 0.8855d
+			id: "1326A32808265148"
+			image: "celestech:item/celda_singularidad"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.8855d
+			x: 16.335d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "7380AE8A886ADCA1"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.9125d
+			x: 15.378d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "62C251E56277FAA2"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2195d
+			x: 15.4638d
+			y: -7.7748d
+		}
+		{
+			height: 0.09d
+			id: "753D4E050E0A5824"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2195d
+			x: 15.4638d
+			y: -7.0092d
+		}
+		{
+			height: 0.09d
+			id: "46FE3FFE013C61EB"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.9125d
+			x: 17.292d
+			y: -7.392d
+		}
+		{
+			height: 0.09d
+			id: "313BC0B55F5E1C66"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.2195d
+			x: 17.2062d
+			y: -7.7748d
+		}
+		{
+			height: 0.09d
+			id: "545AAE951D34ED09"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.2195d
+			x: 17.2062d
+			y: -7.0092d
+		}
+		{
+			height: 0.09d
+			id: "01E288CCCC087BA3"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5593d
+			x: 16.335d
+			y: -6.6528d
+		}
+		{
+			height: 0.09d
+			id: "7A9051B45781F40E"
+			image: "#BD98F2"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2464d
+			x: 16.335d
+			y: -6.6528d
+		}
+		{
+			height: 0.2233d
+			id: "14E0F96094F94820"
+			image: ""
+			order: 19
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.622d
+			x: 16.335d
+			y: -6.237d
+		}
+		{
+			height: 0.09d
+			id: "1ADF5F03CE295BC3"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 2.2523d
+			x: -1.584d
+			y: -4.257d
+		}
+		{
+			height: 0.09d
+			id: "7BEB8D098B5D75F9"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.3889d
+			x: -1.4256d
+			y: -5.214d
+		}
+		{
+			height: 0.09d
+			id: "02731D92BEA7C6F3"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1964d
+			x: -1.5081d
+			y: -4.9104d
+		}
+		{
+			height: 0.09d
+			id: "63FFC51BF4736B19"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1964d
+			x: -1.5081d
+			y: -4.6068d
+		}
+		{
+			height: 0.09d
+			id: "6C5E4EFF18613E69"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.3889d
+			x: -1.4256d
+			y: -4.3032d
+		}
+		{
+			height: 0.09d
+			id: "6EAC571BC1AFE155"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1964d
+			x: -1.5081d
+			y: -3.9996d
+		}
+		{
+			height: 0.09d
+			id: "6BC1B52F89EC267B"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1964d
+			x: -1.5081d
+			y: -3.696d
+		}
+		{
+			height: 0.09d
+			id: "06186F1259094C9D"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.3889d
+			x: -1.4256d
+			y: -3.3924d
+		}
+		{
+			height: 0.09d
+			id: "6555A2C9C1F8F70E"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 2.2523d
+			x: 22.374d
+			y: -4.257d
+		}
+		{
+			height: 0.09d
+			id: "66A2B610955488CC"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.3888d
+			x: 22.2156d
+			y: -5.214d
+		}
+		{
+			height: 0.09d
+			id: "15A1327A8F24727C"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.1963d
+			x: 22.2981d
+			y: -4.9104d
+		}
+		{
+			height: 0.09d
+			id: "62DE5E5BC4CD6DA9"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.1963d
+			x: 22.2981d
+			y: -4.6068d
+		}
+		{
+			height: 0.09d
+			id: "20E12DC752623EE4"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.3888d
+			x: 22.2156d
+			y: -4.3032d
+		}
+		{
+			height: 0.09d
+			id: "1D09B1C1EC0EE200"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.1963d
+			x: 22.2981d
+			y: -3.9996d
+		}
+		{
+			height: 0.09d
+			id: "2ABA36DFF8D4E124"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.1963d
+			x: 22.2981d
+			y: -3.696d
+		}
+		{
+			height: 0.09d
+			id: "482C0067440A26F1"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 180.0d
+			width: 0.3888d
+			x: 22.2156d
+			y: -3.3924d
+		}
+		{
+			height: 0.09d
+			id: "5896207A08DD1543"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 112.59375000000007d
+			width: 0.2906d
+			x: 20.4763d
+			y: 9.9941d
+		}
+		{
+			height: 0.09d
+			id: "220F5EB28E46525C"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 121.78124999999973d
+			width: 0.2906d
+			x: 20.3703d
+			y: 10.2003d
+		}
+		{
+			height: 0.09d
+			id: "61AA5D20BB66513B"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 130.9687500000002d
+			width: 0.2906d
+			x: 20.2328d
+			y: 10.3869d
+		}
+		{
+			height: 0.09d
+			id: "627E4FE15EED9EA2"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 140.1562499999998d
+			width: 0.2906d
+			x: 20.0673d
+			y: 10.5493d
+		}
+		{
+			height: 0.09d
+			id: "0DEC1D09BBC85207"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 149.34375000000043d
+			width: 0.2906d
+			x: 19.878d
+			y: 10.6831d
+		}
+		{
+			height: 0.09d
+			id: "092FDECDA979C6C9"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 158.5312499999997d
+			width: 0.2906d
+			x: 19.6697d
+			y: 10.7849d
+		}
+		{
+			height: 0.09d
+			id: "78A9EAEC62BFD89B"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 167.7187499999998d
+			width: 0.2906d
+			x: 19.4479d
+			y: 10.8522d
+		}
+		{
+			height: 0.09d
+			id: "76D69DE3F54DE2F2"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 176.90625000000006d
+			width: 0.2906d
+			x: 19.2181d
+			y: 10.8832d
+		}
+		{
+			height: 0.09d
+			id: "32BF5B44BD873EAA"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -173.9062499999998d
+			width: 0.2906d
+			x: 18.9864d
+			y: 10.8772d
+		}
+		{
+			height: 0.09d
+			id: "4857571EC61FD9FF"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -164.71875000000026d
+			width: 0.2906d
+			x: 18.7585d
+			y: 10.8342d
+		}
+		{
+			height: 0.09d
+			id: "122D7B56C6C4F178"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -155.53124999999983d
+			width: 0.2906d
+			x: 18.5405d
+			y: 10.7553d
+		}
+		{
+			height: 0.09d
+			id: "589CECBB6BFF18D0"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -146.3437499999999d
+			width: 0.2906d
+			x: 18.3379d
+			y: 10.6427d
+		}
+		{
+			height: 0.09d
+			id: "5312C3CBBF3A4CAE"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -137.15625000000034d
+			width: 0.2906d
+			x: 18.1558d
+			y: 10.4992d
+		}
+		{
+			height: 0.09d
+			id: "1CE4F8D1F1C0678B"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -127.9687499999999d
+			width: 0.2906d
+			x: 17.999d
+			y: 10.3284d
+		}
+		{
+			height: 0.09d
+			id: "4ABE7982DD45D83C"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -118.78125d
+			width: 0.2906d
+			x: 17.8715d
+			y: 10.1348d
+		}
+		{
+			height: 0.09d
+			id: "087B932FF5AF09EF"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -109.59375000000009d
+			width: 0.2906d
+			x: 17.7765d
+			y: 9.9234d
+		}
+		{
+			height: 0.09d
+			id: "4CC8DB746B699A1C"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -67.40624999999993d
+			width: 0.2906d
+			x: 17.8037d
+			y: 8.8819d
+		}
+		{
+			height: 0.09d
+			id: "73AE678AF766C547"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -58.21875000000026d
+			width: 0.2906d
+			x: 17.9097d
+			y: 8.6757d
+		}
+		{
+			height: 0.09d
+			id: "4E1E715BABD8BCB1"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -49.03124999999981d
+			width: 0.2906d
+			x: 18.0472d
+			y: 8.4891d
+		}
+		{
+			height: 0.09d
+			id: "761F3B818565AF1E"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -39.843749999999964d
+			width: 0.2906d
+			x: 18.2127d
+			y: 8.3267d
+		}
+		{
+			height: 0.09d
+			id: "709C324F5FCE601B"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -30.65625000000007d
+			width: 0.2906d
+			x: 18.402d
+			y: 8.1929d
+		}
+		{
+			height: 0.09d
+			id: "3C2905245990CCB6"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -21.46875000000005d
+			width: 0.2906d
+			x: 18.6103d
+			y: 8.0911d
+		}
+		{
+			height: 0.09d
+			id: "227DF7A45FBC651F"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -12.281249999999934d
+			width: 0.2906d
+			x: 18.8321d
+			y: 8.0238d
+		}
+		{
+			height: 0.09d
+			id: "70E04ADD8C092F52"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -3.093750000000227d
+			width: 0.2906d
+			x: 19.0619d
+			y: 7.9928d
+		}
+		{
+			height: 0.09d
+			id: "05D14BCCDA1D5DD7"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 6.0937500000002d
+			width: 0.2906d
+			x: 19.2936d
+			y: 7.9988d
+		}
+		{
+			height: 0.09d
+			id: "5C5B828C586B2F80"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 15.281250000000028d
+			width: 0.2906d
+			x: 19.5215d
+			y: 8.0418d
+		}
+		{
+			height: 0.09d
+			id: "33FF9698C2B38699"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 24.468749999999925d
+			width: 0.2906d
+			x: 19.7395d
+			y: 8.1207d
+		}
+		{
+			height: 0.09d
+			id: "4FE918874DA49EE5"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 33.656249999999865d
+			width: 0.2906d
+			x: 19.9421d
+			y: 8.2333d
+		}
+		{
+			height: 0.09d
+			id: "588468A578CCD7FE"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 42.84375000000028d
+			width: 0.2906d
+			x: 20.1242d
+			y: 8.3768d
+		}
+		{
+			height: 0.09d
+			id: "3E058CB5862276B9"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 52.031249999999666d
+			width: 0.2906d
+			x: 20.281d
+			y: 8.5476d
+		}
+		{
+			height: 0.09d
+			id: "155364FFB7D5BC31"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 61.218749999999886d
+			width: 0.2906d
+			x: 20.4085d
+			y: 8.7412d
+		}
+		{
+			height: 0.09d
+			id: "1FAF5B45C07AE36C"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 70.4062500000001d
+			width: 0.2906d
+			x: 20.5035d
+			y: 8.9526d
+		}
+		{
+			height: 0.09d
+			id: "3B65DC85E5BD7B29"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 108.38724475128632d
+			width: 0.1459d
+			x: 20.9049d
+			y: 9.4895d
+		}
+		{
+			height: 0.09d
+			id: "1293D2FCC0A043A3"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 135.67363220664646d
+			width: 0.1846d
+			x: 20.8371d
+			y: 9.5905d
+		}
+		{
+			height: 0.09d
+			id: "54198A465D107EB1"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 150.9990213165951d
+			width: 0.2389d
+			x: 20.704d
+			y: 9.6857d
+		}
+		{
+			height: 0.09d
+			id: "1D11FFCA5C7965D8"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 160.14848730497042d
+			width: 0.2941d
+			x: 20.5109d
+			y: 9.7713d
+		}
+		{
+			height: 0.09d
+			id: "15EC431DAB5C23EB"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 166.33297495683615d
+			width: 0.3435d
+			x: 20.265d
+			y: 9.8442d
+		}
+		{
+			height: 0.09d
+			id: "377515A9F3FD366B"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 171.00060199872834d
+			width: 0.3832d
+			x: 19.976d
+			y: 9.9014d
+		}
+		{
+			height: 0.09d
+			id: "28CF0F48BDD2BF00"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 174.86402741191222d
+			width: 0.4108d
+			x: 19.6548d
+			y: 9.9408d
+		}
+		{
+			height: 0.09d
+			id: "21996126C167CA67"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 178.32843241501504d
+			width: 0.425d
+			x: 19.3138d
+			y: 9.9609d
+		}
+		{
+			height: 0.09d
+			id: "264103CE50ACF928"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -178.32843241501504d
+			width: 0.425d
+			x: 18.9662d
+			y: 9.9609d
+		}
+		{
+			height: 0.09d
+			id: "60E10C84CCE79108"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -174.86402741191222d
+			width: 0.4108d
+			x: 18.6252d
+			y: 9.9408d
+		}
+		{
+			height: 0.09d
+			id: "6C917ECFD89D5A9D"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -171.00060199872834d
+			width: 0.3832d
+			x: 18.304d
+			y: 9.9014d
+		}
+		{
+			height: 0.09d
+			id: "7D0179BE2C5EFDAD"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -166.33297495683615d
+			width: 0.3435d
+			x: 18.015d
+			y: 9.8442d
+		}
+		{
+			height: 0.09d
+			id: "32DEAC318E56D70A"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -160.14848730497042d
+			width: 0.2941d
+			x: 17.7691d
+			y: 9.7713d
+		}
+		{
+			height: 0.09d
+			id: "5164F9E4703D3F65"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -150.9990213165951d
+			width: 0.2389d
+			x: 17.576d
+			y: 9.6857d
+		}
+		{
+			height: 0.09d
+			id: "0758A53336E44087"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -135.6736322066461d
+			width: 0.1846d
+			x: 17.4429d
+			y: 9.5905d
+		}
+		{
+			height: 0.09d
+			id: "61E851E350E04D4C"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -108.38724475128653d
+			width: 0.1459d
+			x: 17.3751d
+			y: 9.4895d
+		}
+		{
+			height: 0.09d
+			id: "0BEAF896A259710E"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -71.61275524871368d
+			width: 0.1459d
+			x: 17.3751d
+			y: 9.3865d
+		}
+		{
+			height: 0.09d
+			id: "11F7BEE92D332C83"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -44.32636779335356d
+			width: 0.1846d
+			x: 17.4429d
+			y: 9.2855d
+		}
+		{
+			height: 0.09d
+			id: "2CF93A5A1265F2F1"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -29.000978683404902d
+			width: 0.2389d
+			x: 17.576d
+			y: 9.1903d
+		}
+		{
+			height: 0.09d
+			id: "74C337B19C9C4C97"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -19.851512695029587d
+			width: 0.2941d
+			x: 17.7691d
+			y: 9.1047d
+		}
+		{
+			height: 0.09d
+			id: "1370C8CD83CE9558"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -13.66702504316385d
+			width: 0.3435d
+			x: 18.015d
+			y: 9.0318d
+		}
+		{
+			height: 0.09d
+			id: "12FE2FFFBD2B607F"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -8.999398001271649d
+			width: 0.3832d
+			x: 18.304d
+			y: 8.9746d
+		}
+		{
+			height: 0.09d
+			id: "336675A5CBD0B508"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -5.135972588087776d
+			width: 0.4108d
+			x: 18.6252d
+			y: 8.9352d
+		}
+		{
+			height: 0.09d
+			id: "1C0FC4FD0192DE9C"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: -1.6715675849849623d
+			width: 0.425d
+			x: 18.9662d
+			y: 8.9151d
+		}
+		{
+			height: 0.09d
+			id: "0619F0726CE3C00B"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 1.6715675849849623d
+			width: 0.425d
+			x: 19.3138d
+			y: 8.9151d
+		}
+		{
+			height: 0.09d
+			id: "0E236BD69A87CEBD"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 5.13597258808774d
+			width: 0.4108d
+			x: 19.6548d
+			y: 8.9352d
+		}
+		{
+			height: 0.09d
+			id: "56BF78828A5A6BE4"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 8.999398001271503d
+			width: 0.3832d
+			x: 19.976d
+			y: 8.9746d
+		}
+		{
+			height: 0.09d
+			id: "72E9A97EEAF8CE35"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 13.667025043164085d
+			width: 0.3435d
+			x: 20.265d
+			y: 9.0318d
+		}
+		{
+			height: 0.09d
+			id: "7816F28A5CCA2A24"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 19.851512695029587d
+			width: 0.2941d
+			x: 20.5109d
+			y: 9.1047d
+		}
+		{
+			height: 0.09d
+			id: "33ACCF6AF640AAAD"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 29.000978683404902d
+			width: 0.2389d
+			x: 20.704d
+			y: 9.1903d
+		}
+		{
+			height: 0.09d
+			id: "5ACA182BFFDEED40"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 44.32636779335356d
+			width: 0.1846d
+			x: 20.8371d
+			y: 9.2855d
+		}
+		{
+			height: 0.09d
+			id: "43A7E233DA4D7921"
+			image: "#49385D"
+			order: -14
+			position_locked: 1b
+			rotation: 71.61275524871368d
+			width: 0.1459d
+			x: 20.9049d
+			y: 9.3865d
+		}
+		{
+			height: 0.09d
+			id: "0624B7E16EB4DF4D"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.0203d
+			x: 19.14d
+			y: 8.118d
+		}
+		{
+			height: 0.09d
+			id: "767A818BBBD9C5F4"
+			image: "#BD98F2"
+			order: -14
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.0202d
+			x: 19.14d
+			y: 10.758d
+		}
+		{
+			alpha: 235
+			height: 2.464d
+			id: "33042D14A74247C7"
+			image: "celestech:item/corona_cuasar"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.464d
+			x: 19.14d
+			y: 9.438d
+		}
+		{
+			height: 0.2926d
+			id: "08D35790ADD5A7A3"
+			image: ""
+			order: 19
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 7.7d
+			x: 19.14d
+			y: 11.583d
+		}
+		{
+			height: 0.2002d
+			id: "3459774EDBABA9FC"
+			image: ""
+			order: 19
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 7.7d
+			x: 19.14d
+			y: 12.012d
+		}
+		{
+			height: 0.09d
+			id: "5892B5C093E7E684"
+			image: "#49385D"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2926d
+			x: 9.7515d
+			y: -5.61d
+		}
+		{
+			height: 0.09d
+			id: "557D4CF3C387BAC4"
+			image: "#49385D"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2926d
+			x: 10.1805d
+			y: -5.61d
+		}
+		{
+			height: 0.09d
+			id: "1446535A70FFFC3D"
+			image: "#49385D"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2926d
+			x: 10.6095d
+			y: -5.61d
+		}
+		{
+			height: 0.09d
+			id: "33332A98698894E7"
+			image: "#BD98F2"
+			order: -10
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2926d
+			x: 11.0385d
+			y: -5.61d
+		}
+		{
+			height: 0.616d
+			id: "685880A1083A137F"
+			image: "celestech:item/neutronio"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.616d
+			x: 16.698d
+			y: 7.656d
+		}
+		{
+			height: 0.539d
+			id: "4B0FA2F6F8D4C624"
+			image: "celestech:item/circuito_cuantico"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.539d
+			x: 21.384d
+			y: 7.392d
+		}
+		{
+			height: 0.5005d
+			id: "5A66B01720D5E7E8"
+			image: "celestech:item/celda_singularidad"
+			order: -3
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.5005d
+			x: 21.648d
+			y: 10.56d
+		}
+		{
+			height: 0.1254d
+			id: "092CD22E59FFA462"
+			image: "#CBA8FF"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.5016d
+			x: 4.4352d
+			y: -4.5705d
+		}
+		{
+			height: 0.1254d
+			id: "09E27066F9048D80"
+			image: "#CBA8FF"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.1217d
+			y: -4.4451d
+		}
+		{
+			height: 0.1254d
+			id: "0D4DE2F1114E9385"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.7487d
+			y: -4.4451d
+		}
+		{
+			height: 0.1254d
+			id: "029DD4D746564ED8"
+			image: "#CBA8FF"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 3.9963d
+			y: -4.3197d
+		}
+		{
+			height: 0.1254d
+			id: "0FC11A9D69220C95"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2508d
+			x: 4.4352d
+			y: -4.3197d
+		}
+		{
+			height: 0.1254d
+			id: "02FCA51A00D31EFC"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.8741d
+			y: -4.3197d
+		}
+		{
+			height: 0.1254d
+			id: "020E0A5BC1CE0E5B"
+			image: "#CBA8FF"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 3.9963d
+			y: -4.1943d
+		}
+		{
+			height: 0.1254d
+			id: "06E236A6A36DECC7"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.2471d
+			y: -4.1943d
+		}
+		{
+			height: 0.1254d
+			id: "0C64646FD5BF6CB2"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.6233d
+			y: -4.1943d
+		}
+		{
+			height: 0.1254d
+			id: "0FB6EF8FFD4F8FE9"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.8741d
+			y: -4.1943d
+		}
+		{
+			height: 0.1254d
+			id: "0E73E0852C17469C"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.1217d
+			y: -4.0689d
+		}
+		{
+			height: 0.1254d
+			id: "0B803E0A38DC701D"
+			image: "#738795"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2508d
+			x: 4.4352d
+			y: -4.0689d
+		}
+		{
+			height: 0.1254d
+			id: "078E3EC3A6442FB0"
+			image: "#CBA8FF"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1254d
+			x: 4.8741d
+			y: -4.0689d
+		}
+		{
+			height: 0.1254d
+			id: "04424B1AF89C1257"
+			image: "#E3ECF1"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.5016d
+			x: 4.4352d
+			y: -3.9435d
+		}
+		{
+			height: 0.8448d
+			id: "022893C5B6CE36C2"
+			image: "celestech:item/celda_singularidad"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.8448d
+			x: 16.3548d
+			y: -4.257d
+		}
+		{
+			height: 26.7575d
+			id: "0FFC46B2F0F24380"
+			image: "kubejs:textures/gui/reforged_journal/celestech_singularity.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 28.875d
+			x: 10.395d
+			y: 2.0955d
+		}
+	
+		{ "height": 6.2d, "id": "54377E389FF272C4", "image": "#05070E", "order": -30, "position_locked": true, "rotation": 0.0d, "width": 28.875d, "x": 10.395d, "y": 19.779999999999998d }
+		{ "height": 6.0d, "id": "207CA7A6D416200B", "image": "#37434D", "order": -29, "position_locked": true, "rotation": 0.0d, "width": 28.575d, "x": 10.395d, "y": 19.7d }
+		{ "height": 5.65d, "id": "6BEC9077440E8DA5", "image": "#101624", "order": -28, "position_locked": true, "rotation": 0.0d, "width": 28.225d, "x": 10.395d, "y": 19.7d }
+		{ "height": 5.3d, "id": "52A8346AB422FA3B", "image": "#0C101B", "order": -27, "position_locked": true, "rotation": 0.0d, "width": 27.875d, "x": 10.395d, "y": 19.7d }
+		{ "height": 0.07d, "id": "2A4BD798ED0947B3", "image": "#CBA8FF", "order": -26, "position_locked": true, "rotation": 0.0d, "width": 26.375d, "x": 10.395d, "y": 17.299999999999997d }
+		{ "height": 0.07d, "id": "7FD1C8B8B450A198", "image": "#CBA8FF", "order": -26, "position_locked": true, "rotation": 0.0d, "width": 26.375d, "x": 10.395d, "y": 22.2d }
+		{ "height": 0.48d, "id": "2F35B3F9E6B501CA", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 23.0d, "x": 10.395d, "y": 17.65d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.3d, "id": "2E877EFD7EEE09AC", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 25.0d, "x": 10.395d, "y": 18.4d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "03CBE8AE7FAC9975", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 5.3d, "x": 1.5d, "y": 21.4d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "12103F19EF15045E", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 5.3d, "x": 7.4d, "y": 21.4d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "37ED1D794FE8DFA4", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 5.3d, "x": 13.3d, "y": 21.4d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.36d, "id": "00DF1CC506DD147B", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 5.3d, "x": 19.2d, "y": 21.4d, "text_on_image": true, "text_shadow": true }
+		{ "height": 0.27d, "id": "79A5151BFD7FB79D", "image": "", "order": 30, "position_locked": true, "rotation": 0.0d, "width": 26.0d, "x": 10.395d, "y": 21.93d, "text_on_image": true, "text_shadow": true }
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4F361E2AD153A144"
+				"5D9E62CD38E0D7B3"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:nucleo_camara_supernova"
+			}
+			id: "5B24402B0D5B45CA"
+			rewards: [{
+				id: "59C3D7B69A8C010B"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/supernova"
+				criterion: ""
+				id: "7E6FE86BDB673FC8"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.422d
+		}
+		{
+			dependencies: [
+				"5B24402B0D5B45CA"
+				"0BC5E98D1AE0CC49"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:neutronio"
+			}
+			id: "2951FC93DD4BFB68"
+			rewards: [{
+				id: "272BEC8779773385"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				id: "03DE04B7CABF039C"
+				item: { count: 1, id: "celestech:neutronio" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.97d
+			y: 2.211d
+		}
+		{
+			dependencies: [
+				"5B24402B0D5B45CA"
+				"0BC5E98D1AE0CC49"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:superconductor"
+			}
+			id: "068C68B5DAAF75C2"
+			rewards: [{
+				id: "5DAE4CDC7CEDC810"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				id: "06AAA10E1B1CFA01"
+				item: { count: 1, id: "celestech:superconductor" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 2.97d
+			y: 6.633d
+		}
+		{
+			dependencies: [
+				"45CD17B8AE2D00D5"
+				"2951FC93DD4BFB68"
+				"068C68B5DAAF75C2"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:neutronio"
+			}
+			id: "5DF900D3E0F8053C"
+			rewards: [{
+				id: "7B3C17A23202B8C4"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/tier_5"
+				criterion: ""
+				id: "14BAFB0C62350969"
+				type: "advancement"
+			}]
+			x: 5.94d
+			y: 4.422d
+		}
+		{
+			dependencies: ["5DF900D3E0F8053C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:celda_contencion_5"
+			}
+			id: "3D6A96B31EBEB6CB"
+			rewards: [{
+				id: "450FF616C10A8DB2"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				id: "0E6AC0A93C1B7056"
+				item: { count: 1, id: "celestech:celda_contencion_5" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 8.91d
+			y: 4.422d
+		}
+		{
+			dependencies: ["068C68B5DAAF75C2"]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:estabilizador_neutrones"
+			}
+			id: "667C855C1E33DB7A"
+			rewards: [{
+				id: "75C1772CFEDDBB94"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/estabilizador"
+				criterion: ""
+				id: "01E2B647E2C48131"
+				type: "advancement"
+			}]
+			x: 5.94d
+			y: 9.9495d
+		}
+		{
+			dependencies: ["5DF900D3E0F8053C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:nucleo_colector"
+			}
+			id: "51992F0C722E83BB"
+			optional: true
+			rewards: [{
+				id: "18C374CCF2E45B72"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/colector"
+				criterion: ""
+				id: "76C69730493156BF"
+				type: "advancement"
+			}]
+			x: 8.91d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DF900D3E0F8053C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:nucleo_compactador"
+			}
+			id: "595117BF379CB859"
+			optional: true
+			rewards: [{
+				id: "6DD8877C57EC887D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/compactador"
+				criterion: ""
+				id: "182A13D9FAA07F33"
+				type: "advancement"
+			}]
+			x: 8.91d
+			y: 11.055d
+		}
+		{
+			dependencies: [
+				"595117BF379CB859"
+				"34030E0E6421F38C"
+				"7DD7DFAA338CAD54"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:nucleo_inyector"
+			}
+			id: "25FDF845794CB893"
+			optional: true
+			rewards: [{
+				id: "3129F5F5A1E9F56E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/inyector"
+				criterion: ""
+				id: "35129016F82C4BFA"
+				type: "advancement"
+			}]
+			x: 14.85d
+			y: 9.9495d
+		}
+		{
+			dependencies: ["5A2A8DF3FD747CFC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:tuberia_iridio"
+			}
+			id: "72F83468634E9E71"
+			optional: true
+			rewards: [{
+				id: "60C40967CBEFD65D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				id: "6BCA6DD0999F26A3"
+				item: { count: 1, id: "celestech:tuberia_iridio" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.055d
+		}
+		{
+			dependencies: [
+				"51992F0C722E83BB"
+				"34030E0E6421F38C"
+				"7DD7DFAA338CAD54"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:celda_singularidad"
+			}
+			id: "41D18661FEEC77BB"
+			optional: true
+			rewards: [{
+				id: "2FDDCBF796C9A55A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				id: "4728193FFCB30DAE"
+				item: { count: 1, id: "celestech:celda_singularidad" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 14.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D6A96B31EBEB6CB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:motor_penrose"
+			}
+			id: "34030E0E6421F38C"
+			rewards: [{
+				id: "1F8FCBA48BB9478F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/penrose"
+				criterion: ""
+				id: "16150A69DF543410"
+				type: "advancement"
+			}]
+			x: 11.88d
+			y: 2.211d
+		}
+		{
+			dependencies: ["3D6A96B31EBEB6CB"]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:nucleo_colapsador"
+			}
+			id: "4C6BE953E1C917FF"
+			rewards: [{
+				id: "209A13EB3350BB4C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/colapsador"
+				criterion: ""
+				id: "54335171CB28243A"
+				type: "advancement"
+			}]
+			x: 11.88d
+			y: 6.633d
+		}
+		{
+			dependencies: [
+				"4C6BE953E1C917FF"
+				"34030E0E6421F38C"
+				"308C3880D36FE98B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:circuito_cuantico"
+			}
+			id: "7DD7DFAA338CAD54"
+			rewards: [{
+				id: "184E702DB678C003"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				id: "31205F7034A91400"
+				item: { count: 1, id: "celestech:circuito_cuantico" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 14.85d
+			y: 4.422d
+		}
+		{
+			dependencies: [
+				"7DD7DFAA338CAD54"
+				"2951FC93DD4BFB68"
+				"068C68B5DAAF75C2"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:corona_cuasar"
+			}
+			id: "50214958FD163D4E"
+			rewards: [{
+				id: "4627DA05BDDFD078"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				id: "2DB07E57F4601FDE"
+				item: { count: 1, id: "celestech:corona_cuasar" }
+				only_from_crafting: false
+				type: "item"
+			}]
+			x: 17.82d
+			y: 4.422d
+		}
+		{
+			dependencies: [
+				"50214958FD163D4E"
+				"34030E0E6421F38C"
+				"4C6BE953E1C917FF"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "celestech:corona_cuasar"
+			}
+			id: "5B5ACAD7F6894905"
+			rewards: [{
+				id: "5A78B962F2C7E46E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				advancement: "celestech:misiones/cuasar"
+				criterion: ""
+				id: "2BC0A8AF9C56C709"
+				type: "advancement"
+			}]
+			x: 20.79d
+			y: 4.422d
+		}
+		{ "dependencies": ["51992F0C722E83BB"], "hide_dependency_lines": true, "icon": { "id": "celestech:materia_oscura" }, "id": "3FF185D50669C155", "rewards": [{ "id": "3163539D3818105D", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "1845871B89A5F442", "item": { "count": 1, "id": "celestech:materia_oscura" }, "only_from_crafting": false, "type": "item" }], "x": 1.5d, "y": 20.2d }
+		{ "dependencies": ["34030E0E6421F38C"], "hide_dependency_lines": true, "icon": { "id": "celestech:gravitones" }, "id": "216D17F3E3B11772", "rewards": [{ "id": "7DF5CD86F026D12F", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "1D12B89E2A744BC4", "item": { "count": 1, "id": "celestech:gravitones" }, "only_from_crafting": false, "type": "item" }], "x": 7.4d, "y": 20.2d }
+		{ "dependencies": ["34030E0E6421F38C"], "hide_dependency_lines": true, "icon": { "id": "celestech:materia_exotica" }, "id": "71B4101E044FCF53", "rewards": [{ "id": "4940A51461EE9460", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "577918DB801C6ED1", "item": { "count": 1, "id": "celestech:materia_exotica" }, "only_from_crafting": false, "type": "item" }], "x": 13.3d, "y": 20.2d }
+		{ "dependencies": ["4C6BE953E1C917FF"], "hide_dependency_lines": true, "icon": { "id": "celestech:oro_kilonova" }, "id": "2791030A9CB4EA36", "rewards": [{ "id": "63427478DBEDC204", "type": "xp", "xp": 25 }], "shape": "hexagon", "size": 1.4d, "tasks": [{ "consume_items": false, "id": "5F8D3241549283B6", "item": { "count": 1, "id": "celestech:oro_kilonova" }, "only_from_crafting": false, "type": "item" }], "x": 19.2d, "y": 20.2d }
+	]
+}

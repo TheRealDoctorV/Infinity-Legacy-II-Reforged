@@ -1,0 +1,467 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "ae2_expansion"
+	group: "177A10C99EDDA376"
+	icon: {
+		id: "ae2growthtiers:quantum_growth_accelerator"
+	}
+	id: "6F706F06B4D43E6F"
+	images: [
+		{
+			height: 11.9d
+			id: "01A02A2B79F8CBE7"
+			image: "kubejs:textures/gui/reforged_journal/ae2_expansion.png"
+			order: -20
+			position_locked: 1b
+			rotation: 0.0d
+			width: 17.675d
+			x: 6.325d
+			y: 2.65d
+		}
+		{
+			height: 0.79d
+			id: "03A565591998FF96"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 13.75d
+			x: 6.325d
+			y: -1.67d
+		}
+		{
+			height: 0.46d
+			id: "02861216E73A938B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 6.51d
+			x: 8.9d
+			y: -0.4d
+		}
+		{
+			height: 0.46d
+			id: "0000CEDF5317AE59"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.48d
+			x: 8.7d
+			y: 2.52d
+		}
+		{
+			height: 0.46d
+			id: "0751F94D047922B1"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.35d
+			x: 8.7d
+			y: 4.8d
+		}
+		{
+			height: 0.305d
+			id: "00484EF5C4A8ED3F"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 1.75d
+			y: 4.39d
+		}
+		{
+			height: 0.305d
+			id: "0A396139B122386F"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 1.74d
+		}
+		{
+			height: 0.305d
+			id: "0C52CF6FF0B1669C"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.6d
+			y: 1.74d
+		}
+		{
+			height: 0.305d
+			id: "05AD56AE7B25AE08"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "03F032F5FB849E5E"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.65d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "01060BB76F07D85B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 5.55d
+			y: 6.89d
+		}
+		{
+			height: 0.305d
+			id: "032152EE33D56A6E"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 7.65d
+			y: 6.89d
+		}
+		{
+			height: 0.305d
+			id: "0C19D3F867FC918B"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.75d
+			y: 6.89d
+		}
+		{
+			height: 0.305d
+			id: "01DBCE2D35662993"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.85d
+			y: 6.89d
+		}
+		{
+			height: 0.305d
+			id: "0F8C8A4CC86F6208"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.75d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "0109DBD42E5D8639"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 11.85d
+			y: 4.24d
+		}
+		{
+			height: 0.305d
+			id: "082464D486207812"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 1.74d
+			x: 9.65d
+			y: 1.74d
+		}
+	]
+	order_index: 1
+	quest_links: [
+		{
+			id: "5E4B3CC779CC2D13"
+			linked_quest: "5D343A8BA24FA327"
+			shape: "hexagon"
+			x: 0.0d
+			y: 3.7d
+		}
+		{
+			id: "5854AC082A029345"
+			linked_quest: "076C2AC9BA063D14"
+			shape: "hexagon"
+			x: 3.45d
+			y: 1.85d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["5D343A8BA24FA327"]
+			icon: {
+				id: "ae2growthtiers:quantum_growth_accelerator"
+			}
+			id: "694A172E94F59889"
+			shape: "gear"
+			tasks: [{
+				id: "0D99370F5FE24258"
+				type: "checkmark"
+			}]
+			x: 1.75d
+			y: 3.7d
+		}
+		{
+			dependencies: ["694A172E94F59889"]
+			id: "1D1D728D1736D0D3"
+			rewards: [{
+				id: "14C8D0D13365C963"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "4C51DAFF3700D910"
+				item: { count: 1, id: "patternchecker:pattern_checker_tool" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 1.05d
+		}
+		{
+			dependencies: ["1D1D728D1736D0D3"]
+			icon: {
+				id: "ae2growthtiers:quantum_growth_accelerator"
+			}
+			id: "3B09555A41B36EBB"
+			optional: true
+			rewards: [{
+				id: "372A2A65DB4BAEDC"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "23B62320023D7C53"
+				type: "checkmark"
+			}]
+			x: 7.6d
+			y: 1.05d
+		}
+		{
+			dependencies: [
+				"694A172E94F59889"
+				"076C2AC9BA063D14"
+			]
+			id: "685AAEF58A920829"
+			rewards: [{
+				id: "43AF815D42EDE3D3"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7C0F88D0C62DB6F4"
+				item: { count: 1, id: "ae2growthtiers:advanced_growth_accelerator" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 3.55d
+		}
+		{
+			dependencies: ["685AAEF58A920829"]
+			id: "119EFFCFCE06C4DE"
+			rewards: [{
+				id: "2DE6CEC6E463ABE4"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "7C18EDBDB76A1D3F"
+				item: { count: 1, id: "ae2growthtiers:elite_growth_accelerator" }
+				type: "item"
+			}]
+			x: 7.65d
+			y: 3.55d
+		}
+		{
+			dependencies: ["694A172E94F59889"]
+			id: "39B25CA2E586195A"
+			rewards: [{
+				id: "3B4FAD5940BFE099"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "13BF417FDC3D1764"
+				item: { count: 1, id: "mattercondensertiers:advanced_matter_condenser" }
+				type: "item"
+			}]
+			x: 5.55d
+			y: 6.2d
+		}
+		{
+			dependencies: ["39B25CA2E586195A"]
+			id: "4BA923BBB7A1CC07"
+			rewards: [{
+				id: "498D57FDA0004049"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "60529EF23A6382F7"
+				item: { count: 1, id: "mattercondensertiers:elite_matter_condenser" }
+				type: "item"
+			}]
+			x: 7.65d
+			y: 6.2d
+		}
+		{
+			dependencies: ["4BA923BBB7A1CC07"]
+			id: "02725B190BB8B756"
+			rewards: [{
+				id: "0DE3C6CDB652C327"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "0C287CD2522F8059"
+				item: { count: 1, id: "mattercondensertiers:ultimate_matter_condenser" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 6.2d
+		}
+		{
+			dependencies: ["02725B190BB8B756"]
+			id: "64186F9E03BBA530"
+			rewards: [{
+				id: "7A02F034FC0020DC"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "68EF3E45B69FC402"
+				item: { count: 1, id: "ae2:singularity" }
+				type: "item"
+			}]
+			x: 11.85d
+			y: 6.2d
+		}
+		{
+			dependencies: [
+				"119EFFCFCE06C4DE"
+				"64186F9E03BBA530"
+			]
+			id: "3DC86F4C1C0961B2"
+			rewards: [{
+				id: "68066D694F69F9AF"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "63137F2D79CE15B8"
+				item: { count: 1, id: "ae2growthtiers:ultimate_growth_accelerator" }
+				type: "item"
+			}]
+			x: 9.75d
+			y: 3.55d
+		}
+		{
+			dependencies: ["3DC86F4C1C0961B2"]
+			id: "2E877644E92E5EEA"
+			rewards: [{
+				id: "6F7F0DF3D0D3E46E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "12B47A0B4FB613E2"
+				item: { count: 1, id: "ae2growthtiers:quantum_growth_accelerator" }
+				type: "item"
+			}]
+			x: 11.85d
+			y: 3.55d
+		}
+		{
+			dependencies: ["3B09555A41B36EBB"]
+			icon: {
+				id: "ae2growthtiers:quantum_growth_accelerator"
+			}
+			id: "224BADCD577B90A7"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "4141EC2879F860EB"
+				type: "checkmark"
+			}]
+			x: 9.65d
+			y: 1.05d
+		}
+	]
+}

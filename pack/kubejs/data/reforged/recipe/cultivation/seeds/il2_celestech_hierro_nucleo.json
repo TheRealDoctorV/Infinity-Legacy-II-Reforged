@@ -1,0 +1,24 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "basePredicate": {
+      "item": "celestech:hierro_nucleo"
+    },
+    "count": 20
+  },
+  "additives": [
+    {
+      "item": "reforged:luminescent_seed_core"
+    }
+  ],
+  "results": [
+    {
+      "basePredicate": {
+        "item": "mysticalagriculture:il2_celestech_hierro_nucleo_seeds"
+      },
+      "count": 1
+    }
+  ],
+  "energy": 256000,
+  "time": 400
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_celestech_neutronio_essence"
+    }
+  },
+  "result": {
+    "id": "celestech:neutronio",
+    "count": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "type": "thaumaturge:infusion",
+  "catalyst": {
+    "item": "reforged:stabilized_seed_core"
+  },
+  "components": [
+    {
+      "item": "thaumaturge:metal_void"
+    },
+    {
+      "item": "thaumaturge:metal_void"
+    },
+    {
+      "item": "thaumaturge:metal_void"
+    },
+    {
+      "item": "thaumaturge:metal_void"
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 32
+    }
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "thaumaturge:infusion"
+  },
+  "result": {
+    "id": "mysticalagriculture:il2_thaumaturge_ingot_void_seeds",
+    "count": 1
+  }
+}

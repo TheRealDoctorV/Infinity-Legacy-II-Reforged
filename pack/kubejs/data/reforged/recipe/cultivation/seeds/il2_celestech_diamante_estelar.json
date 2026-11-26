@@ -1,0 +1,134 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "reforged:luminescent_seed_core"
+  },
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:diamante_estelar"
+      },
+      "consume": true
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:il2_celestech_diamante_estelar_seeds",
+    "count": 1
+  },
+  "techLevel": "wyvern",
+  "totalEnergy": 8000000
+}

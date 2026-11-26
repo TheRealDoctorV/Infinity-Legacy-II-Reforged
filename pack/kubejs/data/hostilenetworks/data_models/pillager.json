@@ -1,0 +1,24 @@
+{
+  "entity": "minecraft:pillager",
+  "variants": [
+    "occultism:sickened_pillager"
+  ],
+  "name": {
+    "translate": "entity.minecraft.pillager"
+  },
+  "sim_cost": 160,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.pillager",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:emerald",
+      "count": 6
+    }
+  ],
+  "name_color": "#484C46"
+}

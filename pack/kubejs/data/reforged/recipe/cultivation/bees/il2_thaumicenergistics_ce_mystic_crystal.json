@@ -1,0 +1,48 @@
+{
+  "type": "ars_nouveau:enchanting_apparatus",
+  "reagent": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "productivebees:fluix"
+      }
+    },
+    "type": "productivebees:component",
+    "items": "productivebees:spawn_egg_configurable_bee"
+  },
+  "pedestalItems": [
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    },
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    },
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    },
+    {
+      "item": "thaumicenergistics_ce:mystic_crystal_block"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "keepNbtOfReagent": false,
+  "sourceCost": 5000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_thaumicenergistics_ce_mystic_crystal"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

@@ -1,0 +1,6420 @@
+{
+	autofocus_id: "2B20A3459A2FADA0"
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "ilii_beyond"
+	group: "0F30D1F44E7CAE2C"
+	icon: {
+		id: "powahbeyondnitro:crystal_singularity"
+	}
+	id: "54B81560E8B37C41"
+	images: [
+		{
+			height: 29.3533d
+			id: "197FBFB79F7CBB83"
+			image: "#0D0D18"
+			order: -100
+			position_locked: 1b
+			rotation: 0.0d
+			width: 31.08d
+			x: 0.0d
+			y: 5.18d
+		}
+		{
+			alpha: 135
+			height: 27.3677d
+			id: "2482D194ECF3D05C"
+			image: "powah:block/energizing_orb_glass"
+			order: -60
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.1303d
+			x: 0.0d
+			y: 5.476d
+		}
+		{
+			height: 0.09d
+			id: "42B5F71E7BC0C7C6"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.4023d
+			x: 0.0d
+			y: -7.104d
+		}
+		{
+			height: 0.09d
+			id: "675A6E76C6C44281"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 30.4023d
+			x: 0.0d
+			y: 17.464d
+		}
+		{
+			height: 0.09d
+			id: "7094EFFDDB50DF1F"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 28.6756d
+			x: -13.024d
+			y: 5.18d
+		}
+		{
+			height: 0.09d
+			id: "2F7F64A0E3202C97"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 28.6756d
+			x: 13.024d
+			y: 5.18d
+		}
+		{
+			height: 0.09d
+			id: "5366FCB36E9A9C6E"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 29.8843d
+			x: 0.0d
+			y: -6.882d
+		}
+		{
+			height: 0.09d
+			id: "62415D52E76E27EC"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 29.8843d
+			x: 0.0d
+			y: 17.242d
+		}
+		{
+			height: 0.09d
+			id: "6C3A89790D146872"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 28.1576d
+			x: -12.802d
+			y: 5.18d
+		}
+		{
+			height: 0.09d
+			id: "3CE3102987955128"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 28.1576d
+			x: 12.802d
+			y: 5.18d
+		}
+		{
+			height: 0.1122d
+			id: "206659D4A02F97D4"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.6533d
+			x: -12.321d
+			y: -7.104d
+		}
+		{
+			height: 0.1122d
+			id: "103A139FCC7986C2"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.0489d
+			x: -13.024d
+			y: -6.66d
+		}
+		{
+			height: 0.1122d
+			id: "7B400C6E6146AE26"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.6533d
+			x: -12.321d
+			y: 17.464d
+		}
+		{
+			height: 0.1122d
+			id: "57D088121BD7B534"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: -90.0d
+			width: 1.0489d
+			x: -13.024d
+			y: 17.02d
+		}
+		{
+			height: 0.1122d
+			id: "072E00BA81DC0FEB"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.6533d
+			x: 12.321d
+			y: -7.104d
+		}
+		{
+			height: 0.1122d
+			id: "514E7B3BC13A27C8"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: 90.0d
+			width: 1.0489d
+			x: 13.024d
+			y: -6.66d
+		}
+		{
+			height: 0.1122d
+			id: "66A1D36F4D0014D4"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.6533d
+			x: 12.321d
+			y: 17.464d
+		}
+		{
+			height: 0.1122d
+			id: "40D43D7E05AB1E48"
+			image: "#F2BC69"
+			order: -25
+			position_locked: 1b
+			rotation: -90.0d
+			width: 1.0489d
+			x: 13.024d
+			y: 17.02d
+		}
+		{
+			height: 0.2331d
+			id: "0A4815FABFB46735"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 25.9d
+			x: 0.0d
+			y: -6.697d
+		}
+		{
+			height: 0.7338d
+			id: "70BE51465B59D839"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 26.7633d
+			x: 0.0d
+			y: -5.883d
+		}
+		{
+			height: 0.3194d
+			id: "72D6FB9370FF65EA"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 25.9d
+			x: 0.0d
+			y: -5.032d
+		}
+		{
+			height: 0.3194d
+			id: "7330DE81B3100ED9"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 26.7633d
+			x: 0.0d
+			y: -4.403d
+		}
+		{
+			height: 0.09d
+			id: "1FE9D4558419C45E"
+			image: "#66533A"
+			order: -30
+			position_locked: 1b
+			rotation: 0.0d
+			width: 27.2943d
+			x: 0.0d
+			y: -3.848d
+		}
+		{
+			alpha: 225
+			color: 1512994
+			height: 18.7343d
+			id: "40906BC8F7B60ECD"
+			image: "#171622"
+			order: -55
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4318d
+			x: -8.88d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "1AC092C52920ECDA"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: -8.88d
+			y: -2.627d
+		}
+		{
+			height: 0.09d
+			id: "34BEC9CB847B2681"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: -8.88d
+			y: 13.431d
+		}
+		{
+			height: 0.09d
+			id: "109623D658F531A7"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: -11.6365d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "22DA5E6CFD50D6AA"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: -6.1235d
+			y: 5.402d
+		}
+		{
+			height: 0.1036d
+			id: "48F1B2AC47DCAED3"
+			image: "#D8AF56"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.0563d
+			x: -8.88d
+			y: -2.59d
+		}
+		{
+			height: 0.515d
+			id: "2A84EBC329FD56CA"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.08833d
+			x: -8.49d
+			y: -1.97d
+		}
+		{
+			height: 0.665d
+			id: "76F5CE222EE76840"
+			image: "powahbeyondnitro:item/crystal_aurion"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.665d
+			x: -9.81d
+			y: -1.97d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "0BE471A6416459BA"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 93.74999999999972d
+			width: 0.1654d
+			x: -7.8853d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "66526E67641A32EC"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 101.25000000000016d
+			width: 0.1654d
+			x: -7.9023d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "4F028427763DCBB3"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 108.74999999999987d
+			width: 0.1654d
+			x: -7.936d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "50F92F123401AC59"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 116.24999999999994d
+			width: 0.1654d
+			x: -7.9859d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "17FF40DB956C3E61"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 123.75000000000004d
+			width: 0.1654d
+			x: -8.0511d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "1168DF12CFDF9953"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 131.25000000000017d
+			width: 0.1654d
+			x: -8.1305d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "65C396BE2342C401"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 138.7500000000001d
+			width: 0.1654d
+			x: -8.2227d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "73558C3397BC23AF"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 146.24999999999974d
+			width: 0.1654d
+			x: -8.3262d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "5B9EB2CC258E1B17"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 153.7500000000002d
+			width: 0.1654d
+			x: -8.4391d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "41D22A4F19C5A125"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 161.24999999999991d
+			width: 0.1654d
+			x: -8.5596d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "6F7020E36F21D24F"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 168.75d
+			width: 0.1654d
+			x: -8.6855d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "0B353E27D090F22F"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 176.25d
+			width: 0.1654d
+			x: -8.8148d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "0C87FE4800FA3F7C"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -176.25d
+			width: 0.1654d
+			x: -8.9452d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "0A93BCBCB911F18D"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -168.75d
+			width: 0.1654d
+			x: -9.0745d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "752019FD7D25918A"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -161.24999999999997d
+			width: 0.1654d
+			x: -9.2004d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "4F3E26698A20113F"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -153.7499999999999d
+			width: 0.1654d
+			x: -9.3209d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "7546CFFC19E5084B"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -146.25000000000009d
+			width: 0.1654d
+			x: -9.4338d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "6A33D234934C93E1"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -138.7500000000001d
+			width: 0.1654d
+			x: -9.5373d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "095727D9F4CF453A"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -131.2500000000002d
+			width: 0.1654d
+			x: -9.6295d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "5741D81362E32ED9"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -123.74999999999999d
+			width: 0.1654d
+			x: -9.7089d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "58A607E683E4F0AA"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -116.24999999999997d
+			width: 0.1654d
+			x: -9.7741d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "766FAE571AB759CB"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -108.74999999999989d
+			width: 0.1654d
+			x: -9.824d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "2C932CF1F68E3F3E"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -101.25000000000016d
+			width: 0.1654d
+			x: -9.8577d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "176BCF23D349C79A"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -93.7499999999997d
+			width: 0.1654d
+			x: -9.8747d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "31A6E92DB6830378"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -86.2500000000003d
+			width: 0.1654d
+			x: -9.8747d
+			y: -0.0652d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "40F6ED19B0B5417E"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -78.74999999999984d
+			width: 0.1654d
+			x: -9.8577d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "286090F70FB9A133"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -71.25000000000011d
+			width: 0.1654d
+			x: -9.824d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "041B8D6714623632"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -63.75000000000004d
+			width: 0.1654d
+			x: -9.7741d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "4B11BF6D276946B6"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -56.25d
+			width: 0.1654d
+			x: -9.7089d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "67B1B975126BB60C"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -48.749999999999744d
+			width: 0.1654d
+			x: -9.6295d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "50448A30DEA60BB2"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -41.25000000000035d
+			width: 0.1654d
+			x: -9.5373d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "1988D6F5D69F1F89"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -33.74999999999992d
+			width: 0.1654d
+			x: -9.4338d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "2AAC5079A3DFA48E"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -26.24999999999993d
+			width: 0.1654d
+			x: -9.3209d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "767381C376A01BCC"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -18.75000000000003d
+			width: 0.1654d
+			x: -9.2004d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "36DCFE62BDA0DD68"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -11.24999999999999d
+			width: 0.1654d
+			x: -9.0745d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "2CD3744E7F110F2F"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: -3.7500000000000004d
+			width: 0.1654d
+			x: -8.9452d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "1AF78E3EE2B97BAE"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 3.7500000000000004d
+			width: 0.1654d
+			x: -8.8148d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "29081C996F12724B"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 11.249999999999918d
+			width: 0.1654d
+			x: -8.6855d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "79EBFE734BE554F4"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 18.7500000000001d
+			width: 0.1654d
+			x: -8.5596d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "3347EDD75EC2153E"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 26.24999999999986d
+			width: 0.1654d
+			x: -8.4391d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "7312E73A4D523EC9"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 33.750000000000064d
+			width: 0.1654d
+			x: -8.3262d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "4B997C36D41A6FA3"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 41.250000000000014d
+			width: 0.1654d
+			x: -8.2227d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "7F0C51EF6E18BF0C"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 48.749999999999794d
+			width: 0.1654d
+			x: -8.1305d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "104964722938A22B"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 56.2500000000004d
+			width: 0.1654d
+			x: -8.0511d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "17CCA47A7BC4A07D"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 63.74999999999967d
+			width: 0.1654d
+			x: -7.9859d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "6EAC389CC807E64E"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 71.25d
+			width: 0.1654d
+			x: -7.936d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "6C3A9B082D676873"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 78.74999999999993d
+			width: 0.1654d
+			x: -7.9023d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 14200662
+			height: 0.09d
+			id: "7ACE795C926B1D8A"
+			image: "#D8AF56"
+			order: -28
+			position_locked: 1b
+			rotation: 86.25000000000028d
+			width: 0.1654d
+			x: -7.8853d
+			y: -0.0652d
+		}
+		{
+			height: 0.294d
+			id: "512F836D53BCC952"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.6117d
+			x: -8.88d
+			y: 1.48d
+		}
+		{
+			alpha: 215
+			height: 1.8993d
+			id: "3F5828FC5499896F"
+			image: "powahbeyondnitro:item/crystal_aurion"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.8993d
+			x: -8.88d
+			y: 14.504d
+		}
+		{
+			alpha: 225
+			color: 1512994
+			height: 18.7343d
+			id: "7184CB223163964A"
+			image: "#171622"
+			order: -55
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4318d
+			x: -2.96d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "60C5163B9E88D8AE"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: -2.96d
+			y: -2.627d
+		}
+		{
+			height: 0.09d
+			id: "0545DCACD9CFA8C0"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: -2.96d
+			y: 13.431d
+		}
+		{
+			height: 0.09d
+			id: "25ED61147FE1846B"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: -5.7165d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "4A31B4091E61E118"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: -0.2035d
+			y: 5.402d
+		}
+		{
+			height: 0.1036d
+			id: "15ABA0B50BF5FD8D"
+			image: "#5AD5B5"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.0563d
+			x: -2.96d
+			y: -2.59d
+		}
+		{
+			height: 0.515d
+			id: "10738DCF1AFB8A14"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.67167d
+			x: -2.57d
+			y: -1.97d
+		}
+		{
+			height: 0.665d
+			id: "5A9D9611CAEDEDCB"
+			image: "powahbeyondnitro:item/crystal_viberion"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.665d
+			x: -4.14d
+			y: -1.97d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "00429F03AC35A325"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 93.75000000000001d
+			width: 0.1654d
+			x: -1.9653d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "0F397C79591610BF"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 101.25000000000001d
+			width: 0.1654d
+			x: -1.9823d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "1FB24D56C9527740"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 108.75d
+			width: 0.1654d
+			x: -2.016d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "4115E3DCFADA55B7"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 116.25000000000007d
+			width: 0.1654d
+			x: -2.0659d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "3D868C38D70420DB"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 123.74999999999993d
+			width: 0.1654d
+			x: -2.1311d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "3957F0E8F04E9542"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 131.25000000000003d
+			width: 0.1654d
+			x: -2.2105d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "693533326825DE84"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 138.74999999999994d
+			width: 0.1654d
+			x: -2.3027d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "4A9F13EB26F4915A"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 146.25d
+			width: 0.1654d
+			x: -2.4062d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "24ED315C9A519AE5"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 153.75000000000003d
+			width: 0.1654d
+			x: -2.5191d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "6DFF8BF2EBC391C2"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 161.25d
+			width: 0.1654d
+			x: -2.6396d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "6F8F25CDA07B24DD"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 168.75d
+			width: 0.1654d
+			x: -2.7655d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "5669979538ABBB53"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 176.25d
+			width: 0.1654d
+			x: -2.8948d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "457EBF09C4362AB9"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -176.25d
+			width: 0.1654d
+			x: -3.0252d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "647B2BBB801DB8E5"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -168.75d
+			width: 0.1654d
+			x: -3.1545d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "46667FE19630CC18"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -161.24999999999997d
+			width: 0.1654d
+			x: -3.2804d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "11DB00712FE6C983"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -153.75d
+			width: 0.1654d
+			x: -3.4009d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "0E344D84288660BA"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -146.25000000000009d
+			width: 0.1654d
+			x: -3.5138d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "64714A7F3C099D05"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -138.74999999999994d
+			width: 0.1654d
+			x: -3.6173d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "03E01C653539C020"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -131.25d
+			width: 0.1654d
+			x: -3.7095d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "0E8058488FA7DF1F"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -123.74999999999999d
+			width: 0.1654d
+			x: -3.7889d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "3B9CF233A8E41597"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -116.25000000000023d
+			width: 0.1654d
+			x: -3.8541d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "2DEFCE2DADE63A2F"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -108.74999999999989d
+			width: 0.1654d
+			x: -3.904d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "7A88B0E8C2DAB9E5"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -101.25000000000016d
+			width: 0.1654d
+			x: -3.9377d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "6EEDE54C19702B68"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -93.7499999999997d
+			width: 0.1654d
+			x: -3.9547d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "0FCB7A93D044EE60"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -86.2500000000003d
+			width: 0.1654d
+			x: -3.9547d
+			y: -0.0652d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "6406A9E409981B43"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -78.74999999999984d
+			width: 0.1654d
+			x: -3.9377d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "363D873CF039D70D"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -71.25000000000011d
+			width: 0.1654d
+			x: -3.904d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "637FBF337B2352B6"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -63.75000000000004d
+			width: 0.1654d
+			x: -3.8541d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "3B3151B923C220BC"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -56.25d
+			width: 0.1654d
+			x: -3.7889d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "5BD55D206EAAA6B4"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -48.74999999999996d
+			width: 0.1654d
+			x: -3.7095d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "349E021575E82E64"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -41.249999999999964d
+			width: 0.1654d
+			x: -3.6173d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "5C287BC0540CE06D"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -33.750000000000085d
+			width: 0.1654d
+			x: -3.5138d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "47E838B8E429FF89"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -26.24999999999993d
+			width: 0.1654d
+			x: -3.4009d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "5AD21A78CAACE465"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -18.75000000000003d
+			width: 0.1654d
+			x: -3.2804d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "0FE74402FB765B13"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -11.24999999999999d
+			width: 0.1654d
+			x: -3.1545d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "1C5C163F2E73457D"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: -3.7500000000000004d
+			width: 0.1654d
+			x: -3.0252d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "41496B5D0EDD8F8E"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 3.75000000000001d
+			width: 0.1654d
+			x: -2.8948d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "0AE34AAAE6922274"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 11.249999999999947d
+			width: 0.1654d
+			x: -2.7655d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "768D4F9317F6F7F6"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 18.750000000000004d
+			width: 0.1654d
+			x: -2.6396d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "53B5218A9E990CFE"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 26.249999999999925d
+			width: 0.1654d
+			x: -2.5191d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "4FC33309A8EAD73C"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 33.750000000000064d
+			width: 0.1654d
+			x: -2.4062d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "15B04D9B0E8A4ABC"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 41.24999999999992d
+			width: 0.1654d
+			x: -2.3027d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "11E5F5C77B298A26"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 48.75000000000001d
+			width: 0.1654d
+			x: -2.2105d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "0A045529038FC054"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 56.24999999999992d
+			width: 0.1654d
+			x: -2.1311d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "2FD3A1311DE2C9E3"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 63.74999999999993d
+			width: 0.1654d
+			x: -2.0659d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "4B046C47C0D197D1"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 71.25d
+			width: 0.1654d
+			x: -2.016d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "03D503CCAC9124EF"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 78.75000000000006d
+			width: 0.1654d
+			x: -1.9823d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 5952949
+			height: 0.09d
+			id: "411F125B1AEEB91C"
+			image: "#5AD5B5"
+			order: -28
+			position_locked: 1b
+			rotation: 86.25d
+			width: 0.1654d
+			x: -1.9653d
+			y: -0.0652d
+		}
+		{
+			height: 0.294d
+			id: "455399B8E2C204CB"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.6117d
+			x: -2.96d
+			y: 1.48d
+		}
+		{
+			alpha: 215
+			height: 1.8993d
+			id: "45E982DB9AC392F9"
+			image: "powahbeyondnitro:item/crystal_viberion"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.8993d
+			x: -2.96d
+			y: 14.504d
+		}
+		{
+			alpha: 225
+			color: 1512994
+			height: 18.7343d
+			id: "0BC228861FB7605B"
+			image: "#171622"
+			order: -55
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4318d
+			x: 2.96d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "2814454424C95FC8"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: 2.96d
+			y: -2.627d
+		}
+		{
+			height: 0.09d
+			id: "2DFD399A31D2B144"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: 2.96d
+			y: 13.431d
+		}
+		{
+			height: 0.09d
+			id: "0243BBC9B24AE7D5"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: 0.2035d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "705B75800595BAF3"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: 5.7165d
+			y: 5.402d
+		}
+		{
+			height: 0.1036d
+			id: "3380C9B7B75F6CEA"
+			image: "#B783E3"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.0563d
+			x: 2.96d
+			y: -2.59d
+		}
+		{
+			height: 0.515d
+			id: "35FD4AD1AE7332F2"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.67167d
+			x: 3.35d
+			y: -1.97d
+		}
+		{
+			height: 0.665d
+			id: "5E47CD59528EF3B5"
+			image: "powahbeyondnitro:item/crystal_oblivion"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.665d
+			x: 1.78d
+			y: -1.97d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "04B385971957141C"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 93.74999999999972d
+			width: 0.1654d
+			x: 3.9547d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "7077934485AB25DC"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 101.25000000000016d
+			width: 0.1654d
+			x: 3.9377d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "2EBCCCB060F5946A"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 108.74999999999987d
+			width: 0.1654d
+			x: 3.904d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "7ED4AE1B3F19F998"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 116.2500000000002d
+			width: 0.1654d
+			x: 3.8541d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "6063D8AAF0995641"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 123.74999999999982d
+			width: 0.1654d
+			x: 3.7889d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "4900D8D61AAFEA6C"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 131.25000000000017d
+			width: 0.1654d
+			x: 3.7095d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "1F8CB218069237C8"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 138.74999999999994d
+			width: 0.1654d
+			x: 3.6173d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "33E28F304DB4FC05"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 146.25000000000009d
+			width: 0.1654d
+			x: 3.5138d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "32DFAFD5B3CB4A07"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 153.74999999999994d
+			width: 0.1654d
+			x: 3.4009d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "317C92E64650B28F"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 161.25d
+			width: 0.1654d
+			x: 3.2804d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "348F4F559F5C9CB0"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 168.75d
+			width: 0.1654d
+			x: 3.1545d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "0E35475D5A27DC65"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 176.25d
+			width: 0.1654d
+			x: 3.0252d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "4F842082F915D90D"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -176.25d
+			width: 0.1654d
+			x: 2.8948d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "5E534165792B9216"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -168.75d
+			width: 0.1654d
+			x: 2.7655d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "7A9C1EF7434ECF05"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -161.25000000000009d
+			width: 0.1654d
+			x: 2.6396d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "4577C4A577681960"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -153.74999999999994d
+			width: 0.1654d
+			x: 2.5191d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "362165308A3B1465"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -146.25000000000009d
+			width: 0.1654d
+			x: 2.4062d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "6967F9E16E16D435"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -138.74999999999994d
+			width: 0.1654d
+			x: 2.3027d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "61B70A86512F823B"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -131.25d
+			width: 0.1654d
+			x: 2.2105d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "57D337A840A0B4FD"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -123.74999999999999d
+			width: 0.1654d
+			x: 2.1311d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "42C811483E7F2320"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -116.2500000000001d
+			width: 0.1654d
+			x: 2.0659d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "28C222D9440ED157"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -108.75000000000003d
+			width: 0.1654d
+			x: 2.016d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "639D365664D26B90"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -101.25000000000001d
+			width: 0.1654d
+			x: 1.9823d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "6A881F25067D0C41"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -93.75d
+			width: 0.1654d
+			x: 1.9653d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "654497E1287487B4"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -86.25000000000001d
+			width: 0.1654d
+			x: 1.9653d
+			y: -0.0652d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "35A3CDD9BFF5BEA1"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -78.74999999999999d
+			width: 0.1654d
+			x: 1.9823d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "28B1CD68CBB857D4"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -71.25000000000011d
+			width: 0.1654d
+			x: 2.016d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "449942962969881C"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -63.749999999999915d
+			width: 0.1654d
+			x: 2.0659d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "2292BF0B26998FCD"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -56.25d
+			width: 0.1654d
+			x: 2.1311d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "12309F72EACA02BE"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -48.750000000000064d
+			width: 0.1654d
+			x: 2.2105d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "3671AF04CA3DC19D"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -41.249999999999964d
+			width: 0.1654d
+			x: 2.3027d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "19187573906F3414"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -33.750000000000085d
+			width: 0.1654d
+			x: 2.4062d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "0C2C296C4DAA5D09"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -26.249999999999993d
+			width: 0.1654d
+			x: 2.5191d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "471FEB6228F910B5"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -18.749999999999936d
+			width: 0.1654d
+			x: 2.6396d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "603A4CD98EE89D91"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -11.250000000000018d
+			width: 0.1654d
+			x: 2.7655d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "1F1B9B3C4BAD7A08"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: -3.75000000000001d
+			width: 0.1654d
+			x: 2.8948d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "56B0A4FAF7E9C073"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 3.749999999999991d
+			width: 0.1654d
+			x: 3.0252d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "73F51DACAE2834B7"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 11.249999999999975d
+			width: 0.1654d
+			x: 3.1545d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "51C68608A640E4E8"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 18.750000000000004d
+			width: 0.1654d
+			x: 3.2804d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "362719706607B4E7"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 26.24999999999999d
+			width: 0.1654d
+			x: 3.4009d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "3FA520994E1316C1"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 33.7499999999999d
+			width: 0.1654d
+			x: 3.5138d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "7143790CF653AEFD"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 41.250000000000014d
+			width: 0.1654d
+			x: 3.6173d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "6B011FA43B4F4EEC"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 48.75000000000001d
+			width: 0.1654d
+			x: 3.7095d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "43617FDEB1D97544"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 56.24999999999992d
+			width: 0.1654d
+			x: 3.7889d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "7E11A6A491C56E71"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 63.74999999999993d
+			width: 0.1654d
+			x: 3.8541d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "6661853F960F3035"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 71.25d
+			width: 0.1654d
+			x: 3.904d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "3EFB2FD1F01DB925"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 78.74999999999993d
+			width: 0.1654d
+			x: 3.9377d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 12026851
+			height: 0.09d
+			id: "701F564DE699DB18"
+			image: "#B783E3"
+			order: -28
+			position_locked: 1b
+			rotation: 86.25000000000028d
+			width: 0.1654d
+			x: 3.9547d
+			y: -0.0652d
+		}
+		{
+			height: 0.294d
+			id: "0AAC0BCCD7F3AA08"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.6117d
+			x: 2.96d
+			y: 1.48d
+		}
+		{
+			alpha: 215
+			height: 1.8993d
+			id: "6C27B45C2D941B48"
+			image: "powahbeyondnitro:item/crystal_oblivion"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.8993d
+			x: 2.96d
+			y: 14.504d
+		}
+		{
+			alpha: 225
+			color: 1512994
+			height: 18.7343d
+			id: "431D4570D23BC497"
+			image: "#171622"
+			order: -55
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4318d
+			x: 8.88d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "6F337568E263E6F7"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: 8.88d
+			y: -2.627d
+		}
+		{
+			height: 0.09d
+			id: "143EB096928E1A20"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.4448d
+			x: 8.88d
+			y: 13.431d
+		}
+		{
+			height: 0.09d
+			id: "3BD589D411AE5C69"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: 6.1235d
+			y: 5.402d
+		}
+		{
+			height: 0.09d
+			id: "6DBCFF2E80BBF119"
+			image: "#66533A"
+			order: -35
+			position_locked: 1b
+			rotation: 90.0d
+			width: 18.7473d
+			x: 11.6365d
+			y: 5.402d
+		}
+		{
+			height: 0.1036d
+			id: "6E6AC716C206AD36"
+			image: "#9BA8C3"
+			order: -25
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.0563d
+			x: 8.88d
+			y: -2.59d
+		}
+		{
+			height: 0.515d
+			id: "3A6639779596C62C"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.72167d
+			x: 9.27d
+			y: -1.97d
+		}
+		{
+			height: 0.665d
+			id: "74F7ACC03BEAF1FA"
+			image: "powahbeyondnitro:item/crystal_singularity"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.665d
+			x: 7.25d
+			y: -1.97d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "7C18032BD950A934"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 93.74999999999972d
+			width: 0.1654d
+			x: 9.8747d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "76912EB858E01409"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 101.25000000000016d
+			width: 0.1654d
+			x: 9.8577d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "2B2F0BF5C776B67A"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 108.74999999999987d
+			width: 0.1654d
+			x: 9.824d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "36677D1B1E0DDA64"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 116.24999999999994d
+			width: 0.1654d
+			x: 9.7741d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "09ECB09F5BF03C5B"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 123.75000000000004d
+			width: 0.1654d
+			x: 9.7089d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "74AECD333963F775"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 131.25000000000017d
+			width: 0.1654d
+			x: 9.6295d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "6D4C45224B253A28"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 138.7500000000001d
+			width: 0.1654d
+			x: 9.5373d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "334DB37F953DDD27"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 146.24999999999974d
+			width: 0.1654d
+			x: 9.4338d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "5EF78A2659F3CD74"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 153.7500000000002d
+			width: 0.1654d
+			x: 9.3209d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "74EB148D3D7D826B"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 161.24999999999991d
+			width: 0.1654d
+			x: 9.2004d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "61BFBCC9B44B474D"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 168.75d
+			width: 0.1654d
+			x: 9.0745d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "213BDF70C0DA74AF"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 176.25d
+			width: 0.1654d
+			x: 8.9452d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "6F5B912B7D374A4E"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -176.25d
+			width: 0.1654d
+			x: 8.8148d
+			y: 0.9947d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "6F7E54B5FB49D2FD"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -168.75d
+			width: 0.1654d
+			x: 8.6855d
+			y: 0.9777d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "033123B6CFA232AA"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -161.24999999999997d
+			width: 0.1654d
+			x: 8.5596d
+			y: 0.944d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "474ED22EB5F0E7DA"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -153.7499999999999d
+			width: 0.1654d
+			x: 8.4391d
+			y: 0.8941d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "09016E7797E90487"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -146.25000000000009d
+			width: 0.1654d
+			x: 8.3262d
+			y: 0.8289d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "3C7523FF90105331"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -138.7500000000001d
+			width: 0.1654d
+			x: 8.2227d
+			y: 0.7495d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "018C741279FB57CD"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -131.2500000000002d
+			width: 0.1654d
+			x: 8.1305d
+			y: 0.6573d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "3FF97C134373E641"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -123.74999999999999d
+			width: 0.1654d
+			x: 8.0511d
+			y: 0.5538d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "442F5FAF3AD0E4F6"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -116.24999999999997d
+			width: 0.1654d
+			x: 7.9859d
+			y: 0.4409d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "35539715E29718E0"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -108.74999999999989d
+			width: 0.1654d
+			x: 7.936d
+			y: 0.3204d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "0BAF9B0BFD615CC8"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -101.25000000000016d
+			width: 0.1654d
+			x: 7.9023d
+			y: 0.1945d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "2BF2455C7266F25D"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -93.7499999999997d
+			width: 0.1654d
+			x: 7.8853d
+			y: 0.0652d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "4C73E68D1EA66055"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -86.2500000000003d
+			width: 0.1654d
+			x: 7.8853d
+			y: -0.0652d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "70A942486BCE9385"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -78.74999999999984d
+			width: 0.1654d
+			x: 7.9023d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "7385D5C0D5EA60F2"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -71.25000000000011d
+			width: 0.1654d
+			x: 7.936d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "182944220282BC73"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -63.75000000000004d
+			width: 0.1654d
+			x: 7.9859d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "46197ECC3A18BEF7"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -56.25d
+			width: 0.1654d
+			x: 8.0511d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "0B0DAF181D17B8BE"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -48.749999999999744d
+			width: 0.1654d
+			x: 8.1305d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "582F07491F3AD53D"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -41.25000000000035d
+			width: 0.1654d
+			x: 8.2227d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "4B77407AA81C87CD"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -33.74999999999992d
+			width: 0.1654d
+			x: 8.3262d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "732B43C2D44C3E88"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -26.24999999999993d
+			width: 0.1654d
+			x: 8.4391d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "0F4BB055E902B859"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -18.75000000000003d
+			width: 0.1654d
+			x: 8.5596d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "7B75D2C90D8D5430"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -11.24999999999999d
+			width: 0.1654d
+			x: 8.6855d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "13991F960083C59F"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: -3.7500000000000004d
+			width: 0.1654d
+			x: 8.8148d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "5AAFED6FE55B992E"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 3.7500000000000004d
+			width: 0.1654d
+			x: 8.9452d
+			y: -0.9947d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "42143BE2C08BB3C4"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 11.249999999999918d
+			width: 0.1654d
+			x: 9.0745d
+			y: -0.9777d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "11EB03B750577DB1"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 18.7500000000001d
+			width: 0.1654d
+			x: 9.2004d
+			y: -0.944d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "27CD909A3259589B"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 26.24999999999986d
+			width: 0.1654d
+			x: 9.3209d
+			y: -0.8941d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "179DB9B5FD92E190"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 33.750000000000064d
+			width: 0.1654d
+			x: 9.4338d
+			y: -0.8289d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "356F784DF852BCD2"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 41.250000000000014d
+			width: 0.1654d
+			x: 9.5373d
+			y: -0.7495d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "67E3A1964C807936"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 48.749999999999794d
+			width: 0.1654d
+			x: 9.6295d
+			y: -0.6573d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "5C91988668D22FE9"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 56.2500000000004d
+			width: 0.1654d
+			x: 9.7089d
+			y: -0.5538d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "4EB91C6D57B21D15"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 63.74999999999967d
+			width: 0.1654d
+			x: 9.7741d
+			y: -0.4409d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "75DADE70773FC3F6"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 71.25d
+			width: 0.1654d
+			x: 9.824d
+			y: -0.3204d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "2518663E821F9895"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 78.74999999999993d
+			width: 0.1654d
+			x: 9.8577d
+			y: -0.1945d
+		}
+		{
+			alpha: 165
+			color: 10201283
+			height: 0.09d
+			id: "437A36253B3D6754"
+			image: "#9BA8C3"
+			order: -28
+			position_locked: 1b
+			rotation: 86.25000000000028d
+			width: 0.1654d
+			x: 9.8747d
+			y: -0.0652d
+		}
+		{
+			height: 0.294d
+			id: "08F6221985287F6F"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.6117d
+			x: 8.88d
+			y: 1.48d
+		}
+		{
+			alpha: 215
+			height: 1.8993d
+			id: "5E916213D2B6D304"
+			image: "powahbeyondnitro:item/crystal_singularity"
+			order: -12
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.8993d
+			x: 8.88d
+			y: 14.504d
+		}
+		{
+			height: 0.2849d
+			id: "28DEB56592C60A65"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 25.9d
+			x: 0.0d
+			y: 17.02d
+		}
+		{
+			alpha: 90
+			height: 2.59d
+			id: "1432A2A6B6E5DE4C"
+			image: "lollipop:textures/misc/magic/rune_circle.png"
+			order: -26
+			position_locked: 1b
+			rotation: 0.0d
+			width: 2.59d
+			x: 0.0d
+			y: 15.54d
+		}
+		{
+			height: 0.3712d
+			id: "1F46471F32A11414"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: -8.88d
+			y: 0.99d
+		}
+		{
+			height: 0.3712d
+			id: "7E3BB92E03DC7DAE"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: -8.88d
+			y: 3.367d
+		}
+		{
+			height: 0.3712d
+			id: "1F41AFE514547A82"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: -8.88d
+			y: 5.957d
+		}
+		{
+			height: 0.3712d
+			id: "510BFACB3327D3C6"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -10.212d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "046B362F92AB282D"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -7.548d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "50BB0080F1E33A7F"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -10.212d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "78523FFCD6FF4ED6"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -7.548d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "3963A9F4ADA53589"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: -2.96d
+			y: 0.99d
+		}
+		{
+			height: 0.3712d
+			id: "31ADE4BD1AF5638B"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: -2.96d
+			y: 3.367d
+		}
+		{
+			height: 0.3712d
+			id: "6578348C8A46B6CA"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: -2.96d
+			y: 5.957d
+		}
+		{
+			height: 0.3712d
+			id: "4ECAD61269DF57A9"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -4.292d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "1A8D96303DC1A116"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -1.628d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "1B36D18AA62A650A"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -4.292d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "25D6DE407845A8E6"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: -1.628d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "47D29D5D940A99F5"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: 2.96d
+			y: 0.99d
+		}
+		{
+			height: 0.3712d
+			id: "5D5092215F7E4020"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: 2.96d
+			y: 3.367d
+		}
+		{
+			height: 0.3712d
+			id: "79EB00E636F65157"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: 2.96d
+			y: 5.957d
+		}
+		{
+			height: 0.3712d
+			id: "381CC5F2D52406BB"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 1.628d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "0BEE0EF9F7A6E310"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 4.292d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "075AB954D2A9BC0A"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 1.628d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "132445AFA089F3B4"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 4.292d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "516410EC3E928E3C"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: 8.88d
+			y: 0.99d
+		}
+		{
+			height: 0.3712d
+			id: "3EC5B3BFB1597849"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: 8.88d
+			y: 3.367d
+		}
+		{
+			height: 0.3712d
+			id: "1A0DBCD3BBDE101D"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 4.7483d
+			x: 8.88d
+			y: 5.957d
+		}
+		{
+			height: 0.3712d
+			id: "78F33E6FABC5B0B5"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 7.548d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "14BDDBE7357D508B"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 10.212d
+			y: 8.917d
+		}
+		{
+			height: 0.3712d
+			id: "3487D0D20171DB87"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 7.548d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "2CF3A0C061006254"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 2.8058d
+			x: 10.212d
+			y: 11.877d
+		}
+		{
+			height: 0.3712d
+			id: "1D62401C27933308"
+			image: ""
+			order: 15
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 5.18d
+			x: 0.0d
+			y: 16.317d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "10A292CDCA4F6135"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: -9.5275d
+			y: 0.0d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "1BE05AC659C50746"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: -10.175d
+			y: 1.295d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "466E11F37D34BF17"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: -9.5275d
+			y: 2.59d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "1391B218D3A1A86E"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815835984d
+			width: 0.2167d
+			x: -9.7273d
+			y: 2.5382d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "0A9789C3ED497FE3"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815835984d
+			width: 0.2167d
+			x: -9.7273d
+			y: 2.6418d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "3EF63F627F5DE32D"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: -8.2325d
+			y: 2.59d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "5FB40FD291179185"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: -7.585d
+			y: 3.885d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "2BAE4696402EFF1A"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: -8.2325d
+			y: 5.18d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "1387BA4714913E13"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416412d
+			width: 0.2167d
+			x: -8.0327d
+			y: 5.2318d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "097722F30E046DF6"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416412d
+			width: 0.2167d
+			x: -8.0327d
+			y: 5.1282d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "1D28D27CBB287F70"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: -3.6075d
+			y: 0.0d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "0A10186F00C17E63"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: -4.255d
+			y: 1.295d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "69A8B41B82D8499B"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: -3.6075d
+			y: 2.59d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "432C1A3B9280278D"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815835856d
+			width: 0.2167d
+			x: -3.8073d
+			y: 2.5382d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "3E5554A175C10DAF"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815835856d
+			width: 0.2167d
+			x: -3.8073d
+			y: 2.6418d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "5502EE200B07C212"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: -2.3125d
+			y: 2.59d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "047820D179C4DEAE"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: -1.665d
+			y: 3.885d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "73E2C71715B2354A"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: -2.3125d
+			y: 5.18d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "3123BBA6053401D8"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416417d
+			width: 0.2167d
+			x: -2.1127d
+			y: 5.2318d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "04976ECD96855F06"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416417d
+			width: 0.2167d
+			x: -2.1127d
+			y: 5.1282d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "325A6D1D3D7A8E43"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: 2.3125d
+			y: 0.0d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "29273B1677473C99"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: 1.665d
+			y: 1.295d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "026CB4765489445C"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: 2.3125d
+			y: 2.59d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "561DB75767435BD6"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583592d
+			width: 0.2167d
+			x: 2.1127d
+			y: 2.5382d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "17C57A85162373FE"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583592d
+			width: 0.2167d
+			x: 2.1127d
+			y: 2.6418d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "2DEE218572CEFB4E"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: 3.6075d
+			y: 2.59d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "261D8261426C86EE"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: 4.255d
+			y: 3.885d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "615B26EE0437F0D4"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: 3.6075d
+			y: 5.18d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "7FB89F7E57B428D4"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416423d
+			width: 0.2167d
+			x: 3.8073d
+			y: 5.2318d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "36B2FBF41E1CE9D7"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416423d
+			width: 0.2167d
+			x: 3.8073d
+			y: 5.1282d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "284B9F830A822F18"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: 8.2325d
+			y: 0.0d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "7D9A2D9149319E7C"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: 7.585d
+			y: 1.295d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "4EA4BAC86643FA36"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: 8.2325d
+			y: 2.59d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "5A4E1E50CEA42FCF"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815835984d
+			width: 0.2167d
+			x: 8.0327d
+			y: 2.5382d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "16FA0F775172B4FA"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815835984d
+			width: 0.2167d
+			x: 8.0327d
+			y: 2.6418d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "4EC6DD5FF5FF50A8"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: 9.5275d
+			y: 2.59d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "4C3A9A8E0D0B0653"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 3.0346d
+			x: 10.175d
+			y: 3.885d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "3AC086378DD1F60D"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: 9.5275d
+			y: 5.18d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "32B01EC3446806C2"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416412d
+			width: 0.2167d
+			x: 9.7273d
+			y: 5.2318d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "136EA00222E3BF59"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416412d
+			width: 0.2167d
+			x: 9.7273d
+			y: 5.1282d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "30AFBF4583049BED"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.9196d
+			x: -5.92d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "40D8780E9488C52D"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815835835d
+			width: 0.2167d
+			x: -3.8073d
+			y: -0.0518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "2CEBF6E4D2B50763"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815835835d
+			width: 0.2167d
+			x: -3.8073d
+			y: 0.0518d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "034DD111E7592C48"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.9196d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "30C595866BE32C7D"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.3843518158359d
+			width: 0.2167d
+			x: 2.1127d
+			y: -0.0518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "1BEEB7850D9E20AA"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.3843518158359d
+			width: 0.2167d
+			x: 2.1127d
+			y: 0.0518d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "1DC04EC4D2483AD1"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.9196d
+			x: 5.92d
+			y: 0.0d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "57EF1381C3B1FFDE"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583596d
+			width: 0.2167d
+			x: 8.0327d
+			y: -0.0518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "00C081FE33AF3E2C"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583596d
+			width: 0.2167d
+			x: 8.0327d
+			y: 0.0518d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "056D83CAC77227D6"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: -8.88d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "0193B7EEED773190"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.2504d
+			x: -10.2675d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "63A4A3B121356802"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: -11.655d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "3AD7AB748AC190ED"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7396d
+			x: -10.915d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "5F4AE1A0F7E777C9"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583607d
+			width: 0.2167d
+			x: -11.0223d
+			y: 8.0882d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "41387A4BF55E3BC5"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583607d
+			width: 0.2167d
+			x: -11.0223d
+			y: 8.1918d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "7672AC56820F09DA"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: -8.88d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "510CC1298DA77CCC"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.2504d
+			x: -7.4925d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "0C6237374FEDFF31"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: -6.105d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "48702475B6782CFB"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.7396d
+			x: -6.845d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "64E21D4752388392"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416392d
+			width: 0.2167d
+			x: -6.7377d
+			y: 8.1918d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "3231335650E7DB1F"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416392d
+			width: 0.2167d
+			x: -6.7377d
+			y: 8.0882d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "2323DAD04C96945B"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: -2.96d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "1645B31C7F3671E8"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.2504d
+			x: -4.3475d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "537E86E897E49BC5"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: -5.735d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "4FD30C86886A8D69"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7396d
+			x: -4.995d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "480B5FBAA1FDD48C"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583594d
+			width: 0.2167d
+			x: -5.1023d
+			y: 8.0882d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "3DC58C574A55C4E9"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583594d
+			width: 0.2167d
+			x: -5.1023d
+			y: 8.1918d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "7B155CC172B9ACF9"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: -2.96d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "320D9779A8976ACF"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.0346d
+			x: -1.665d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "1BEE59F63E1DE793"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: -0.37d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "0E747194762A4C06"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: -1.0175d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "42F3B32099DB798A"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.615648184164d
+			width: 0.2167d
+			x: -0.8177d
+			y: 8.1918d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "38F960DDAB16A0F3"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.615648184164d
+			width: 0.2167d
+			x: -0.8177d
+			y: 8.0882d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "235448E44F1D7B01"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: 2.96d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "400FACCD70512CD9"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.0346d
+			x: 1.665d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "0492A340CF1B50E2"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: 0.37d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "124C845F72E5555D"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: 1.0175d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "1F0E155CEECC474C"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815836006d
+			width: 0.2167d
+			x: 0.8177d
+			y: 8.0882d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "5E7F1EA74C199CE1"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815836006d
+			width: 0.2167d
+			x: 0.8177d
+			y: 8.1918d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "3324FB4CE7FEA8FF"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: 2.96d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "520EB9C524EE90CD"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.2504d
+			x: 4.3475d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "75F6CCEA606439D1"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: 5.735d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "278569BF9A54BA69"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.7396d
+			x: 4.995d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "38BD11562D5E6A9C"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416406d
+			width: 0.2167d
+			x: 5.1023d
+			y: 8.1918d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "1125BC4197AD3DD8"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416406d
+			width: 0.2167d
+			x: 5.1023d
+			y: 8.0882d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "6E867F41BAE43292"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: 8.88d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "6371FD2CBC0D06AC"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.2504d
+			x: 7.4925d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "45C8E0648F21619B"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: 6.105d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "1A70B2A3F82C12D4"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7396d
+			x: 6.845d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "5881B7DBDCD0FD55"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583607d
+			width: 0.2167d
+			x: 6.7377d
+			y: 8.0882d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "7EB77B963FB95614"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583607d
+			width: 0.2167d
+			x: 6.7377d
+			y: 8.1918d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "7DBCD196A1401A38"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: 8.88d
+			y: 2.6825d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "6C922284D67CA0D1"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.2504d
+			x: 10.2675d
+			y: 2.775d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "5830B4C3CC915B09"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 6.2721d
+			x: 11.655d
+			y: 5.4575d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "0F7A1E0E17C712D8"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.7396d
+			x: 10.915d
+			y: 8.14d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "1C61F9CAFC543C0F"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416392d
+			width: 0.2167d
+			x: 11.0223d
+			y: 8.1918d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "3F8AC8EF3059E25C"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416392d
+			width: 0.2167d
+			x: 11.0223d
+			y: 8.0882d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "508BE9EFE47A5D27"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.2288d
+			x: -8.88d
+			y: 2.4975d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "6754154D9F99047D"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.4663d
+			x: -10.36d
+			y: 2.405d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "281B85BDAA4BC9FC"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 10.1571d
+			x: -11.84d
+			y: 6.7525d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "47BF780AEDAEF6B5"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.9555d
+			x: -11.0075d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "63A10C05AE311FF1"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.38435181583607d
+			width: 0.2167d
+			x: -11.0223d
+			y: 11.0482d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "080DDE1EDCEF6153"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.38435181583607d
+			width: 0.2167d
+			x: -11.0223d
+			y: 11.1518d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "5CCB52C54AF6A996"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.2288d
+			x: -8.88d
+			y: 2.4975d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "23A856B213AC8B43"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.4663d
+			x: -7.4d
+			y: 2.405d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "4E17F80282761D31"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 10.1571d
+			x: -5.92d
+			y: 6.7525d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "33F4F60237C23C81"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.9555d
+			x: -6.7525d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "0908ED0D47BDC74B"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416392d
+			width: 0.2167d
+			x: -6.7377d
+			y: 11.1518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "26D67A253CBB8444"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416392d
+			width: 0.2167d
+			x: -6.7377d
+			y: 11.0482d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "2F0487A65AF128B6"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: -3.6075d
+			y: 2.59d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "02CA920085493939"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.6246d
+			x: -4.255d
+			y: 4.995d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "12E0C7D8CDCC4761"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: -3.6075d
+			y: 7.4d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "426C538070DE704E"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 4.3296d
+			x: -2.96d
+			y: 9.25d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "763615D6C1D60A90"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: -3.6075d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "7C3D0EDD4339AB9D"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416406d
+			width: 0.2167d
+			x: -3.4077d
+			y: 11.1518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "395B5C070E651D6D"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416406d
+			width: 0.2167d
+			x: -3.4077d
+			y: 11.0482d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "139D340ACB9AC6DA"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.2288d
+			x: -2.96d
+			y: 2.4975d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "59167311A5B42D63"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.2504d
+			x: -1.5725d
+			y: 2.405d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "6EA29D963426D7B4"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 10.1571d
+			x: -0.185d
+			y: 6.7525d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "36ED89D878465A90"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.7396d
+			x: -0.925d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "2863D29BCDB9A40A"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.615648184164d
+			width: 0.2167d
+			x: -0.8177d
+			y: 11.1518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "31BA2B723536DC84"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.615648184164d
+			width: 0.2167d
+			x: -0.8177d
+			y: 11.0482d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "6BEBE9B15A3ECFB4"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.2288d
+			x: 2.96d
+			y: 2.4975d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "68F2A69116C97DF4"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.2504d
+			x: 1.5725d
+			y: 2.405d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "7E06857A0D49CCE6"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 10.1571d
+			x: 0.185d
+			y: 6.7525d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "1E946774E865C56D"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.7396d
+			x: 0.925d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "36E386B31AD21C26"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 36.384351815836006d
+			width: 0.2167d
+			x: 0.8177d
+			y: 11.0482d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "04EBDD65491485F1"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -36.384351815836006d
+			width: 0.2167d
+			x: 0.8177d
+			y: 11.1518d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "41EFA8A14D04A219"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.2288d
+			x: 2.96d
+			y: 2.4975d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "3F827805252B0932"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.4663d
+			x: 4.44d
+			y: 2.405d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "52EB54A04901F3E6"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 10.1571d
+			x: 5.92d
+			y: 6.7525d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "7CB431478D6FF39F"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.9555d
+			x: 5.0875d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "4ADA7DBA032DC437"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416406d
+			width: 0.2167d
+			x: 5.1023d
+			y: 11.1518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "7B9D59892F9429C6"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416406d
+			width: 0.2167d
+			x: 5.1023d
+			y: 11.0482d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "40E72312BB9F11EE"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: 8.2325d
+			y: 2.59d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "35B6B561B311E3AA"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 5.6246d
+			x: 7.585d
+			y: 4.995d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "15ADECC13351B626"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 1.5238d
+			x: 8.2325d
+			y: 7.4d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "0385F0FC94275A7A"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 4.3296d
+			x: 8.88d
+			y: 9.25d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "1A75108A5F3DA42F"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.5238d
+			x: 8.2325d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "7B3A5BDAF73AC0FF"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416392d
+			width: 0.2167d
+			x: 8.4323d
+			y: 11.1518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "563C5BF7D2A59A37"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416392d
+			width: 0.2167d
+			x: 8.4323d
+			y: 11.0482d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "466B5205FF1A07FC"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: -90.0d
+			width: 0.2288d
+			x: 8.88d
+			y: 2.4975d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "34899EAA1D3C4677"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 0.0d
+			width: 3.4663d
+			x: 10.36d
+			y: 2.405d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "337676A50AFCF023"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 10.1571d
+			x: 11.84d
+			y: 6.7525d
+		}
+		{
+			alpha: 160
+			color: 6705978
+			height: 0.09d
+			id: "3688C7EC4D9464C6"
+			image: "#66533A"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.9555d
+			x: 11.0075d
+			y: 11.1d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "5F12550D8547325B"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.61564818416392d
+			width: 0.2167d
+			x: 11.0223d
+			y: 11.1518d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "57C302014E66B746"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.61564818416392d
+			width: 0.2167d
+			x: 11.0223d
+			y: 11.0482d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "10F98408BCF02EFC"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 0.2288d
+			x: 8.88d
+			y: 0.0925d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "20E58FAB539F6E5B"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 5.1929d
+			x: 6.66d
+			y: 0.185d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "041F89F81473BB9F"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 8.4305d
+			x: 4.44d
+			y: 3.7925d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "12DC96C60790C1A6"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 1.7396d
+			x: 3.7d
+			y: 7.4d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "7802C6407F36A464"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 90.0d
+			width: 9.5096d
+			x: 2.96d
+			y: 11.47d
+		}
+		{
+			alpha: 160
+			color: 15907945
+			height: 0.09d
+			id: "34C426CB81123A17"
+			image: "#F2BC69"
+			order: -19
+			position_locked: 1b
+			rotation: 180.0d
+			width: 3.4663d
+			x: 1.48d
+			y: 15.54d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "5C062142415C7C1E"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: -143.615648184164d
+			width: 0.2167d
+			x: 0.8473d
+			y: 15.5918d
+		}
+		{
+			alpha: 180
+			color: 15907945
+			height: 0.09d
+			id: "73FBD9C1EFB1E3A5"
+			image: "#F2BC69"
+			order: -18
+			position_locked: 1b
+			rotation: 143.615648184164d
+			width: 0.2167d
+			x: 0.8473d
+			y: 15.4882d
+		}
+		{
+			height: 0.1406d
+			id: "0F8BF032143801DD"
+			image: "#FFD780"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2812d
+			x: -4.625d
+			y: -6.1642d
+		}
+		{
+			height: 0.1406d
+			id: "066AF9EB38B87E38"
+			image: "#FFD780"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.2812d
+			x: -4.7656d
+			y: -6.0236d
+		}
+		{
+			height: 0.1406d
+			id: "097301C2F5401B43"
+			image: "#FFD780"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.5624d
+			x: -4.7656d
+			y: -5.883d
+		}
+		{
+			height: 0.1406d
+			id: "05A680F4735F897A"
+			image: "#FFD780"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1406d
+			x: -4.6953d
+			y: -5.7424d
+		}
+		{
+			height: 0.1406d
+			id: "0DE86EA86F986FC1"
+			image: "#FFD780"
+			order: -4
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.1406d
+			x: -4.8359d
+			y: -5.6018d
+		}
+		{
+			height: 0.9472d
+			id: "07222451123B8A44"
+			image: "minecraft:item/nether_star"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 0.9472d
+			x: 4.7656d
+			y: -5.883d
+		}
+		{
+			height: 29.3533d
+			id: "0D4E9492187F1F5F"
+			image: "kubejs:textures/gui/reforged_journal/ilii_beyond.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 31.08d
+			x: 0.0d
+			y: 5.18d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1C8451F36BF31C75"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:crystal_aurion"
+			}
+			id: "2B20A3459A2FADA0"
+			rewards: [{
+				id: "0986390BFE697902"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.65d
+			tasks: [{
+				consume_items: false
+				id: "0CC42DF1E24B9ABB"
+				item: { count: 1, id: "powahbeyondnitro:crystal_aurion" }
+				type: "item"
+			}]
+			x: -8.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B20A3459A2FADA0"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:capacitor_aurion"
+			}
+			id: "5D725095233653CE"
+			rewards: [{
+				id: "51F8F0A428274912"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "5EFF9DFE7011307B"
+				item: { count: 1, id: "powahbeyondnitro:capacitor_aurion" }
+				type: "item"
+			}]
+			x: -8.88d
+			y: 2.59d
+		}
+		{
+			dependencies: ["5D725095233653CE"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energizing_rod_aurion"
+			}
+			id: "5ACC4E234AEAC897"
+			rewards: [{
+				id: "52C3B78AD85F6754"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "27F1EB78E7895388"
+				item: { count: 1, id: "powahbeyondnitro:energizing_rod_aurion" }
+				type: "item"
+			}]
+			x: -8.88d
+			y: 5.18d
+		}
+		{
+			dependencies: ["5D725095233653CE"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cell_aurion"
+			}
+			id: "38F4DEFEE60CC77B"
+			optional: true
+			rewards: [{
+				id: "6C56EF5E5A141779"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "0CC2F1ACD50EF1DC"
+				item: { count: 1, id: "powahbeyondnitro:energy_cell_aurion" }
+				type: "item"
+			}]
+			x: -10.212d
+			y: 8.14d
+		}
+		{
+			dependencies: ["5D725095233653CE"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:reactor_aurion"
+			}
+			id: "0F507EE9B3B23218"
+			optional: true
+			rewards: [{
+				id: "2885FF146B11E7B9"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "21ECD89573C27DC0"
+				item: { count: 1, id: "powahbeyondnitro:reactor_aurion" }
+				type: "item"
+			}]
+			x: -7.548d
+			y: 8.14d
+		}
+		{
+			dependencies: ["5D725095233653CE"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cable_aurion"
+			}
+			id: "6A900DAF56CCCB84"
+			optional: true
+			rewards: [{
+				id: "0F94454B54E69CF7"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "238BB83825E91A5F"
+				item: { count: 1, id: "powahbeyondnitro:energy_cable_aurion" }
+				type: "item"
+			}]
+			x: -10.212d
+			y: 11.1d
+		}
+		{
+			dependencies: ["5D725095233653CE"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:ender_gate_aurion"
+			}
+			id: "5C895C01429F8D7E"
+			optional: true
+			rewards: [{
+				id: "546522ECD740CB5A"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "0EFEBEEA401A3D8A"
+				item: { count: 1, id: "powahbeyondnitro:ender_gate_aurion" }
+				type: "item"
+			}]
+			x: -7.548d
+			y: 11.1d
+		}
+		{
+			dependencies: ["2B20A3459A2FADA0"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:crystal_viberion"
+			}
+			id: "41BDF0AD1BF7A829"
+			rewards: [{
+				id: "6D1E4EC5C47B9646"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.65d
+			tasks: [{
+				consume_items: false
+				id: "6D16F6CC00440EDF"
+				item: { count: 1, id: "powahbeyondnitro:crystal_viberion" }
+				type: "item"
+			}]
+			x: -2.96d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41BDF0AD1BF7A829"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:capacitor_viberion"
+			}
+			id: "647CFF117F61D46D"
+			rewards: [{
+				id: "52DDCA410DA01BA6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "238F705757BF97A2"
+				item: { count: 1, id: "powahbeyondnitro:capacitor_viberion" }
+				type: "item"
+			}]
+			x: -2.96d
+			y: 2.59d
+		}
+		{
+			dependencies: ["647CFF117F61D46D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energizing_rod_viberion"
+			}
+			id: "19D07D1FA7945429"
+			rewards: [{
+				id: "60CA3E01AC5BA7A6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "522C793CA0659112"
+				item: { count: 1, id: "powahbeyondnitro:energizing_rod_viberion" }
+				type: "item"
+			}]
+			x: -2.96d
+			y: 5.18d
+		}
+		{
+			dependencies: ["647CFF117F61D46D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cell_viberion"
+			}
+			id: "7DAFE30E4AEFA94A"
+			optional: true
+			rewards: [{
+				id: "1B23A79700E0FC41"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "261A2D4194A26D34"
+				item: { count: 1, id: "powahbeyondnitro:energy_cell_viberion" }
+				type: "item"
+			}]
+			x: -4.292d
+			y: 8.14d
+		}
+		{
+			dependencies: ["647CFF117F61D46D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:reactor_viberion"
+			}
+			id: "547A44F615BDF0CD"
+			optional: true
+			rewards: [{
+				id: "2759CC3B8CD28EA9"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "36CC817DEFAD2B16"
+				item: { count: 1, id: "powahbeyondnitro:reactor_viberion" }
+				type: "item"
+			}]
+			x: -1.628d
+			y: 8.14d
+		}
+		{
+			dependencies: ["647CFF117F61D46D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cable_viberion"
+			}
+			id: "3CC41871CE9FCCE6"
+			optional: true
+			rewards: [{
+				id: "1535E434759207D9"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "4CE18C82290C1B5E"
+				item: { count: 1, id: "powahbeyondnitro:energy_cable_viberion" }
+				type: "item"
+			}]
+			x: -4.292d
+			y: 11.1d
+		}
+		{
+			dependencies: ["647CFF117F61D46D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:ender_gate_viberion"
+			}
+			id: "1E36862FC47AF4A1"
+			optional: true
+			rewards: [{
+				id: "572A19DA112FCC42"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "640638A0965D7B36"
+				item: { count: 1, id: "powahbeyondnitro:ender_gate_viberion" }
+				type: "item"
+			}]
+			x: -1.628d
+			y: 11.1d
+		}
+		{
+			dependencies: ["41BDF0AD1BF7A829"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:crystal_oblivion"
+			}
+			id: "37405C9AAFA0F8F1"
+			rewards: [{
+				id: "3B126AEC5E6E33B1"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.65d
+			tasks: [{
+				consume_items: false
+				id: "681BFE7FC7BF18BD"
+				item: { count: 1, id: "powahbeyondnitro:crystal_oblivion" }
+				type: "item"
+			}]
+			x: 2.96d
+			y: 0.0d
+		}
+		{
+			dependencies: ["37405C9AAFA0F8F1"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:capacitor_oblivion"
+			}
+			id: "3F73B05063951664"
+			rewards: [{
+				id: "09047250D4591037"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "5E8E854276E2CE2E"
+				item: { count: 1, id: "powahbeyondnitro:capacitor_oblivion" }
+				type: "item"
+			}]
+			x: 2.96d
+			y: 2.59d
+		}
+		{
+			dependencies: ["3F73B05063951664"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energizing_rod_oblivion"
+			}
+			id: "6819A7F1100CC5DC"
+			rewards: [{
+				id: "6089CCFE2BA64786"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "190C99606D955185"
+				item: { count: 1, id: "powahbeyondnitro:energizing_rod_oblivion" }
+				type: "item"
+			}]
+			x: 2.96d
+			y: 5.18d
+		}
+		{
+			dependencies: ["3F73B05063951664"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cell_oblivion"
+			}
+			id: "20E23513046829AB"
+			optional: true
+			rewards: [{
+				id: "48B6399AB89FBEBA"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "050A4DABE5A6DB40"
+				item: { count: 1, id: "powahbeyondnitro:energy_cell_oblivion" }
+				type: "item"
+			}]
+			x: 1.628d
+			y: 8.14d
+		}
+		{
+			dependencies: ["3F73B05063951664"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:reactor_oblivion"
+			}
+			id: "28A877D26A16BF0F"
+			optional: true
+			rewards: [{
+				id: "6BA6AA75D95BD73C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "0CD1CC60CD448B4C"
+				item: { count: 1, id: "powahbeyondnitro:reactor_oblivion" }
+				type: "item"
+			}]
+			x: 4.292d
+			y: 8.14d
+		}
+		{
+			dependencies: ["3F73B05063951664"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cable_oblivion"
+			}
+			id: "0628A902AD84DD95"
+			optional: true
+			rewards: [{
+				id: "6D05875DA5D4F76C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "72E3A022F214FDDC"
+				item: { count: 1, id: "powahbeyondnitro:energy_cable_oblivion" }
+				type: "item"
+			}]
+			x: 1.628d
+			y: 11.1d
+		}
+		{
+			dependencies: ["3F73B05063951664"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:ender_gate_oblivion"
+			}
+			id: "2E07764A8A8D393E"
+			optional: true
+			rewards: [{
+				id: "4183DADC0789451C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "4B7C07C7B5E3FB4E"
+				item: { count: 1, id: "powahbeyondnitro:ender_gate_oblivion" }
+				type: "item"
+			}]
+			x: 4.292d
+			y: 11.1d
+		}
+		{
+			dependencies: ["37405C9AAFA0F8F1"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:crystal_singularity"
+			}
+			id: "07EC8B77997EB5F3"
+			rewards: [{
+				id: "019D85912AE471B8"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.65d
+			tasks: [{
+				consume_items: false
+				id: "0AF27712723B3619"
+				item: { count: 1, id: "powahbeyondnitro:crystal_singularity" }
+				type: "item"
+			}]
+			x: 8.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07EC8B77997EB5F3"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:capacitor_singularity"
+			}
+			id: "57C1DE28998CFB34"
+			rewards: [{
+				id: "02CA76515A457741"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "3B26DF6BE48FF347"
+				item: { count: 1, id: "powahbeyondnitro:capacitor_singularity" }
+				type: "item"
+			}]
+			x: 8.88d
+			y: 2.59d
+		}
+		{
+			dependencies: ["57C1DE28998CFB34"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energizing_rod_singularity"
+			}
+			id: "322CD8313CA6328F"
+			rewards: [{
+				id: "2A4B0E15EB4CE8CB"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "62FFCFBA786DABFA"
+				item: { count: 1, id: "powahbeyondnitro:energizing_rod_singularity" }
+				type: "item"
+			}]
+			x: 8.88d
+			y: 5.18d
+		}
+		{
+			dependencies: ["57C1DE28998CFB34"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cell_singularity"
+			}
+			id: "1A72E9E9B76A4D2D"
+			optional: true
+			rewards: [{
+				id: "589FA91E00B29FCF"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "4BF86F041DCDC13E"
+				item: { count: 1, id: "powahbeyondnitro:energy_cell_singularity" }
+				type: "item"
+			}]
+			x: 7.548d
+			y: 8.14d
+		}
+		{
+			dependencies: ["57C1DE28998CFB34"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:reactor_singularity"
+			}
+			id: "1BB0D00C69584408"
+			optional: true
+			rewards: [{
+				id: "7AFFB31B2149521F"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "7AA8B5009C908A7D"
+				item: { count: 1, id: "powahbeyondnitro:reactor_singularity" }
+				type: "item"
+			}]
+			x: 10.212d
+			y: 8.14d
+		}
+		{
+			dependencies: ["57C1DE28998CFB34"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:energy_cable_singularity"
+			}
+			id: "6B88C1B1B25DD219"
+			optional: true
+			rewards: [{
+				id: "29E479945E693A5C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "0E15EC3772A8AE73"
+				item: { count: 1, id: "powahbeyondnitro:energy_cable_singularity" }
+				type: "item"
+			}]
+			x: 7.548d
+			y: 11.1d
+		}
+		{
+			dependencies: ["57C1DE28998CFB34"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:ender_gate_singularity"
+			}
+			id: "7E982765BE74AA80"
+			optional: true
+			rewards: [{
+				id: "74AB3D1A3B8E022E"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				id: "066D86A88A91335C"
+				item: { count: 1, id: "powahbeyondnitro:ender_gate_singularity" }
+				type: "item"
+			}]
+			x: 10.212d
+			y: 11.1d
+		}
+		{
+			dependencies: ["07EC8B77997EB5F3"]
+			hide_dependency_lines: true
+			icon: {
+				id: "powahbeyondnitro:player_transmitter_singularity"
+			}
+			id: "2C76CBBED3DC3196"
+			rewards: [{
+				id: "063BBC72345F7E08"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.65d
+			tasks: [{
+				consume_items: false
+				id: "49AFFF9447E02FDC"
+				item: { count: 1, id: "powahbeyondnitro:player_transmitter_singularity" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.54d
+		}
+	]
+}

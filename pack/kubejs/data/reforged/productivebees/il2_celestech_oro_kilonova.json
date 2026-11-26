@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#ffc965",
+  "secondaryColor": "#ff9ba2",
+  "flowerItem": "celestech:oro_kilonova",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_oro_kilonova",
+  "tertiaryColor": "#ff9ba2",
+  "particleColor": "#ffc965",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_oro_kilonova.geo.json"
+}

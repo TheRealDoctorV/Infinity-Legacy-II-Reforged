@@ -1,0 +1,41 @@
+{
+  "type": "powah:energizing",
+  "ingredients": [
+    {
+      "item": "powahbeyondnitro:singularity_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:singularity_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:singularity_crystal_block"
+    },
+    {
+      "item": "reforged:stabilized_apiary_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_powahbeyondnitro_crystal_oblivion"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "energy": 64000000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_powahbeyondnitro_crystal_singularity"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

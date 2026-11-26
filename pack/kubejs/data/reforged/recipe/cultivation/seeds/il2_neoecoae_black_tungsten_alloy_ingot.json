@@ -1,0 +1,21 @@
+{
+  "type": "extendedae:crystal_assembler",
+  "input_items": [
+    {
+      "ingredient": {
+        "item": "neoecoae:black_tungsten_alloy_block"
+      },
+      "amount": 4
+    },
+    {
+      "ingredient": {
+        "item": "reforged:stabilized_seed_core"
+      },
+      "amount": 1
+    }
+  ],
+  "output": {
+    "id": "mysticalagriculture:il2_neoecoae_black_tungsten_alloy_ingot_seeds",
+    "count": 1
+  }
+}

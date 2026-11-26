@@ -1,0 +1,44 @@
+{
+  "entity": "minecraft:guardian",
+  "variants": [
+    "occultism:possessed_guardian"
+  ],
+  "name": {
+    "translate": "entity.minecraft.guardian"
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.guardian",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:cod",
+      "count": 24
+    },
+    {
+      "id": "minecraft:prismarine_crystals",
+      "count": 16
+    },
+    {
+      "id": "upgrade_aquatic:pike",
+      "count": 8
+    },
+    {
+      "id": "upgrade_aquatic:perch",
+      "count": 8
+    },
+    {
+      "id": "upgrade_aquatic:lionfish",
+      "count": 8
+    },
+    {
+      "id": "reliquary:guardian_spike",
+      "count": 8
+    }
+  ],
+  "name_color": "#6A9583"
+}

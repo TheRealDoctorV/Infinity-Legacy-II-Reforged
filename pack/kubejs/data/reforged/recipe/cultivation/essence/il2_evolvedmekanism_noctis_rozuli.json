@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_evolvedmekanism_noctis_rozuli_essence"
+    }
+  },
+  "result": {
+    "id": "evolvedmekanism:noctis_rozuli",
+    "count": 1
+  }
+}

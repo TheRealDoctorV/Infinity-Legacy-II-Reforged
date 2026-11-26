@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:assembler",
+  "duration": 400,
+  "eu": 64,
+  "item_inputs": [
+    {
+      "item": "evolvedmekanism:block_alloy_hypercharged",
+      "amount": 4
+    },
+    {
+      "item": "reforged:luminescent_seed_core",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mysticalagriculture:il2_evolvedmekanism_alloy_hypercharged_seeds",
+      "amount": 1
+    }
+  ]
+}

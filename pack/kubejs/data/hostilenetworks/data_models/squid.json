@@ -1,0 +1,33 @@
+{
+  "entity": "minecraft:squid",
+  "name": {
+    "translate": "entity.minecraft.squid"
+  },
+  "display": {
+    "y_offset": 1.0
+  },
+  "sim_cost": 48,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction",
+    "count": 1
+  },
+  "trivia": "hostilenetworks.trivia.squid",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:ink_sac",
+      "count": 32
+    },
+    {
+      "id": "croptopia:calamari",
+      "count": 32
+    },
+    {
+      "id": "reliquary:squid_beak",
+      "count": 2
+    }
+  ],
+  "name_color": "#546D80"
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#bcc4de",
+  "secondaryColor": "#f7f5ff",
+  "flowerBlock": "neoecoae:aluminum_alloy_block",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_neoecoae_aluminum_alloy_ingot",
+  "tertiaryColor": "#f7f5ff",
+  "particleColor": "#bcc4de",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_neoecoae_aluminum_alloy_ingot.geo.json"
+}

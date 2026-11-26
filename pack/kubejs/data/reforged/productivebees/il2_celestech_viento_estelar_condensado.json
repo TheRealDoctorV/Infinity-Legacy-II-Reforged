@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#339edb",
+  "secondaryColor": "#bcfaff",
+  "flowerItem": "celestech:viento_estelar_condensado",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_viento_estelar_condensado",
+  "tertiaryColor": "#bcfaff",
+  "particleColor": "#339edb",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_viento_estelar_condensado.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

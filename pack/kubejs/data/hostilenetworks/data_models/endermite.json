@@ -1,0 +1,27 @@
+{
+  "entity": "minecraft:endermite",
+  "variants": [
+    "occultism:possessed_endermite"
+  ],
+  "name": {
+    "translate": "entity.minecraft.endermite"
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 48,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:end_prediction"
+  },
+  "trivia": "custom.trivia.endermite",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:end_stone",
+      "count": 1
+    }
+  ],
+  "name_color": "#423150"
+}

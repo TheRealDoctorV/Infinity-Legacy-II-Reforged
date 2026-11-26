@@ -1,0 +1,17 @@
+{
+  "type": "modern_industrialization:vacuum_freezer",
+  "eu": 32,
+  "duration": 100,
+  "item_inputs": [
+    {
+      "item": "minformax:quantum_foam",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "minformax:aether_ingot",
+      "amount": 1
+    }
+  ]
+}

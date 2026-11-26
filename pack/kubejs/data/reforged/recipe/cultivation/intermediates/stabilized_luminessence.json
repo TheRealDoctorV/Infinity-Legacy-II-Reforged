@@ -1,0 +1,28 @@
+{
+  "type": "powah:energizing",
+  "energy": 12000000,
+  "ingredients": [
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "powah:crystal_nitro"
+    },
+    {
+      "item": "powah:crystal_nitro"
+    }
+  ],
+  "result": {
+    "id": "reforged:stabilized_luminessence",
+    "count": 4
+  }
+}

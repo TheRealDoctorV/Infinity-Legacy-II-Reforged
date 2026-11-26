@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#81bdf4",
+  "secondaryColor": "#e7fbff",
+  "flowerItem": "celestech:diamante_estelar",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_diamante_estelar",
+  "tertiaryColor": "#e7fbff",
+  "particleColor": "#81bdf4",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_diamante_estelar.geo.json"
+}

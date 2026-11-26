@@ -1,0 +1,22 @@
+StartupEvents.registry('item', event => {
+    event.create('harmonized_allthemodium')
+        .displayName('Harmonized Allthemodium')
+        .maxStackSize(64)
+        .rarity('epic')
+        .fireResistant()
+        .glow(true)
+
+    event.create('harmonized_vibranium')
+        .displayName('Harmonized Vibranium')
+        .maxStackSize(64)
+        .rarity('epic')
+        .fireResistant()
+        .glow(true)
+
+    event.create('harmonized_unobtainium')
+        .displayName('Harmonized Unobtainium')
+        .maxStackSize(64)
+        .rarity('epic')
+        .fireResistant()
+        .glow(true)
+})

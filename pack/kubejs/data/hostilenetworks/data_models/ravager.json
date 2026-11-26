@@ -1,0 +1,36 @@
+{
+  "entity": "minecraft:ravager",
+  "name": {
+    "translate": "entity.minecraft.ravager"
+  },
+  "display": {
+    "scale": 0.5
+  },
+  "sim_cost": 256,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.ravager",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:saddle",
+      "count": 1
+    }
+  ],
+  "name_color": "#39342B",
+  "data_gained": {
+    "faulty": 8,
+    "basic": 16,
+    "advanced": 32,
+    "superior": 64
+  },
+  "required_data": {
+    "basic": 64,
+    "advanced": 256,
+    "superior": 1024,
+    "self_aware": 4096
+  }
+}

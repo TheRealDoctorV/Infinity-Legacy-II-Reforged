@@ -1,0 +1,41 @@
+{
+  "type": "powah:energizing",
+  "ingredients": [
+    {
+      "item": "neoecoae:energized_fluix_crystal_block"
+    },
+    {
+      "item": "neoecoae:energized_fluix_crystal_block"
+    },
+    {
+      "item": "neoecoae:energized_fluix_crystal_block"
+    },
+    {
+      "item": "neoecoae:energized_fluix_crystal_block"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "productivebees:fluix"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    }
+  ],
+  "energy": 8000000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_neoecoae_energized_fluix_crystal"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#b7abc9",
+  "secondaryColor": "#f8ffff",
+  "flowerItem": "neoecoae:crystal_ingot",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_neoecoae_crystal_ingot",
+  "tertiaryColor": "#f8ffff",
+  "particleColor": "#b7abc9",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_neoecoae_crystal_ingot.geo.json"
+}

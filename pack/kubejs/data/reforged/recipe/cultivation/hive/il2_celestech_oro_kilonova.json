@@ -1,0 +1,15 @@
+{
+  "type": "productivebees:advanced_beehive",
+  "ingredient": "reforged:il2_celestech_oro_kilonova",
+  "results": [
+    {
+      "item": {
+        "type": "productivebees:component",
+        "components": {
+          "productivebees:bee_type": "reforged:il2_celestech_oro_kilonova"
+        },
+        "items": "productivebees:configurable_honeycomb"
+      }
+    }
+  ]
+}

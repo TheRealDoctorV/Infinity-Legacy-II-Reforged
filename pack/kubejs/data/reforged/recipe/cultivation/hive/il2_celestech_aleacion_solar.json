@@ -1,0 +1,15 @@
+{
+  "type": "productivebees:advanced_beehive",
+  "ingredient": "reforged:il2_celestech_aleacion_solar",
+  "results": [
+    {
+      "item": {
+        "type": "productivebees:component",
+        "components": {
+          "productivebees:bee_type": "reforged:il2_celestech_aleacion_solar"
+        },
+        "items": "productivebees:configurable_honeycomb"
+      }
+    }
+  ]
+}

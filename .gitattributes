@@ -1,0 +1,4 @@
+* text=auto
+# Keep the imported snapshot byte-for-byte identical to its recorded hashes.
+pack/** -text
+*.png binary

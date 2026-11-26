@@ -1,0 +1,48 @@
+{
+  "type": "thaumaturge:infusion",
+  "catalyst": {
+    "item": "minformax:frozen_crystal"
+  },
+  "components": [
+    {
+      "item": "minformax:yinmin_ingot"
+    },
+    {
+      "item": "allthecompressed:emerald_block_2x"
+    },
+    {
+      "item": "minformax:yinmin_ingot"
+    },
+    {
+      "item": "minformax:yinmin_ingot"
+    },
+    {
+      "item": "allthecompressed:emerald_block_2x"
+    },
+    {
+      "item": "minformax:yinmin_ingot"
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 8
+    }
+  ],
+  "instability": 0,
+  "research": {
+    "entry": "thaumaturge:infusion"
+  },
+  "result": {
+    "id": "minformax:amanita_ingot",
+    "count": 1
+  }
+}

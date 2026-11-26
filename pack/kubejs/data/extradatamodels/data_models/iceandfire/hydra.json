@@ -1,0 +1,50 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "entity": "iceandfire:hydra",
+  "name": {
+    "translate": "entity.iceandfire.hydra"
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "sim_cost": 1024,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.hydra",
+  "fabricator_drops": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "count": 64
+    },
+    {
+      "id": "iceandfire:hydra_fang",
+      "count": 8
+    },
+    {
+      "id": "iceandfire:hydra_skull",
+      "count": 2
+    }
+  ],
+  "data_gained": {
+    "faulty": 12,
+    "basic": 125,
+    "advanced": 120,
+    "superior": 117
+  },
+  "name_color": "#34472F",
+  "required_data": {
+    "basic": 12,
+    "advanced": 250,
+    "superior": 360,
+    "self_aware": 700
+  }
+}

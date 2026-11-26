@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#50e0e9",
+  "secondaryColor": "#eaffff",
+  "flowerItem": "neoecoae:cryotheum_crystal",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_neoecoae_cryotheum_crystal",
+  "tertiaryColor": "#eaffff",
+  "particleColor": "#50e0e9",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_neoecoae_cryotheum_crystal.geo.json"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": {
+      "item": "mysticalagriculture:il2_celestech_viento_estelar_condensado_essence"
+    }
+  },
+  "result": {
+    "id": "celestech:viento_estelar_condensado",
+    "count": 1
+  }
+}

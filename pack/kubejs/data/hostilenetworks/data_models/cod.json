@@ -1,0 +1,32 @@
+{
+  "entity": "minecraft:cod",
+  "name": {
+    "translate": "entity.minecraft.cod"
+  },
+  "display": {
+    "scale": 1
+  },
+  "sim_cost": 32,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "hostilenetworks.trivia.cod",
+  "fabricator_drops": [
+    {
+      "id": "croptopia:roe",
+      "count": 32
+    },
+    {
+      "id": "minecraft:cod",
+      "count": 32
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 2
+    }
+  ],
+  "name_color": "#826450"
+}

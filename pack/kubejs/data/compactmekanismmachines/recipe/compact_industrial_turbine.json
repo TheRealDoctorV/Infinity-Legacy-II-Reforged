@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "dbe",
+    "fcf",
+    "zga"
+  ],
+  "key": {
+    "a": {
+      "item": "mekanismgenerators:turbine_casing"
+    },
+    "b": {
+      "item": "mekanismgenerators:electromagnetic_coil"
+    },
+    "c": {
+      "item": "mekanismgenerators:turbine_rotor"
+    },
+    "d": {
+      "item": "mekanismgenerators:turbine_vent"
+    },
+    "e": {
+      "item": "mekanismgenerators:saturating_condenser"
+    },
+    "f": {
+      "item": "mekanismgenerators:turbine_blade"
+    },
+    "g": {
+      "item": "mekanismgenerators:rotational_complex"
+    },
+    "z": {
+      "item": "mekanism:elite_control_circuit"
+    }
+  },
+  "result": {
+    "id": "compactmekanismmachines:compact_industrial_turbine",
+    "count": 1
+  }
+}

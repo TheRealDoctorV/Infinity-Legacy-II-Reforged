@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:implosion_compressor",
+  "eu": 64,
+  "duration": 100,
+  "item_inputs": [
+    {
+      "item": "minformax:quantum_foam",
+      "amount": 8
+    },
+    {
+      "item": "modern_industrialization:industrial_tnt",
+      "amount": 1
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "minformax:void_ingot",
+      "amount": 8
+    }
+  ]
+}

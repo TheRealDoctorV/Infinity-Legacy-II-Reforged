@@ -1,0 +1,51 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:gems/lapis"
+      },
+      "count": 6
+    },
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "tag": "c:dusts/glowstone"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "tag": "c:gems/quartz"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "tag": "c:rods/blaze"
+      },
+      "count": 5
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "classicr:ammo_mod_snake_shot"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

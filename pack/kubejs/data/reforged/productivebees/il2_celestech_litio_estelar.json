@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#f3659e",
+  "secondaryColor": "#ffd3ea",
+  "flowerItem": "celestech:litio_estelar",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_litio_estelar",
+  "tertiaryColor": "#ffd3ea",
+  "particleColor": "#f3659e",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_litio_estelar.geo.json"
+}

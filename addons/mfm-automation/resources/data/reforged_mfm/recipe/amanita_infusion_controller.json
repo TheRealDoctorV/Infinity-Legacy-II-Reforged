@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["SCS","MHM","SRS"],"key":{"S":{"item":"minecraft:stone_bricks"},"C":{"item":"minecraft:comparator"},"M":{"item":"thaumaturge:mechanism_simple"},"H":{"item":"minecraft:hopper"},"R":{"item":"minecraft:redstone"}},"result":{"id":"reforged_mfm:amanita_infusion_controller","count":1}}

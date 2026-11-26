@@ -1,0 +1,41 @@
+{
+  "type": "powah:energizing",
+  "ingredients": [
+    {
+      "item": "powahbeyondnitro:aurion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:aurion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:aurion_crystal_block"
+    },
+    {
+      "item": "reforged:apiary_nutrient_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "productivebees:nitro_crystal"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "energy": 8000000,
+  "result": {
+    "components": {
+      "minecraft:entity_data": {
+        "id": "productivebees:configurable_bee",
+        "type": "reforged:il2_powahbeyondnitro_crystal_aurion"
+      }
+    },
+    "id": "productivebees:spawn_egg_configurable_bee",
+    "count": 1
+  }
+}

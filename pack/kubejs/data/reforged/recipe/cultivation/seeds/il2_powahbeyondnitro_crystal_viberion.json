@@ -1,0 +1,25 @@
+{
+  "type": "powah:energizing",
+  "energy": 4000000,
+  "ingredients": [
+    {
+      "item": "powahbeyondnitro:viberion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:viberion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:viberion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:viberion_crystal_block"
+    },
+    {
+      "item": "reforged:luminescent_seed_core"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:il2_powahbeyondnitro_crystal_viberion_seeds",
+    "count": 1
+  }
+}

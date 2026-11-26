@@ -1,0 +1,36 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "powah:nitro_crystal_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "powah:nitro_crystal_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "powah:nitro_crystal_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    },
+    {
+      "item": "powah:nitro_crystal_block"
+    },
+    {
+      "item": "extendedcrafting:luminessence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:nitro_crystal_seeds",
+    "count": 1
+  }
+}

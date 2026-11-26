@@ -1,0 +1,195 @@
+{
+  "type": "silentgear:simple",
+  "parent": "silentgear:empty",
+  "crafting": {
+    "can_salvage": true,
+    "categories": [
+      "metal",
+      "endgame"
+    ],
+    "gear_type_blacklist": [],
+    "ingredient": {
+      "item": "kubejs:harmonized_unobtainium"
+    },
+    "part_substitutes": {
+      "silentgear:rod": {
+        "tag": "c:rods/unobtainium"
+      }
+    }
+  },
+  "display": {
+    "color": "#FFD152E3",
+    "main_texture_type": "HIGH_CONTRAST",
+    "name": {
+      "translate": "material.silentgear.unobtainium"
+    }
+  },
+  "properties": {
+    "silentgear:main": {
+      "durability": 12000.0,
+      "enchantment_value": 90.0,
+      "attack_damage": 28.0,
+      "attack_speed": 0.8,
+      "armor": 50.0,
+      "armor/helmet": 10.0,
+      "armor/chestplate": 19.0,
+      "armor/leggings": 14.0,
+      "armor/boots": 7.0,
+      "armor_durability": 160.0,
+      "armor_toughness": 30.0,
+      "magic_armor": 40.0,
+      "ranged_damage": 10.0,
+      "rarity": 160.0,
+      "harvest_speed": 35.0,
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
+      },
+      "traits": [
+        {
+          "trait": "silentgear:imperial",
+          "level": 5,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:synergistic",
+          "level": 5,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:void_ward",
+          "level": 1,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:renew",
+          "level": 4,
+          "conditions": []
+        },
+        {
+          "trait": "silentgear:stellar",
+          "level": 2,
+          "conditions": [
+            {
+              "type": "silentgear:gear_type",
+              "gear_type": "silentgear:armor"
+            }
+          ]
+        },
+        {
+          "trait": "silentgear:cure_wither",
+          "level": 1,
+          "conditions": [
+            {
+              "type": "silentgear:gear_type",
+              "gear_type": "silentgear:leggings"
+            }
+          ]
+        },
+        {
+          "trait": "silentgear:flame_ward",
+          "level": 1,
+          "conditions": [
+            {
+              "type": "silentgear:gear_type",
+              "gear_type": "silentgear:chestplate"
+            }
+          ]
+        }
+      ]
+    },
+    "silentgear:rod": {
+      "durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 2.5
+      },
+      "enchantment_value": {
+        "operation": "ADD",
+        "value": 12.0
+      },
+      "rarity": 130.0,
+      "traits": [
+        {
+          "trait": "silentgear:hard",
+          "level": 6,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:tip": {
+      "durability": {
+        "operation": "ADD",
+        "value": 1200.0
+      },
+      "armor_durability": {
+        "operation": "ADD",
+        "value": 50.0
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
+      },
+      "harvest_speed": {
+        "operation": "ADD",
+        "value": 12.0
+      },
+      "attack_damage": {
+        "operation": "ADD",
+        "value": 8.0
+      },
+      "rarity": {
+        "operation": "ADD",
+        "value": 50.0
+      },
+      "traits": [
+        {
+          "trait": "silentgear:malleable",
+          "level": 5,
+          "conditions": []
+        }
+      ]
+    },
+    "silentgear:coating": {
+      "durability": [
+        {
+          "operation": "MULTIPLY_TOTAL",
+          "value": 0.5
+        },
+        {
+          "operation": "ADD",
+          "value": 1200.0
+        }
+      ],
+      "armor_durability": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.4
+      },
+      "armor_toughness": {
+        "operation": "ADD",
+        "value": 8.0
+      },
+      "attack_damage": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.4
+      },
+      "harvest_speed": {
+        "operation": "MULTIPLY_TOTAL",
+        "value": 0.4
+      },
+      "harvest_tier": {
+        "incorrect_blocks_for_tool": "c:incorrect_for_unobtainium_tool",
+        "level_hint": "7",
+        "name": "unobtainium"
+      },
+      "traits": [
+        {
+          "trait": "silentgear:fireproof",
+          "level": 1,
+          "conditions": []
+        }
+      ]
+    }
+  }
+}

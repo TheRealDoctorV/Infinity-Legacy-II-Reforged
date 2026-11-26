@@ -1,0 +1,21 @@
+{
+  "type": "modern_industrialization:chemical_reactor",
+  "duration": 400,
+  "eu": 64,
+  "item_inputs": [
+    {
+      "item": "celestech:plasma_condensado",
+      "amount": 20
+    },
+    {
+      "item": "reforged:luminescent_seed_core",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "mysticalagriculture:il2_celestech_plasma_condensado_seeds",
+      "amount": 1
+    }
+  ]
+}

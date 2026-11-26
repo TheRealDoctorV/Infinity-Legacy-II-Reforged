@@ -1,0 +1,30 @@
+{
+  "entity": "minecraft:tropical_fish",
+  "variants": [],
+  "name": {
+    "translate": "entity.minecraft.tropical_fish"
+  },
+  "sim_cost": 32,
+  "input": {
+    "item": "hostilenetworks:prediction_matrix"
+  },
+  "base_drop": {
+    "id": "hostilenetworks:overworld_prediction"
+  },
+  "trivia": "custom.trivia.tropical_fish",
+  "fabricator_drops": [
+    {
+      "id": "croptopia:roe",
+      "count": 64
+    },
+    {
+      "id": "minecraft:tropical_fish",
+      "count": 32
+    },
+    {
+      "id": "minecraft:bone_meal",
+      "count": 2
+    }
+  ],
+  "name_color": "#F16E20"
+}

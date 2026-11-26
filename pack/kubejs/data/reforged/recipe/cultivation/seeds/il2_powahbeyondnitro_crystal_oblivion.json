@@ -1,0 +1,25 @@
+{
+  "type": "powah:energizing",
+  "energy": 8000000,
+  "ingredients": [
+    {
+      "item": "powahbeyondnitro:oblivion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:oblivion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:oblivion_crystal_block"
+    },
+    {
+      "item": "powahbeyondnitro:oblivion_crystal_block"
+    },
+    {
+      "item": "reforged:luminescent_seed_core"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:il2_powahbeyondnitro_crystal_oblivion_seeds",
+    "count": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:ingots/netherite"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "minecraft:crying_obsidian"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:gems/diamond"
+      },
+      "count": 32
+    },
+    {
+      "item": {
+        "tag": "c:dusts/redstone"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:rods/blaze"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "tag": "c:nether_stars"
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "arip:aa12ex"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

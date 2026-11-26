@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible problem in Reforged.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Reforged is under development. Please report the exact build you tested and remove private information from logs.
+  - type: input
+    id: build
+    attributes:
+      label: Reforged version or commit
+      description: Include the Minecraft, NeoForge, and relevant addon versions.
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where does it happen?
+      options:
+        - Singleplayer
+        - Multiplayer
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the relevant machine, item, quest, or mob names.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs and screenshots
+      description: Attach relevant excerpts or screenshots; redact credentials and private information.

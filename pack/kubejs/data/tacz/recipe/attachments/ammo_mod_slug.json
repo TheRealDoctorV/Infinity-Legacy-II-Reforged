@@ -1,0 +1,32 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "minecraft:crying_obsidian"
+      },
+      "count": 3
+    },
+    {
+      "item": {
+        "item": "minecraft:copper_block"
+      }
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 16
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "tacz:ammo_mod_slug"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

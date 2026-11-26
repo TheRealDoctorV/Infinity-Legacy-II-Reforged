@@ -1,0 +1,12 @@
+{
+  "parent":"minecraft:block/block",
+  "textures":{"particle":"thaumaturge:block/arcane_brick_stone","stone":"thaumaturge:block/arcane_brick_stone","rim":"minecraft:block/copper_block","panel":"thaumaturge:block/arcane_ear_off","top":"thaumaturge:block/arcane_workbench_top"},
+  "elements":[
+    {"from":[0,0,0],"to":[16,16,16],"faces":{"down":{"texture":"#stone","cullface":"down"},"up":{"texture":"#top","cullface":"up"},"north":{"texture":"#stone","cullface":"north"},"south":{"texture":"#stone","cullface":"south"},"east":{"texture":"#stone","cullface":"east"},"west":{"texture":"#stone","cullface":"west"}}},
+    {"from":[3,4,-0.01],"to":[13,13,0],"faces":{"north":{"uv":[0,0,16,16],"texture":"#panel"}}},
+    {"from":[3,4,16],"to":[13,13,16.01],"faces":{"south":{"uv":[0,0,16,16],"texture":"#panel"}}},
+    {"from":[-0.01,4,3],"to":[0,13,13],"faces":{"west":{"uv":[0,0,16,16],"texture":"#panel"}}},
+    {"from":[16,4,3],"to":[16.01,13,13],"faces":{"east":{"uv":[0,0,16,16],"texture":"#panel"}}},
+    {"from":[-0.02,2,-0.02],"to":[16.02,3,16.02],"faces":{"north":{"uv":[0,4,16,5],"texture":"#rim"},"south":{"uv":[0,4,16,5],"texture":"#rim"},"west":{"uv":[0,4,16,5],"texture":"#rim"},"east":{"uv":[0,4,16,5],"texture":"#rim"}}}
+  ]
+}

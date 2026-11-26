@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#ffc032",
+  "secondaryColor": "#fff4ba",
+  "flowerBlock": "evolvedmekanism:block_alloy_singular",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_alloy_singular",
+  "tertiaryColor": "#fff4ba",
+  "particleColor": "#ffc032",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_alloy_singular.geo.json"
+}

@@ -1,0 +1,218 @@
+{
+	autofocus_id: "667B60AF478158DF"
+	default_hide_dependency_lines: true
+	default_quest_shape: "circle"
+	filename: "ilii_history"
+	group: "177A10C99EDDA376"
+	icon: {
+		id: "appliedhistory:me_logger"
+	}
+	id: "0D339ACC57390798"
+	images: [
+		{
+			height: 0.09d
+			id: "03708279C93DF73D"
+			image: "#7755AA"
+			order: -5
+			position_locked: 1b
+			rotation: 0.0d
+			width: 14.5d
+			x: 0.0d
+			y: -1.392d
+		}
+		{
+			height: 0.464d
+			id: "2A53B996A3C73AD2"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 11.6d
+			x: 0.0d
+			y: -2.784d
+		}
+		{
+			height: 0.232d
+			id: "1F360F2E5D85A945"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 12.18d
+			x: 0.0d
+			y: -2.088d
+		}
+		{
+			height: 0.235d
+			id: "39F7A9643BE256D5"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.85d
+			x: -5.475d
+			y: 0.73d
+		}
+		{
+			height: 0.235d
+			id: "6B233EF55D856C78"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.85d
+			x: -1.825d
+			y: 0.73d
+		}
+		{
+			height: 0.235d
+			id: "1191F7FCD02EAA15"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.85d
+			x: 1.825d
+			y: 0.73d
+		}
+		{
+			height: 0.235d
+			id: "790764A36296130A"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 3.85d
+			x: 5.475d
+			y: 0.73d
+		}
+		{
+			height: 0.203d
+			id: "7F6E4E3C05C9304E"
+			image: ""
+			order: 10
+			position_locked: 1b
+			rotation: 0.0d
+			text_on_image: 1b
+			text_shadow: 1b
+			width: 14.5d
+			x: 0.0d
+			y: 1.566d
+		}
+		{
+			height: 7.174183d
+			id: "0D676FEF03AA8A14"
+			image: "kubejs:textures/gui/reforged_journal/ilii_history.png"
+			order: -2
+			position_locked: 1b
+			rotation: 0.0d
+			width: 18.865d
+			x: 0.005d
+			y: -0.9246d
+		}
+	]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			hide_dependency_lines: true
+			icon: {
+				id: "appliedhistory:dormant_me_logger"
+			}
+			id: "667B60AF478158DF"
+			rewards: [{
+				id: "70E6BC3CD81BBAE6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "70325C1B89ADEA54"
+				item: { count: 1, id: "appliedhistory:dormant_me_logger" }
+				type: "item"
+			}]
+			x: -5.475d
+			y: 0.0d
+		}
+		{
+			dependencies: ["667B60AF478158DF"]
+			hide_dependency_lines: false
+			icon: {
+				id: "appliedhistory:me_logger"
+			}
+			id: "406AC6E1C1DC60E5"
+			rewards: [{
+				id: "09478355F563015E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "0B6C1DCE35284616"
+				item: { count: 1, id: "appliedhistory:me_logger" }
+				type: "item"
+			}]
+			x: -1.825d
+			y: 0.0d
+		}
+		{
+			dependencies: ["406AC6E1C1DC60E5"]
+			hide_dependency_lines: false
+			icon: {
+				id: "ae2:terminal"
+			}
+			id: "510D535E5E274A40"
+			rewards: [{
+				id: "4DCE7E4F96DD38EB"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [{
+				id: "2AE4C7BEDCEA1B0F"
+				type: "checkmark"
+			}]
+			x: 1.825d
+			y: 0.0d
+		}
+		{
+			dependencies: ["510D535E5E274A40"]
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4E9F7217C77F07AC"
+			optional: true
+			rewards: [{
+				id: "03630DF933230B25"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.15d
+			tasks: [{
+				id: "2FF0C7BAF3FD1D8F"
+				type: "checkmark"
+			}]
+			x: 5.475d
+			y: 0.0d
+		}
+	]
+}

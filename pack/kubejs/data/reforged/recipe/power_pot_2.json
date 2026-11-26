@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "CPC",
+    "SGS"
+  ],
+  "key": {
+    "S": {
+      "item": "powah:steel_energized"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "powah:capacitor_hardened"
+    },
+    "P": {
+      "item": "powerpots:power_pot_1"
+    }
+  },
+  "result": {
+    "id": "powerpots:power_pot_2",
+    "count": 1
+  }
+}

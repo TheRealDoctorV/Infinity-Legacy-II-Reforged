@@ -1,0 +1,14 @@
+{
+  "primaryColor": "#ff7e31",
+  "secondaryColor": "#a2e1ef",
+  "flowerItem": "celestech:plasma_condensado",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_celestech_plasma_condensado",
+  "tertiaryColor": "#a2e1ef",
+  "particleColor": "#ff7e31",
+  "renderer": "default_shell",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_celestech_plasma_condensado.geo.json",
+  "animation": "reforged:animations/entity/cultivation_energy.animation.json"
+}

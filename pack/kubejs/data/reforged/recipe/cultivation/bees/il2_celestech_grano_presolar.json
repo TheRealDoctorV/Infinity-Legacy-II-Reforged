@@ -1,0 +1,98 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "celestech:grano_presolar"
+    },
+    {
+      "item": "reforged:stabilized_apiary_matrix"
+    },
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_aleacion_solar"
+        }
+      },
+      "type": "productivebees:component",
+      "items": "productivebees:spawn_egg_configurable_bee"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "results": [
+    {
+      "components": {
+        "minecraft:entity_data": {
+          "id": "productivebees:configurable_bee",
+          "type": "reforged:il2_celestech_grano_presolar"
+        }
+      },
+      "id": "productivebees:spawn_egg_configurable_bee",
+      "count": 1
+    }
+  ],
+  "processing_time": 800,
+  "heat_requirement": "superheated"
+}

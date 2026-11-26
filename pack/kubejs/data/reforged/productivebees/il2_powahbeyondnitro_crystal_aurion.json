@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#b99a48",
+  "secondaryColor": "#fff0ac",
+  "flowerBlock": "powahbeyondnitro:aurion_crystal_block",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_powahbeyondnitro_crystal_aurion",
+  "tertiaryColor": "#fff0ac",
+  "particleColor": "#b99a48",
+  "renderer": "default_crystal",
+  "size": 1.0,
+  "useGlowLayer": true,
+  "model": "reforged:geo/entity/cultivation/il2_powahbeyondnitro_crystal_aurion.geo.json"
+}

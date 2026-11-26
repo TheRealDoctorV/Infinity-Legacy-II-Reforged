@@ -1,0 +1,75 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "c:nether_stars"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "item": "minecraft:end_crystal"
+      },
+      "count": 2
+    },
+    {
+      "item": {
+        "tag": "c:ingots/netherite"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "minecraft:crying_obsidian"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "minecraft:dragon_breath"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:rods/blaze"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:gems/lapis"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "tag": "c:gems/quartz"
+      },
+      "count": 8
+    },
+    {
+      "item": {
+        "item": "alltheores:steel_ingot"
+      },
+      "count": 24
+    },
+    {
+      "item": {
+        "item": "mekanism:alloy_reinforced"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "item": "mekanism:elite_control_circuit"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "arip:coercion"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

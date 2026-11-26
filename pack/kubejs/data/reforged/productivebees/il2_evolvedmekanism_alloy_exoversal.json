@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#4e5b62",
+  "secondaryColor": "#b8c7bb",
+  "flowerBlock": "evolvedmekanism:block_alloy_exoversal",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_alloy_exoversal",
+  "tertiaryColor": "#b8c7bb",
+  "particleColor": "#4e5b62",
+  "renderer": "thicc",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_alloy_exoversal.geo.json"
+}

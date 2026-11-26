@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#db63e9",
+  "secondaryColor": "#ffdef6",
+  "flowerBlock": "evolvedmekanism:block_alloy_subatomic",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_evolvedmekanism_alloy_subatomic",
+  "tertiaryColor": "#ffdef6",
+  "particleColor": "#db63e9",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_evolvedmekanism_alloy_subatomic.geo.json"
+}

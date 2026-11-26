@@ -1,0 +1,134 @@
+{
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": {
+    "item": "reforged:stabilized_seed_core"
+  },
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    },
+    {
+      "ingredient": {
+        "item": "celestech:grano_presolar"
+      },
+      "consume": true
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:il2_celestech_grano_presolar_seeds",
+    "count": 1
+  },
+  "techLevel": "draconic",
+  "totalEnergy": 32000000
+}

@@ -1,0 +1,25 @@
+{
+  "type": "modern_industrialization:vacuum_freezer",
+  "eu": 32,
+  "duration": 200,
+  "item_inputs": [
+    {
+      "item": "silentgear:azure_electrum_ingot",
+      "amount": 4
+    },
+    {
+      "item": "allthecompressed:blue_ice_3x",
+      "amount": 2
+    },
+    {
+      "item": "irons_spellbooks:ice_upgrade_orb",
+      "amount": 1
+    }
+  ],
+  "item_outputs": [
+    {
+      "item": "minformax:frozen_crystal",
+      "amount": 2
+    }
+  ]
+}

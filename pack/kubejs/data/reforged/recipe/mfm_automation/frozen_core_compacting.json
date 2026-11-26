@@ -1,0 +1,32 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minformax:frozen_crystal"
+    },
+    {
+      "item": "minformax:frozen_crystal"
+    },
+    {
+      "item": "minformax:frozen_crystal"
+    },
+    {
+      "item": "minformax:frozen_crystal"
+    },
+    {
+      "item": "minformax:frozen_crystal"
+    },
+    {
+      "item": "minformax:frozen_crystal"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "results": [
+    {
+      "id": "minformax:frozen_core",
+      "count": 1
+    }
+  ]
+}

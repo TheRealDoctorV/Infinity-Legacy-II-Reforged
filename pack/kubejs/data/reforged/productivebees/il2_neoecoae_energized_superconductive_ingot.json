@@ -1,0 +1,13 @@
+{
+  "primaryColor": "#68c9ff",
+  "secondaryColor": "#d8c3ff",
+  "flowerBlock": "neoecoae:energized_superconductive_block",
+  "selfbreed": false,
+  "description": "reforged.bee.description.il2_neoecoae_energized_superconductive_ingot",
+  "tertiaryColor": "#d8c3ff",
+  "particleColor": "#68c9ff",
+  "renderer": "default",
+  "size": 1.0,
+  "useGlowLayer": false,
+  "model": "reforged:geo/entity/cultivation/il2_neoecoae_energized_superconductive_ingot.geo.json"
+}
