@@ -1,41 +1,107 @@
 <p align="center">
-  <img src="docs/assets/reforged.png" width="320" alt="Infinity Legacy II Reforged logo">
+  <img src="docs/assets/reforged.png" width="260" alt="Infinity Legacy II: Reforged logo">
 </p>
 
-# Infinity Legacy II: Reforged
+<h1 align="center">Infinity Legacy II: Reforged</h1>
 
-**Under development · Alpha · Minecraft 1.21.1 · NeoForge**
+<p align="center"><em>Build your legacy. Rewrite the limits.</em></p>
 
-An unofficial community version of **Infinity Legacy II**, maintained by **TheRealDoctorV**. Reforged builds on the original pack with expanded quest guidance, custom integrations, gameplay fixes, and its own addons.
+<p align="center"><strong>Technology · Magic · Exploration</strong></p>
 
-**Original pack created by WesleyJBA:** [Infinity Legacy II on CurseForge](https://www.curseforge.com/minecraft/modpacks/infinity-legacy-2). Reforged is developed independently of Legacy Network, with WesleyJBA's permission. Original authors retain ownership of their work. See [credits and permissions](CREDITS.md).
+<p align="center">
+  <a href="https://www.minecraft.net/"><img src="https://img.shields.io/badge/Minecraft-1.21.1-7B2CBF?style=for-the-badge" alt="Minecraft 1.21.1"></a>
+  <a href="#compatibility-and-status"><img src="https://img.shields.io/badge/NeoForge-21.1.265-7B2CBF?style=for-the-badge" alt="NeoForge 21.1.265"></a>
+  <a href="https://www.curseforge.com/minecraft/modpacks/infinity-legacy-2"><img src="https://img.shields.io/badge/Foundation-4.8-7B2CBF?style=for-the-badge" alt="Original pack foundation: 4.8"></a>
+</p>
+<p align="center">
+  <a href="ROADMAP.md"><img src="https://img.shields.io/badge/Status-Development%20Alpha-9D4EDD?style=for-the-badge" alt="Project status: development alpha"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-Component%20specific-7B2CBF?style=for-the-badge" alt="Licensing: component specific"></a>
+  <a href="https://github.com/NHMotorcycles/Infinity-Legacy-II-Reforged/issues/new/choose"><img src="https://img.shields.io/badge/Feedback-Issues-7B2CBF?style=for-the-badge" alt="Report a bug or suggest a feature"></a>
+</p>
 
-## Current foundation
+<p align="center">An independent, unofficial community project built on WesleyJBA's <a href="https://www.curseforge.com/minecraft/modpacks/infinity-legacy-2"><strong>Infinity Legacy II</strong></a>. Maintained by <strong>TheRealDoctorV</strong>.</p>
 
-The development pack is based on **Infinity Legacy II 4.8**, with Reforged changes carried forward, including the updated Industrial Foregoing quests. The current tested loader is **NeoForge 21.1.265**. Reforged additionally integrates **Minimum for Maximum 4.0.0** and its accompanying automation addon.
+> **Under development.** Quests, integrations, and balance are evolving. This repository currently contains development sources; a complete installable Reforged release is still being prepared.
 
-Balance, progression, compatibility, and presentation are still being developed. Tick-acceleration exclusions are currently disabled for testing; this is not a promise of final release balance.
+---
 
-## What is here
+## Table of contents
 
-| Location | Contents |
+- [Gameplay highlights](#gameplay-highlights)
+- [What's in the source](#whats-in-the-source)
+- [Compatibility and status](#compatibility-and-status)
+- [Development](#development)
+- [Credits](#credits)
+
+## Gameplay highlights
+
+Build automated factories, connect magic to your storage network, and work toward an extensive endgame. Reforged combines the Infinity Legacy II **4.8** foundation with expanded quest guidance, custom integrations, and gameplay fixes.
+
+- **Build and automate:** Quest chapters cover Create, Mekanism, Applied Energistics 2, Industrial Foregoing, Modern Industrialization, and more.
+- **Explore magic and dangerous worlds:** Follow Ars Nouveau and Thaumaturge questlines, including Thaumic Energistics CE + Applied Energistics 2 guidance, alongside chapters for Ice and Fire, Cataclysm, and When Dungeons Arise.
+- **Push into the endgame:** Reforged chapters include Celestech, *Heart of the Void*, *Integrated Endgame*, and the *Dyson Cube Project*.
+- **Follow the guidance:** FTB Quests chapters include the main questline, history, tips, and dedicated mod progression.
+
+<details>
+<summary><strong>Tech, automation, and building</strong></summary>
+
+Quest chapters cover tech and automation, with recipe, tag, and integration data in KubeJS and CraftTweaker. The MFM addon adds **Foam Extractor** and **Amanita Infusion Controller** integrations.
+
+</details>
+
+<details>
+<summary><strong>Magic, exploration, and integrations</strong></summary>
+
+Magic and exploration chapters include **Ars Nouveau**, **Thaumaturge**, **Forbidden Arcanus**, **Occultism**, **Ice and Fire**, **Cataclysm**, and **When Dungeons Arise**. Thaumic Energistics CE + Applied Energistics 2 quest guidance is included. Minimum for Maximum **4.0.0** is paired with the Reforged MFM Automation addon.
+
+</details>
+
+<details>
+<summary><strong>Quests and endgame</strong></summary>
+
+The quest source includes **Main Questline Part 1**, **Amateur Archaeologist**, **Allthemodium**, **Celestech** chapters, **Heart of the Void**, **Integrated Endgame**, and **Dyson Cube Project**.
+
+</details>
+
+## What's in the source
+
+This first public development snapshot contains selected gameplay sources. Copying this repository into a vanilla instance will not produce a working pack.
+
+The full dependency manifest, remaining configurations, resources, and addon sources needed for a reproducible pack are still being prepared.
+
+| Path | Source |
 | --- | --- |
-| [`pack/config/ftbquests/quests`](pack/config/ftbquests/quests) | Quest definitions and translations from the merged development pack |
+| [`pack/config/ftbquests/quests`](pack/config/ftbquests/quests) | FTB Quests definitions and translations |
 | [`pack/kubejs`](pack/kubejs) | Client, server, and startup scripts; recipes, tags, and integration data |
 | [`pack/scripts`](pack/scripts) | CraftTweaker scripts |
-| [`addons/mfm-automation`](addons/mfm-automation) | Source for IL2:Reforged MFM Automation |
-| [`docs/source-snapshot.json`](docs/source-snapshot.json) | File inventory and SHA-256 hashes of the initial pack source import |
+| [`addons/mfm-automation`](addons/mfm-automation) | Reforged MFM Automation addon source |
+| [`docs/source-snapshot.json`](docs/source-snapshot.json) | Initial source inventory and SHA-256 hashes |
 
-This is the **first public development source snapshot**, not a complete installable modpack export. The full dependency manifest, remaining addon sources, configurations, and resource assets will be prepared separately. Copying this repository into a vanilla instance will not produce a working pack.
+## Compatibility and status
 
-## Follow development
+| Component | Current development baseline |
+| --- | --- |
+| Original pack foundation | Infinity Legacy II **4.8** |
+| Minecraft | **1.21.1** |
+| NeoForge | **21.1.265** |
+| Minimum for Maximum | **4.0.0** |
+| Reforged MFM Automation | **1.0.1** |
+| Distribution | Development source snapshot; **not installable** |
 
-- [Roadmap](ROADMAP.md) — what remains before a packaged release.
-- [Changelog](CHANGELOG.md) — changes tracked from this source baseline onward.
-- [Report a bug or suggest a feature](https://github.com/NHMotorcycles/Infinity-Legacy-II-Reforged/issues/new/choose).
-- [Contributing](CONTRIBUTING.md) — how to propose and validate changes.
-- [Licensing](LICENSE.md) — permissions differ between components.
+Compatibility and progression remain under development. See the [roadmap](ROADMAP.md) for packaging and testing work remaining.
 
-No stable Reforged download is published by this repository yet. Use the original CurseForge project above if you want the original pack.
+**Testing policy:** Tick-acceleration exclusions are currently disabled during development. This is not a final balance decision.
 
-**Reforged by: TheRealDoctorV**
+## Development
+
+- [Roadmap](ROADMAP.md) — current work and release preparation.
+- [Changelog](CHANGELOG.md) — changes tracked from the source baseline.
+- [Issues](https://github.com/NHMotorcycles/Infinity-Legacy-II-Reforged/issues/new/choose) — report a bug or suggest a feature.
+- [Contributing](CONTRIBUTING.md) — proposing and validating changes.
+- [Source snapshot details](docs/source-snapshot.json) — imported scope and file inventory.
+
+## Credits
+
+**WesleyJBA** created the original [Infinity Legacy II pack](https://www.curseforge.com/minecraft/modpacks/infinity-legacy-2), which is the foundation for this project. Reforged is an independent, unofficial community version developed with WesleyJBA's permission and independently of Legacy Network. Original authors retain ownership of their work; third-party content remains under its own terms.
+
+**TheRealDoctorV** maintains Infinity Legacy II: Reforged and its custom integrations, fixes, quest additions, and addon development. See [credits and permissions](CREDITS.md) and [licensing](LICENSE.md) for details.
