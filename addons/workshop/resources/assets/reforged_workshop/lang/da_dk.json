@@ -1,0 +1,21 @@
+{
+  "workshop.reforged.categoryHeader": "Kategorier",
+  "workshop.reforged.rotate": "Træk for at dreje · Rul for at zoome",
+  "workshop.reforged.hand": "I hånden",
+  "workshop.reforged.allItems": "Alle ting",
+  "workshop.reforged.amounts": "Har / Krav",
+  "workshop.reforged.catalog": "Katalog",
+  "workshop.reforged.classic": "Pakkefiltre",
+  "workshop.reforged.allPacks": "Alle pakker",
+  "workshop.reforged.search": "Søg navn eller pakke…",
+  "workshop.reforged.all": "Alle kategorier  ▾",
+  "workshop.reforged.categories": "Vælg kategori  ▴",
+  "workshop.reforged.everything": "Alle kategorier",
+  "workshop.reforged.craft": "Fremstil",
+  "workshop.reforged.empty": "Ingen opskrifter fundet",
+  "workshop.reforged.yield": "Udbytte  ×%s",
+  "workshop.reforged.materials": "Materialer",
+  "workshop.reforged.creative": "Kreativ tilstand",
+  "workshop.reforged.ready": "Klar til fremstilling",
+  "workshop.reforged.missing": "Manglende materialer: %s"
+}

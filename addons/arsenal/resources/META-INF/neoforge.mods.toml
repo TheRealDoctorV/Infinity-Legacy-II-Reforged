@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="reforged_arsenal"
+version="0.5.10"
+displayName="IL2:Reforged Arsenal - Incoming Addon"
+authors="TheRealDoctorV"
+description='''Conventional missiles, a wide shallow Hydrogen gameplay bomb without fallout, and an Odin orbital rod for Incoming's targeting and launcher system. Client and server must use the same addon version.'''
+[[mixins]]
+config="reforged_arsenal.mixins.json"
+[[dependencies.reforged_arsenal]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforged_arsenal]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforged_arsenal]]
+modId="incoming"
+type="required"
+versionRange="[3.13.0]"
+ordering="AFTER"
+side="BOTH"

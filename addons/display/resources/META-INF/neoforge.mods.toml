@@ -1,0 +1,18 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="reforged_display"
+version="1.0.4"
+displayName="Reforged Display"
+[[dependencies.reforged_display]]
+modId="tacz_wall_display"
+type="required"
+versionRange="[0.6.35]"
+side="CLIENT"
+ordering="AFTER"
+[[mixins]]
+config="reforged_display.mixins.json"
+
+
+

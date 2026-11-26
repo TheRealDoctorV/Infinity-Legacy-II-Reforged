@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dk.reforged.backpackammo.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["GunAmmoMixin", "ScriptAmmoMixin", "DirectAmmoMixin"],
+  "client": ["AnimationAmmoMixin", "AmmoHudMixin"],
+  "injectors": {"defaultRequire": 1}
+}

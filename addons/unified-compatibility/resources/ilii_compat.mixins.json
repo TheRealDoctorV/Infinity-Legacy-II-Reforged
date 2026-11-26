@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dk.ilii.compat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EssentiaBaseMenuMixin",
+    "HandheldAccelerationMixin",
+    "VibrationAccelerationMixin",
+    "AppliedTaczAccelerationMixin",
+    "PlusCutterAccelerationMixin",
+    "PlusCrystalAccelerationMixin",
+    "EcoAccelerationMixin",
+    "UfoAccelerationMixin",
+    "TemperatureAccelerationMixin",
+    "AmadronAccelerationMixin",
+    "ArcaneAccelerationSlotsMixin",
+    "ArcaneAccelerationMenuMixin",
+    "ArcaneAccelerationSlotMixin",
+    "ArcaneAccelerationTimingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "UpgradeTooltipMixin",
+    "MinerTagContextMenuMixin",
+    "IncomingHudTextMixin"
+  ]
+}

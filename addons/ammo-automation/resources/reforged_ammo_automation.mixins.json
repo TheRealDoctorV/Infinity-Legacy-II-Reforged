@@ -1,0 +1,8 @@
+{
+  "required":true,
+  "minVersion":"0.8",
+  "package":"dk.reforged.ammoautomation.mixin",
+  "compatibilityLevel":"JAVA_21",
+  "mixins":["SpentCasingDropperMixin"],
+  "injectors":{"defaultRequire":1}
+}

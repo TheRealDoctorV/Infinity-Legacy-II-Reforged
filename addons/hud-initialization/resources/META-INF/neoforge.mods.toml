@@ -1,0 +1,15 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="reforged_hud_init"
+version="1.0.0"
+displayName="Reforged HUD Initialization"
+[[dependencies.reforged_hud_init]]
+modId="brandonscore"
+type="required"
+versionRange="[3.2.1.309]"
+side="CLIENT"
+ordering="AFTER"
+[[mixins]]
+config="reforged_hud_init.mixins.json"

@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="reforged_tacz_fix"
+version="1.0.0"
+displayName="IL2:Reforged TaCZ Render Fix"
+authors="TheRealDoctorV"
+description='''Client-side repair for brief invisible gun frames when opening TaCZ attachment menus. Prevents floating-point rounding at quarter-turn rotations from producing an invalid pose.'''
+
+[[mixins]]
+config="reforged_tacz_fix.mixins.json"
+
+[[dependencies.reforged_tacz_fix]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.reforged_tacz_fix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.reforged_tacz_fix]]
+modId="tacz"
+type="required"
+versionRange="[1.2.0,1.3.0)"
+ordering="AFTER"
+side="CLIENT"

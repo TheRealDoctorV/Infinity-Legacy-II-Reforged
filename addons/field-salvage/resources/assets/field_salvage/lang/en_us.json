@@ -1,0 +1,10 @@
+{
+  "block.field_salvage.salvage_bench": "Salvage Bench",
+  "field_salvage.returns": "Recover",
+  "field_salvage.confirm": "Salvage",
+  "field_salvage.ammo": "Materials 40%. Loaded ammo 100%.",
+  "field_salvage.full": "Make room for the recovered items.",
+  "field_salvage.input": "Insert a gun or attachment.",
+  "field_salvage.no_recipe": "No material price.",
+  "field_salvage.fractions": "40%. Fractions carry over."
+}

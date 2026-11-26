@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="reforged_ammo_automation"
+version="1.0.0"
+displayName="IL2:Reforged Ammo Automation"
+authors="TheRealDoctorV"
+description='''Keeps spent casing recycling for real ballistic rounds while excluding rockets, grenades, cells, water, caseless ammunition and synthetic shooters.'''
+[[mixins]]
+config="reforged_ammo_automation.mixins.json"
+[[dependencies.reforged_ammo_automation]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforged_ammo_automation]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.reforged_ammo_automation]]
+modId="shodscreatetacz"
+type="required"
+versionRange="[1.1]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.reforged_ammo_automation]]
+modId="tacz"
+type="required"
+versionRange="[1.2.0-hotfix]"
+ordering="AFTER"
+side="BOTH"

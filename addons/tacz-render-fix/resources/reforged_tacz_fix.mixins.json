@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dk.reforged.taczfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["RefitMathMixin"],
+  "injectors": {"defaultRequire": 1}
+}

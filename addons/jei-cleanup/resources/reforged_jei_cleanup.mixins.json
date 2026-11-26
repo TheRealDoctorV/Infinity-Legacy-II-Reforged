@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dk.reforged.jeicleanup.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["TableBeeRecipeMixin", "ReforgedModNameMixin"],
+  "injectors": {"defaultRequire": 1}
+}

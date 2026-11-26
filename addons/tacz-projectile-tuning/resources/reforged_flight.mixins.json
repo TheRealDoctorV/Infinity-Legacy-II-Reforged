@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","compatibilityLevel":"JAVA_21","package":"dk.reforged.flight.mixin","mixins":["GunDataReloadMixin"],"injectors":{"defaultRequire":1}}

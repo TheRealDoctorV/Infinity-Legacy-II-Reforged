@@ -1,4 +1,8 @@
 * text=auto
 # Keep the imported snapshot byte-for-byte identical to its recorded hashes.
 pack/** -text
+# Keep imported addon source and resources identical across checkouts.
+addons/**/src/** -text
+addons/**/resources/** -text
 *.png binary
+*.nbt binary

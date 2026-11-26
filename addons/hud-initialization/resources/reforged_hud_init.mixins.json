@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"reforged.hud","compatibilityLevel":"JAVA_21","client":["HudManagerMixin"],"injectors":{"defaultRequire":1}}

@@ -80,20 +80,20 @@ The development client includes **26 Reforged modules**, from gameplay additions
 | Workshop and gameplay | **Workshop** adds a searchable TaCZ workbench. **Field Salvage** recovers materials from spare equipment. **Backpack Ammo**, **Ragdoll Impact**, and **Reforged Arsenal** extend TaCZ, ragdolls, and Incoming respectively. |
 | Interface and compatibility | **JEI Cleanup** improves discovery of custom bees and seeds. **Unified Compatibility** covers mining, storage, AE2, and magic integrations. |
 
-See the [full addon inventory](docs/REFORGED-ADDONS.md) for versions checked against the development client. The [MFM Automation source](addons/mfm-automation) is available in this repository.
+The [full addon inventory](docs/REFORGED-ADDONS.md) links to the source for each of the 26 modules, with a description of what it changes, its dependencies, and build instructions.
 
 ## What's in the source
 
 This first public development snapshot contains selected gameplay sources. Copying this repository into a vanilla instance will not produce a working pack.
 
-The full dependency manifest, remaining configurations, resources, and addon sources needed for a reproducible pack are still being prepared.
+The full pack dependency manifest, configurations, and remaining resources needed for a reproducible pack are still being prepared.
 
 | Path | Source |
 | --- | --- |
 | [`pack/config/ftbquests/quests`](pack/config/ftbquests/quests) | FTB Quests definitions and translations |
 | [`pack/kubejs`](pack/kubejs) | Client, server, and startup scripts; recipes, tags, and integration data |
 | [`pack/scripts`](pack/scripts) | CraftTweaker scripts |
-| [`addons/mfm-automation`](addons/mfm-automation) | Reforged MFM Automation addon source |
+| [`addons`](addons) | Source and build instructions for the 26 Reforged modules |
 | [`docs/source-snapshot.json`](docs/source-snapshot.json) | Initial source inventory and SHA-256 hashes |
 
 ## Compatibility and status

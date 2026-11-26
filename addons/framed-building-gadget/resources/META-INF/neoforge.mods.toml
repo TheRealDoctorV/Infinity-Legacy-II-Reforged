@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="framedbuilding"
+version="1.0.3"
+displayName="Reforged Framed Building Gadget"
+description="Use the selected frame camouflage for Building Gadget placement and previews."
+[[mixins]]
+config="framedbuilding.mixins.json"
+[[dependencies.framedbuilding]]
+modId="buildinggadgets2"
+type="required"
+versionRange="[21.1.1]"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.framedbuilding]]
+modId="framedblocks"
+type="required"
+versionRange="[10.6.3,10.7)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.framedbuilding]]
+modId="framedbg2support"
+type="required"
+versionRange="[0.1.0]"
+ordering="AFTER"
+side="BOTH"

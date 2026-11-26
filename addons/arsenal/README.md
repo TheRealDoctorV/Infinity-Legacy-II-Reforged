@@ -1,0 +1,23 @@
+# Reforged Arsenal for Incoming
+
+Adds Reforged gameplay items, projectile visuals, and impact effects to Incoming in Minecraft. Integrates the items and their flight and launch settings into Incoming’s strike console and targeting map. Requires the same addon version on client and server.
+
+This source snapshot targets Minecraft **1.21.1** and NeoForge **21.1.265**. The development client uses **0.5.10** as `reforged-arsenal-0.5.10.jar`.
+
+## Dependencies
+
+| Dependency | Version range | Required | Side |
+| --- | --- | --- | --- |
+| `incoming` | `[3.13.0]` | Yes | Both |
+
+The table shows addon dependencies declared to NeoForge. The build uses the development pack’s dependency set, including any libraries bundled by those mods.
+
+## Build
+
+Use Java 21 and the [shared addon builder](../README.md#build-an-addon) with the module name `arsenal`. The candidate JAR goes to `addons/dist` by default.
+
+The Java 21 rebuild matched the installed class files and resources byte for byte.
+
+## Licensing
+
+See the module’s [MIT license](LICENSE). The integrated mods keep their own licenses.

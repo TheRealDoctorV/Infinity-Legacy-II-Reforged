@@ -1,0 +1,1 @@
+{"required": true, "minVersion": "0.8", "package": "reforged.blueprints.mixin", "compatibilityLevel": "JAVA_21", "mixins": ["SyncFactory", "LoginMixin", "BuildMixin", "GridAccess", "BladeListMixin"], "injectors": {"defaultRequire": 1}}

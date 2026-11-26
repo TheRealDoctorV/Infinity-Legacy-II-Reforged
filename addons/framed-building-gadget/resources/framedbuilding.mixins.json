@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"nh.framed.mixin","compatibilityLevel":"JAVA_21","mixins":["SelectMixin","PlanCostMixin","PlaceMixin"],"client":["PreviewMixin","PreviewWorldMixin","GadgetMenuMixin"],"injectors":{"defaultRequire":1}}

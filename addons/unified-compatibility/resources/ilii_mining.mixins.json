@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dk.ilii.mining.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "OreMiningMixin",
+    "OreBreakEventMixin",
+    "MineralConstructor",
+    "MineralExpansionMixin",
+    "AsteroidCompositionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

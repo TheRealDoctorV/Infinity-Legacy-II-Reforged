@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="reforged_powah_ars"
+version="1.0.0"
+displayName="Reforged Powah and Ars compatibility"
+
+[[mixins]]
+config="reforged_powah_ars.mixins.json"
+
+[[dependencies.reforged_powah_ars]]
+modId="ars_nouveau"
+type="required"
+versionRange="[5.13.5,5.14)"
+ordering="AFTER"
+side="BOTH"

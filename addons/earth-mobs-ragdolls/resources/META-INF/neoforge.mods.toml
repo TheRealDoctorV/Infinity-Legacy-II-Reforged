@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="ilii_earth_ragdolls"
+version="1.0.0"
+displayName="Earth Mobs Ragdoll Models"
+description="Use Earth Mobs geometry, flower layers and melon head when rendering client ragdolls."
+[[dependencies.ilii_earth_ragdolls]]
+modId="ragdollified"
+type="required"
+versionRange="[1.2.2,1.2.3)"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.ilii_earth_ragdolls]]
+modId="earthmobsmod"
+type="required"
+versionRange="[1.21.1-19.3.0]"
+ordering="AFTER"
+side="CLIENT"
+[[mixins]]
+config="ilii_earth_ragdolls.mixins.json"
+

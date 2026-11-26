@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published and documented the source for all 26 Reforged modules in the development client, including dependencies, build instructions and an archive comparison record.
+
 ### Initial public source baseline — 2026-11-26
 
 - Established a development repository for the unofficial Infinity Legacy II: Reforged project.

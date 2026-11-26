@@ -1,0 +1,1 @@
+{"required": true, "minVersion": "0.8", "package": "reforged.builder.mixin", "compatibilityLevel": "JAVA_21", "mixins": ["EngineeringRotationMixin"], "client": ["SelectorMixin", "DismantleHudMixin", "ControllerPreviewMixin", "WorldPreviewMixin", "MenuPreviewMixin", "TowerCardMixin"], "injectors": {"defaultRequire": 1}}

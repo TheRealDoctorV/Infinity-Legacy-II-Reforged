@@ -1,0 +1,21 @@
+{
+  "workshop.reforged.categoryHeader": "Categories",
+  "workshop.reforged.rotate": "Drag to rotate · Scroll to zoom",
+  "workshop.reforged.hand": "Held item",
+  "workshop.reforged.allItems": "All items",
+  "workshop.reforged.amounts": "Have / Need",
+  "workshop.reforged.catalog": "Catalogue",
+  "workshop.reforged.classic": "Pack filters",
+  "workshop.reforged.allPacks": "All packs",
+  "workshop.reforged.search": "Search name or pack…",
+  "workshop.reforged.all": "All categories  ▾",
+  "workshop.reforged.categories": "Choose category  ▴",
+  "workshop.reforged.everything": "All categories",
+  "workshop.reforged.craft": "Craft",
+  "workshop.reforged.empty": "No matching recipes",
+  "workshop.reforged.yield": "Per craft  ×%s",
+  "workshop.reforged.materials": "Materials",
+  "workshop.reforged.creative": "Creative mode",
+  "workshop.reforged.ready": "Ready to craft",
+  "workshop.reforged.missing": "Missing materials: %s"
+}

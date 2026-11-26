@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="field_salvage"
+version="1.2.6"
+displayName="IL2:Reforged Field Salvage"
+description="Recover material and fittings from surplus TaCZ equipment."
+[[mixins]]
+config="field_salvage.mixins.json"
+[[dependencies.field_salvage]]
+modId="tacz"
+type="required"
+versionRange="[1.2.0-hotfix]"
+side="BOTH"
+[[dependencies.field_salvage]]
+modId="tacz_bandits"
+type="required"
+versionRange="[1.3]"
+side="BOTH"
+[[dependencies.field_salvage]]
+modId="simpleenemymod"
+type="required"
+versionRange="[1.21.1-0.1.6-hotfix.1]"
+ordering="AFTER"
+side="BOTH"

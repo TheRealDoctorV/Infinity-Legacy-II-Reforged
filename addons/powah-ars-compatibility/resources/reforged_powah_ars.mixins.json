@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dk.reforged.powahars.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ReactiveEventsMixin",
+    "ShieldEventsMixin",
+    "ComponentPatchMixin",
+    "ItemEnchantmentsMixin"
+  ],
+  "client": [
+    "DocumentationMixin",
+    "DocEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

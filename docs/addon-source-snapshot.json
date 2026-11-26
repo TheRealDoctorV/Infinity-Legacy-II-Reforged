@@ -1,0 +1,267 @@
+{
+  "date": "2026-11-26",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "modules": {
+    "field_salvage": {
+      "slug": "field-salvage",
+      "version": "1.2.6",
+      "jar": "field-salvage-1.2.6.jar",
+      "installedJarSha256": "7ae677902d871726f0be0bf29dbfcbcf549193259c959e454c57c4f4f6b61594",
+      "classEntries": 14,
+      "identicalClassEntries": 12,
+      "resourceEntries": 33,
+      "comparison": "matching instructions and resources"
+    },
+    "framedbuilding": {
+      "slug": "framed-building-gadget",
+      "version": "1.0.3",
+      "jar": "reforged-framed-building-1.0.3.jar",
+      "installedJarSha256": "6b93fd511f0bc751653d14500074edf03dff56523e03262164125a44e95ace4c",
+      "classEntries": 10,
+      "identicalClassEntries": 8,
+      "resourceEntries": 6,
+      "comparison": "matching instructions and resources"
+    },
+    "ilii_compat": {
+      "slug": "unified-compatibility",
+      "version": "1.0.4",
+      "jar": "ilii-compat-1.0.4.jar",
+      "installedJarSha256": "0c3404fe9e9fa908c042370099c6a488a6154b4dbd719419996160c46c536aab",
+      "classEntries": 35,
+      "identicalClassEntries": 35,
+      "resourceEntries": 9,
+      "comparison": "identical classes and resources"
+    },
+    "ilii_earth_ragdolls": {
+      "slug": "earth-mobs-ragdolls",
+      "version": "1.0.0",
+      "jar": "ilii-earth-ragdolls-1.0.0.jar",
+      "installedJarSha256": "63c64959ce9cdde86b2cee7e73b1ec80c06e7aff0b10d8f5cc3d0818c9029a06",
+      "classEntries": 17,
+      "identicalClassEntries": 15,
+      "resourceEntries": 2,
+      "comparison": "matching instructions and resources"
+    },
+    "ilii_ragdoll_impact": {
+      "slug": "ragdoll-impact",
+      "version": "1.3.0",
+      "jar": "ilii-ragdoll-impact-1.3.0.jar",
+      "installedJarSha256": "04fb01f5e4f0f7ea41544649b317ef6c3772065cc904889bd32c6e2357962e29",
+      "classEntries": 24,
+      "identicalClassEntries": 24,
+      "resourceEntries": 3,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_additions": {
+      "slug": "additions-integration",
+      "version": "1.0.1",
+      "jar": "reforged-additions-1.0.1.jar",
+      "installedJarSha256": "63aec569a9091146791d08b2559acd6503974f3f65b320775b745558d9d5f7ee",
+      "classEntries": 16,
+      "identicalClassEntries": 15,
+      "resourceEntries": 4,
+      "comparison": "matching instructions and resources"
+    },
+    "reforged_ammo_automation": {
+      "slug": "ammo-automation",
+      "version": "1.0.0",
+      "jar": "reforged-ammo-automation-1.0.0.jar",
+      "installedJarSha256": "697c8e7d50f26327b15112539d2f5bc6a9be89b81edac82d65ea9d1f398cf94c",
+      "classEntries": 3,
+      "identicalClassEntries": 3,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_arsenal": {
+      "slug": "arsenal",
+      "version": "0.5.10",
+      "jar": "reforged-arsenal-0.5.10.jar",
+      "installedJarSha256": "d564db4aa6aa8056c9bc90bb2989e09f0dfc08c66ac907e735698d250e3feb80",
+      "classEntries": 187,
+      "identicalClassEntries": 187,
+      "resourceEntries": 117,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_attachment_fit": {
+      "slug": "attachment-fit",
+      "version": "1.1.0",
+      "jar": "reforged-attachment-fit-1.1.0.jar",
+      "installedJarSha256": "be5578232c5086f39afc39ccef88daded85087af4e092b5b7deed108ee10c1bf",
+      "classEntries": 16,
+      "identicalClassEntries": 14,
+      "resourceEntries": 5,
+      "comparison": "matching instructions and resources"
+    },
+    "reforged_backpack_ammo": {
+      "slug": "backpack-ammo",
+      "version": "1.0.0",
+      "jar": "reforged-backpack-ammo-1.0.0.jar",
+      "installedJarSha256": "54591e5c82e8111b1f577e4b62388ceaab38b30a7cbd33e65672240068281f57",
+      "classEntries": 13,
+      "identicalClassEntries": 11,
+      "resourceEntries": 2,
+      "comparison": "matching instructions and resources"
+    },
+    "reforged_blueprints": {
+      "slug": "multiblock-blueprints",
+      "version": "1.0.0",
+      "jar": "reforged-blueprints-1.0.0.jar",
+      "installedJarSha256": "6cd15302d34ffb4d8b8377a40a07c811c62a8cc03a5c68f0d2c51e2be3fbd688",
+      "classEntries": 9,
+      "identicalClassEntries": 9,
+      "resourceEntries": 4,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_builder_selector": {
+      "slug": "builder-selector",
+      "version": "1.0.0",
+      "jar": "reforged-builder-selector-1.0.0.jar",
+      "installedJarSha256": "acc38e925ef4cc9a9650831adc7040560a658e3be47cec49c78ffc9b78a78fa5",
+      "classEntries": 10,
+      "identicalClassEntries": 10,
+      "resourceEntries": 5,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_compact_fix": {
+      "slug": "compact-mekanism-fix",
+      "version": "1.0.0",
+      "jar": "reforged-compact-fix-1.0.0.jar",
+      "installedJarSha256": "ba8cc1113b0da5b37ba912961c57ae9856ecddef665381f1889d9ddafcbd104f",
+      "classEntries": 2,
+      "identicalClassEntries": 2,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_display": {
+      "slug": "display",
+      "version": "1.0.4",
+      "jar": "reforged-display-1.0.4.jar",
+      "installedJarSha256": "de4245cf22e4eb7c34c0f147c0ccf881eef38fb6eb64d08131456bc3d177f510",
+      "classEntries": 18,
+      "identicalClassEntries": 16,
+      "resourceEntries": 5,
+      "comparison": "matching instructions and resources"
+    },
+    "reforged_display_scale": {
+      "slug": "display-scale",
+      "version": "1.0.0",
+      "jar": "reforged-display-scale-1.0.0.jar",
+      "installedJarSha256": "869ca88ed51e910563d8865e7d376be145d9bc2a253633c4fa6d018e9b8a73c6",
+      "classEntries": 2,
+      "identicalClassEntries": 2,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_flight": {
+      "slug": "tacz-projectile-tuning",
+      "version": "1.0.0",
+      "jar": "reforged-flight-1.0.0.jar",
+      "installedJarSha256": "4b50d60970f0ecfe9436d6b5b543cbab0aab19a3af85bbec03401501f0151e17",
+      "classEntries": 2,
+      "identicalClassEntries": 2,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_hud_init": {
+      "slug": "hud-initialization",
+      "version": "1.0.0",
+      "jar": "reforged-hud-init-1.0.0.jar",
+      "installedJarSha256": "1afa7506759d42e876c3d881d69fe87f39008c1d2b03f5d3db84fd612a52fb5c",
+      "classEntries": 1,
+      "identicalClassEntries": 1,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_jei_cleanup": {
+      "slug": "jei-cleanup",
+      "version": "1.2.0",
+      "jar": "reforged-jei-cleanup-1.2.0.jar",
+      "installedJarSha256": "f6a3ee7fb8a1b50f76f4d16a3aab7a7a83c810a6c72a37b254b2681a45f7847e",
+      "classEntries": 7,
+      "identicalClassEntries": 5,
+      "resourceEntries": 2,
+      "comparison": "matching instructions and resources"
+    },
+    "reforged_mfm": {
+      "slug": "mfm-automation",
+      "version": "1.0.1",
+      "jar": "reforged-mfm-1.0.1.jar",
+      "installedJarSha256": "b6126bc523c031443cb4a93c00a1411f1dabe883f119adf0abb73240f00c5700",
+      "classEntries": 19,
+      "identicalClassEntries": 19,
+      "resourceEntries": 18,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_modular_builder": {
+      "slug": "modular-builder",
+      "version": "1.0.0",
+      "jar": "reforged-modular-builder-1.0.0.jar",
+      "installedJarSha256": "9635bada36b0c45939ac497564436a8b3fc3131a46f916e043663e4caae0f00f",
+      "classEntries": 4,
+      "identicalClassEntries": 4,
+      "resourceEntries": 9,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_placement_hud": {
+      "slug": "placement-help",
+      "version": "1.0.0",
+      "jar": "reforged-placement-hud-1.0.0.jar",
+      "installedJarSha256": "7220aa2bd7d73a07431c5227b29ddacb768bee20b48526f41bddd8612337aa7b",
+      "classEntries": 1,
+      "identicalClassEntries": 1,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_powah_ars": {
+      "slug": "powah-ars-compatibility",
+      "version": "1.0.0",
+      "jar": "reforged-powah-ars-1.0.0.jar",
+      "installedJarSha256": "44fc383a951dd2a05eb39c82ae018b97c7fd1d475323e83a7c78a11723e127db",
+      "classEntries": 10,
+      "identicalClassEntries": 10,
+      "resourceEntries": 3,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_refit_preview": {
+      "slug": "refit-preview",
+      "version": "1.0.0",
+      "jar": "reforged-refit-preview-1.0.0.jar",
+      "installedJarSha256": "df8b869701bb73096ebdbe43fa0f4cbeddfdfe356e58f987b7f1682fc83333ab",
+      "classEntries": 7,
+      "identicalClassEntries": 7,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_support_hand": {
+      "slug": "support-hand",
+      "version": "1.1.7",
+      "jar": "reforged-support-hand-1.1.7.jar",
+      "installedJarSha256": "5300432db5f069086014a5addf0c136a5d9f73da2c2e4916401afe395d07dc58",
+      "classEntries": 19,
+      "identicalClassEntries": 18,
+      "resourceEntries": 7,
+      "comparison": "matching instructions and resources"
+    },
+    "reforged_tacz_fix": {
+      "slug": "tacz-render-fix",
+      "version": "1.0.0",
+      "jar": "reforged-tacz-fix-1.0.0.jar",
+      "installedJarSha256": "efe51d459f9bf885a53ea85f6f0719912466ce0ec6f4783842225f7361fb9887",
+      "classEntries": 3,
+      "identicalClassEntries": 3,
+      "resourceEntries": 2,
+      "comparison": "identical classes and resources"
+    },
+    "reforged_workshop": {
+      "slug": "workshop",
+      "version": "1.1.5",
+      "jar": "reforged-workshop-1.1.5.jar",
+      "installedJarSha256": "4ccb643d843afe59a5f3c68cd5f4c9cb5a3d2bf44eb3a3e5997c3ff593fc340a",
+      "classEntries": 11,
+      "identicalClassEntries": 10,
+      "resourceEntries": 11,
+      "comparison": "matching instructions and resources"
+    }
+  }
+}

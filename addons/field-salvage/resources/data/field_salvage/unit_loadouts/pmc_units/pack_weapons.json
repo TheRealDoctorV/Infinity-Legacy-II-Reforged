@@ -1,0 +1,369 @@
+{
+  "loadouts": {
+    "tacz_aug": {
+      "gun_id": "tacz:aug",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_fn_fal": {
+      "gun_id": "tacz:fn_fal",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "tacz_g36k": {
+      "gun_id": "tacz:g36k",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_hk416d": {
+      "gun_id": "tacz:hk416d",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_hk_g3": {
+      "gun_id": "tacz:hk_g3",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "tacz_m4a1": {
+      "gun_id": "tacz:m4a1",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_mk18": {
+      "gun_id": "tacz:mk18",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_scar_h": {
+      "gun_id": "tacz:scar_h",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "tacz_scar_l": {
+      "gun_id": "tacz:scar_l",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_mcx_spear_lt": {
+      "gun_id": "tacz:mcx_spear_lt",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_ak74m": {
+      "gun_id": "tacz:ak74m",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_ak12": {
+      "gun_id": "tacz:ak12",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_hk_mp5a5": {
+      "gun_id": "tacz:hk_mp5a5",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "tacz_hk_mp7a1": {
+      "gun_id": "tacz:hk_mp7a1",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "tacz_ump45": {
+      "gun_id": "tacz:ump45",
+      "ammo_count": 25,
+      "fire_mode": "AUTO"
+    },
+    "tacz_vector45": {
+      "gun_id": "tacz:vector45",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "tacz_p90": {
+      "gun_id": "tacz:p90",
+      "ammo_count": 50,
+      "fire_mode": "AUTO"
+    },
+    "tacz_m1014": {
+      "gun_id": "tacz:m1014",
+      "ammo_count": 6,
+      "fire_mode": "SEMI"
+    },
+    "tacz_aa12": {
+      "gun_id": "tacz:aa12",
+      "ammo_count": 8,
+      "fire_mode": "SEMI"
+    },
+    "tacz_fn_evolys": {
+      "gun_id": "tacz:fn_evolys",
+      "ammo_count": 75,
+      "fire_mode": "AUTO"
+    },
+    "tacz_m249": {
+      "gun_id": "tacz:m249",
+      "ammo_count": 75,
+      "fire_mode": "AUTO"
+    },
+    "tacz_mk14": {
+      "gun_id": "tacz:mk14",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "tacz_scar_mk20": {
+      "gun_id": "tacz:scar_mk20",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "tacz_mrad": {
+      "gun_id": "tacz:mrad",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "ccrp_aug_a3": {
+      "gun_id": "ccrp:aug_a3",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_aug_a3_m1_vltor": {
+      "gun_id": "ccrp:aug_a3_m1_vltor",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_f90": {
+      "gun_id": "ccrp:f90",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_dsa_sa58": {
+      "gun_id": "ccrp:dsa_sa58",
+      "ammo_count": 15,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_g95a1": {
+      "gun_id": "ccrp:g95a1",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_hk433": {
+      "gun_id": "ccrp:hk433",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_hk416a8": {
+      "gun_id": "ccrp:hk416a8",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_hk417": {
+      "gun_id": "ccrp:hk417",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_kac_ks_1": {
+      "gun_id": "ccrp:kac_ks_1",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_geissele_superduty": {
+      "gun_id": "ccrp:geissele_superduty",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_ddm4_v7_pro": {
+      "gun_id": "ccrp:ddm4_v7_pro",
+      "ammo_count": 32,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_aac_honeybadger": {
+      "gun_id": "ccrp:aac_honeybadger",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_ddm4_pdw": {
+      "gun_id": "ccrp:ddm4_pdw",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_mk47_dissent": {
+      "gun_id": "ccrp:mk47_dissent",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_rd704": {
+      "gun_id": "ccrp:rd704",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_zenit_nomad_ak103": {
+      "gun_id": "ccrp:zenit_nomad_ak103",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_ak15m": {
+      "gun_id": "ccrp:ak15m",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_mpx": {
+      "gun_id": "ccrp:mpx",
+      "ammo_count": 25,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_apc_9k_pro_g": {
+      "gun_id": "ccrp:apc_9k_pro_g",
+      "ammo_count": 25,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_mp5k_pdw": {
+      "gun_id": "ccrp:mp5k_pdw",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_p90_effen_90": {
+      "gun_id": "ccrp:p90_effen_90",
+      "ammo_count": 50,
+      "fire_mode": "AUTO"
+    },
+    "ccrp_hk_g28": {
+      "gun_id": "ccrp:hk_g28",
+      "ammo_count": 20,
+      "fire_mode": "SEMI"
+    },
+    "ccrp_hk_g28_patrol": {
+      "gun_id": "ccrp:hk_g28_patrol",
+      "ammo_count": 20,
+      "fire_mode": "SEMI"
+    },
+    "ccrp_aics_m700": {
+      "gun_id": "ccrp:aics_m700",
+      "ammo_count": 5,
+      "fire_mode": "SEMI"
+    },
+    "ccrp_ai_awm_elysium": {
+      "gun_id": "ccrp:ai_awm_elysium",
+      "ammo_count": 5,
+      "fire_mode": "SEMI"
+    },
+    "ccrp_hk21": {
+      "gun_id": "ccrp:hk21",
+      "ammo_count": 200,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_g36c": {
+      "gun_id": "expanded_arsenal:g36c",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_auga3": {
+      "gun_id": "expanded_arsenal:auga3",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_fal": {
+      "gun_id": "expanded_arsenal:fal",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_l403a1": {
+      "gun_id": "expanded_arsenal:l403a1",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_sr15": {
+      "gun_id": "expanded_arsenal:sr15",
+      "ammo_count": 30,
+      "fire_mode": "SEMI"
+    },
+    "expanded_arsenal_ar18": {
+      "gun_id": "expanded_arsenal:ar18",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_asval": {
+      "gun_id": "expanded_arsenal:asval",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_pp19_01": {
+      "gun_id": "expanded_arsenal:pp19_01",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "expanded_arsenal_psg1": {
+      "gun_id": "expanded_arsenal:psg1",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "expanded_arsenal_intervention": {
+      "gun_id": "expanded_arsenal:intervention",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "expanded_arsenal_mk48": {
+      "gun_id": "expanded_arsenal:mk48",
+      "ammo_count": 75,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_g36c": {
+      "gun_id": "daffas_arsenal:g36c",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_g36c_commando": {
+      "gun_id": "daffas_arsenal:g36c_commando",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_sg550": {
+      "gun_id": "daffas_arsenal:sg550",
+      "ammo_count": 15,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_sg552": {
+      "gun_id": "daffas_arsenal:sg552",
+      "ammo_count": 15,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_hk416": {
+      "gun_id": "daffas_arsenal:hk416",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_hk417": {
+      "gun_id": "daffas_arsenal:hk417",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_scarhahaha": {
+      "gun_id": "daffas_arsenal:scarhahaha",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "daffas_arsenal_ssg69": {
+      "gun_id": "daffas_arsenal:ssg69",
+      "ammo_count": 5,
+      "fire_mode": "SEMI"
+    },
+    "apdf_mdx2": {
+      "gun_id": "apdf:mdx2",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "apdf_mdx2s": {
+      "gun_id": "apdf:mdx2s",
+      "ammo_count": 20,
+      "fire_mode": "SEMI"
+    },
+    "apdf_mdx4": {
+      "gun_id": "apdf:mdx4",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "apdf_mdx5": {
+      "gun_id": "apdf:mdx5",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    }
+  }
+}

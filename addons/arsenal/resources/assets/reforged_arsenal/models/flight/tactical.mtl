@@ -1,0 +1,47 @@
+newmtl olive
+Kd 1 1 1 1
+map_Kd minecraft:block/green_terracotta
+
+newmtl olive_light
+Kd 1 1 1 1
+map_Kd minecraft:block/green_concrete
+
+newmtl olive_dark
+Kd 1 1 1 1
+map_Kd minecraft:block/green_terracotta
+
+newmtl metal
+Kd 1 1 1 1
+map_Kd minecraft:block/light_gray_concrete
+
+newmtl steel
+Kd 1 1 1 1
+map_Kd minecraft:block/polished_andesite
+
+newmtl nozzle
+Kd 1 1 1 1
+map_Kd minecraft:block/gray_concrete
+
+newmtl black
+Kd 1 1 1 1
+map_Kd minecraft:block/black_concrete
+
+newmtl yellow
+Kd 1 1 1 1
+map_Kd minecraft:block/yellow_terracotta
+
+newmtl sand
+Kd 1 1 1 1
+map_Kd minecraft:block/sandstone
+
+newmtl red
+Kd 1 1 1 1
+map_Kd minecraft:block/red_terracotta
+
+newmtl cyan
+Kd 1 1 1 1
+map_Kd minecraft:block/cyan_concrete
+
+newmtl white
+Kd 1 1 1 1
+map_Kd minecraft:block/light_gray_concrete

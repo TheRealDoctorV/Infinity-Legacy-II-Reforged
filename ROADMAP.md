@@ -8,7 +8,7 @@ This project is under development. The list describes current scope, not release
 - [x] Carry forward Reforged quests and integrations alongside upstream quest updates.
 - [x] Publish the initial quest, KubeJS, and CraftTweaker source snapshot.
 - [x] Publish the MFM 4.0 automation addon source.
-- [ ] Import and document the remaining custom addon source projects.
+- [x] Import and document the 26 custom addon modules from the development client.
 - [ ] Document all required configurations and resource assets for a reproducible pack build.
 
 ## Testing and balance

@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="reforged_workshop"
+version="1.1.5"
+displayName="IL2:Reforged Workshop"
+description="A searchable TaCZ workbench catalogue with inventory-aware material lists."
+[[mixins]]
+config="reforged_workshop.mixins.json"
+[[dependencies.reforged_workshop]]
+modId="tacz"
+type="required"
+versionRange="[1.2.0-hotfix]"
+side="CLIENT"
+[[dependencies.reforged_workshop]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="CLIENT"

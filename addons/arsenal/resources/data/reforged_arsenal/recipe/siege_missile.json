@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "HMH",
+    "DOD"
+  ],
+  "key": {
+    "M": {
+      "item": "incoming:cruise_missile"
+    },
+    "D": {
+      "item": "minecraft:diamond_block"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "H": {
+      "item": "reforged_arsenal:heavy_missile"
+    }
+  },
+  "result": {
+    "id": "reforged_arsenal:siege_missile",
+    "count": 1
+  }
+}

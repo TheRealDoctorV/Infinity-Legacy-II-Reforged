@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Remove the Reactive enchantment and its apparatus recipes"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^ars_nouveau$",
+        "path": "^(enchantment/reactive|recipe/(reactive_[1-4]|spell_write))\\.json$"
+      }
+    ]
+  }
+}

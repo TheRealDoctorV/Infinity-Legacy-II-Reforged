@@ -1,0 +1,14 @@
+modLoader="lowcodefml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="reforged_builder_selector"
+version="1.0.0"
+displayName="Reforged Builder Selector"
+[[mixins]]
+config="reforged-builder-selector.mixins.json"
+[[dependencies.reforged_builder_selector]]
+modId="mbtool"
+type="required"
+versionRange="[1.1.31,1.1.32)"
+side="BOTH"

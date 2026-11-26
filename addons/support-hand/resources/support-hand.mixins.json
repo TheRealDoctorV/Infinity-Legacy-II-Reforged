@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "reforged.hand.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HandMixin",
+    "SleeveMixin",
+    "PlayerPoseMixin",
+    "PlayerArmMixin",
+    "PlayerGripMixin",
+    "PlayerArmorMixin", "ExternalGripMixin", "PlayerGripDetailMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+
+

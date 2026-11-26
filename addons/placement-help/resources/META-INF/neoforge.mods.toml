@@ -1,0 +1,15 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="reforged_placement_hud"
+version="1.0.0"
+displayName="Reforged Placement Help"
+[[dependencies.reforged_placement_hud]]
+modId="tacz_wall_display"
+type="required"
+versionRange="[0.6.35]"
+side="CLIENT"
+ordering="AFTER"
+[[mixins]]
+config="reforged_placement_hud.mixins.json"

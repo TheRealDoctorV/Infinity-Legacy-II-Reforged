@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_21",
+  "package": "dk.reforged.additions",
+  "mixins": [
+    "ServerSprintMixin",
+    "FlashMixin",
+    "MountedLaserMixin"
+  ],
+  "client": [
+    "ClientSprintMixin",
+    "TuckMixin",
+    "SightKeyMixin",
+    "BuiltInSightAccess",
+    "BuiltInSightRenderMixin",
+    "ModifiedSightKeyMixin",
+    "MountedLaserColorMixin",
+    "MountedLaserModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

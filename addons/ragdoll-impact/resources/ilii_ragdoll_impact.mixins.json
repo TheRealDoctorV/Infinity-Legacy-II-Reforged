@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "package": "dk.ilii.ragdoll.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DeathBulletImpulseMixin",
+    "NativeDeathMixin",
+    "AmputationContextMixin",
+    "AmputationChanceMixin",
+    "CorpseAmputationContextMixin",
+    "CaliberLimbLaunchMixin",
+    "AmputationModelGuardMixin"
+  ],
+  "client": [
+    "CorpseBulletImpulseMixin",
+    "QuadrupedJointMixin",
+    "QuadrupedCollapseMixin",
+    "GlowSquidTextureMixin",
+    "GeoScaleAccessor",
+    "GeoCaptureMixin",
+    "GeoRenderMixin",
+    "GeoPrepareMixin",
+    "GeoCacheClearMixin",
+    "GeoSpawnGuardMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

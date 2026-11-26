@@ -1,0 +1,10 @@
+{
+  "block.field_salvage.salvage_bench": "Ophugningsbord",
+  "field_salvage.returns": "Udbytte",
+  "field_salvage.confirm": "Skrot",
+  "field_salvage.ammo": "Materialer 40 %. Ladet ammo 100 %.",
+  "field_salvage.full": "Lav plads til materialer og tilbehør.",
+  "field_salvage.input": "Indsæt våben eller tilbehør.",
+  "field_salvage.no_recipe": "Ingen materialepris.",
+  "field_salvage.fractions": "40 %. Resten gemmes."
+}

@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="reforged_refit_preview"
+version="1.0.0"
+displayName="Reforged Refit Preview"
+[[dependencies.reforged_refit_preview]]
+modId="tacz"
+type="required"
+versionRange="[1.2.0,1.3.0)"
+ordering="AFTER"
+side="CLIENT"
+[[mixins]]
+config="reforged-refit-preview.mixins.json"

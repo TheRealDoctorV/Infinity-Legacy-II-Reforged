@@ -1,0 +1,11 @@
+{
+  "loader": "neoforge:obj",
+  "model": "reforged_arsenal:models/flight/hydrogen_lod1.obj",
+  "flip_v": false,
+  "emissive_ambient": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "textures": {
+    "particle": "minecraft:block/green_terracotta"
+  }
+}
