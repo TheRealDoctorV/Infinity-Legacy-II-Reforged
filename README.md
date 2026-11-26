@@ -32,12 +32,34 @@
 
 ## Table of contents
 
+- [Custom addons](#custom-addons)
 - [Gameplay highlights](#gameplay-highlights)
-- [Reforged mods and addons](#reforged-mods-and-addons)
 - [What's in the source](#whats-in-the-source)
 - [Compatibility and status](#compatibility-and-status)
 - [Development](#development)
 - [Credits](#credits)
+
+## Custom addons
+
+The development client includes **26 Reforged modules**. These screenshots show two of them in Minecraft.
+
+### Reforged Workshop
+
+Search the TaCZ workbench catalogue and check which materials you already have before crafting. The screenshot shows a filtered attachment search and the inventory counts beside each ingredient.
+
+[![Workshop attachment catalogue with search, categories, and the Have / Need materials list](docs/assets/showcase/workshop-materials.png)](docs/assets/showcase/workshop-materials.png)
+
+[Workshop source and documentation](addons/workshop)
+
+### Modular Builder
+
+Choose a Modular Machinery Reborn blueprint in MultiBuilder Tool. Reforged adds six machine templates, checks the required materials and controller, and handles placing the structure.
+
+[![MultiBuilder Tool showing Reforged blueprints for Modular Machinery Reborn machines](docs/assets/showcase/modular-builder-catalogue.png)](docs/assets/showcase/modular-builder-catalogue.png)
+
+[See the assembled Industrial Grade Assembler](docs/assets/showcase/modular-builder-assembled.png) · [Modular Builder source and documentation](addons/modular-builder)
+
+See the [full addon inventory](docs/REFORGED-ADDONS.md) for all 26 modules, their source code, dependencies, and build instructions.
 
 ## Gameplay highlights
 
@@ -51,14 +73,14 @@ Build automated factories, connect magic to your storage network, and work towar
 <details>
 <summary><strong>Tech, automation, and building</strong></summary>
 
-Quest chapters cover tech and automation, with recipe, tag, and integration data in KubeJS and CraftTweaker. The MFM addon adds **Foam Extractor** and **Amanita Infusion Controller** integrations.
+Quest chapters cover tech and automation, with recipe, tag, and integration data in KubeJS and CraftTweaker. [Reforged MFM Automation](addons/mfm-automation) adds the **Foam Extractor** and **Amanita Infusion Controller** and documents its Minimum for Maximum dependency.
 
 </details>
 
 <details>
 <summary><strong>Magic, exploration, and integrations</strong></summary>
 
-Magic and exploration chapters include **Ars Nouveau**, **Thaumaturge**, **Forbidden Arcanus**, **Occultism**, **Ice and Fire**, **Cataclysm**, and **When Dungeons Arise**. Thaumic Energistics CE + Applied Energistics 2 quest guidance is included. Minimum for Maximum **4.0.0** is paired with the Reforged MFM Automation addon.
+Magic and exploration chapters include **Ars Nouveau**, **Thaumaturge**, **Forbidden Arcanus**, **Occultism**, **Ice and Fire**, **Cataclysm**, and **When Dungeons Arise**. Thaumic Energistics CE + Applied Energistics 2 quest guidance is included.
 
 </details>
 
@@ -68,19 +90,6 @@ Magic and exploration chapters include **Ars Nouveau**, **Thaumaturge**, **Forbi
 The quest source includes **Main Questline Part 1**, **Amateur Archaeologist**, **Allthemodium**, **Celestech** chapters, **Heart of the Void**, **Integrated Endgame**, and **Dyson Cube Project**.
 
 </details>
-
-## Reforged mods and addons
-
-The development client includes **26 Reforged modules**, from gameplay additions to building tools and compatibility fixes.
-
-| Area | Highlights |
-| --- | --- |
-| Tech and automation | **MFM Automation** adds the Foam Extractor and Amanita Infusion Controller. **Compact Mekanism Fix** restores configurable turbine steam input. |
-| Building and displays | **Multiblock Blueprints**, **Modular Builder**, and **Framed Building Gadget** extend building workflows. **Reforged Display** and **Display Scale** add display options. |
-| Workshop and gameplay | **Workshop** adds a searchable TaCZ workbench. **Field Salvage** recovers materials from spare equipment. **Backpack Ammo**, **Ragdoll Impact**, and **Reforged Arsenal** extend TaCZ, ragdolls, and Incoming respectively. |
-| Interface and compatibility | **JEI Cleanup** improves discovery of custom bees and seeds. **Unified Compatibility** covers mining, storage, AE2, and magic integrations. |
-
-The [full addon inventory](docs/REFORGED-ADDONS.md) links to the source for each of the 26 modules, with a description of what it changes, its dependencies, and build instructions.
 
 ## What's in the source
 
@@ -103,7 +112,6 @@ The full pack dependency manifest, configurations, and remaining resources neede
 | Original pack foundation | Infinity Legacy II **4.8** |
 | Minecraft | **1.21.1** |
 | NeoForge | **21.1.265** |
-| Minimum for Maximum | **4.0.0** |
 | Distribution | Development source snapshot; **not installable** |
 
 Compatibility and progression remain under development. See the [roadmap](ROADMAP.md) for packaging and testing work remaining.
